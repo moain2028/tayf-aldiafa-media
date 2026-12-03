@@ -145,9 +145,9 @@
    "group_shape": "طولي 3:4",
    "group_common_width": 720,
    "title_ar": "مباشر بالسديري يحمل صينية الشاي",
-   "alt_ar": "مباشر بسديري أسود وأخضر مطرّز يحمل صينية ذهبية عليها استكانات شاي",
+   "alt_ar": "مباشر بسديري أسود مطرّز يحمل صينية ذهبية عليها استكانات شاي",
    "alt_en": "Attendant in an embroidered sideri vest carries a golden tray of tea glasses",
-   "description_ar": "مباشر بثوب أبيض وسديري أسود بصدر أخضر مطرّز وشماغ أحمر يحمل صينية ذهبية مخرّمة عليها استكانات شاي أحمر وأخضر فوق سجاد أحمر منقوش، والوجه خارج الإطار.",
+   "description_ar": "مباشر بثوب أبيض وسديري أسود بصدر مطرّز ذهبي وشماغ أحمر يحمل صينية ذهبية مخرّمة عليها استكانات شاي أحمر وأخضر فوق سجاد أحمر منقوش، والوجه خارج الإطار.",
    "keywords": [
     "سديري",
     "مباشر ضيافة",
@@ -171,47 +171,47 @@
    "master_file": "masters/uniforms/sideri-vest-server-tea-tray.jpg",
    "master_width": 720,
    "master_height": 960,
-   "master_bytes": 258201,
+   "master_bytes": 258180,
    "web_files": [
     {
      "file": "web/uniforms/sideri-vest-server-tea-tray-480.avif",
      "width": 480,
-     "bytes": 29220,
+     "bytes": 29209,
      "quality": "44",
      "within_budget": "yes"
     },
     {
      "file": "web/uniforms/sideri-vest-server-tea-tray-480.webp",
      "width": 480,
-     "bytes": 44354,
+     "bytes": 44342,
      "quality": "45",
      "within_budget": "NO"
     },
     {
      "file": "web/uniforms/sideri-vest-server-tea-tray-480.jpg",
      "width": 480,
-     "bytes": 51618,
+     "bytes": 51597,
      "quality": "50",
      "within_budget": "NO"
     },
     {
      "file": "web/uniforms/sideri-vest-server-tea-tray-720.avif",
      "width": 720,
-     "bytes": 129925,
+     "bytes": 129914,
      "quality": "72",
      "within_budget": "yes"
     },
     {
      "file": "web/uniforms/sideri-vest-server-tea-tray-720.webp",
      "width": 720,
-     "bytes": 178714,
+     "bytes": 178702,
      "quality": "88",
      "within_budget": "yes"
     },
     {
      "file": "web/uniforms/sideri-vest-server-tea-tray-720.jpg",
      "width": 720,
-     "bytes": 195827,
+     "bytes": 195806,
      "quality": "90",
      "within_budget": "yes"
     }
@@ -351,7 +351,7 @@
    "team_reviewer_round1": "gemini"
   },
   {
-   "new_name": "hospitality-team-daqla-wedding-hall",
+   "new_name": "hospitality-team-daqla-dallah-mabkhara-event-hall-wide",
    "original_name": "2026-11-22_000142_30754.jpg",
    "sha256": "306acfaa4580281f33dbcfd2f7d3c6a5850fe4603580e76411c3418c438dd846",
    "status": "جاهز",
@@ -363,15 +363,15 @@
    "group_shape": "عرضي 16:9",
    "group_common_width": 1280,
    "title_ar": "طاقم الضيافة بالدقلة في قاعة مناسبات",
-   "alt_ar": "عشرة من طاقم الضيافة بالدقلة السوداء المطرّزة يحملون الدلال في قاعة مناسبات",
-   "alt_en": "Ten hospitality staff in embroidered black daqla robes hold dallahs in an event hall",
-   "description_ar": "لقطة واسعة لعشرة من الطاقم الرجالي بالدقلة الشعبية السوداء والشماغ والكمامات، يحمل كل منهم دلّة، أمام قوس مبطّن مضاء فيه علم المملكة وشعار السيفين والنخلة، في قاعة مناسبات بكنب ذهبي وأزرق وطاولة ورد أبيض.",
+   "alt_ar": "عشرة من طاقم الضيافة بالدقلة السوداء المطرّزة يحملون الدلال والمباخر في قاعة مناسبات",
+   "alt_en": "Ten hospitality staff in embroidered black daqla robes hold dallahs and incense burners in an event hall",
+   "description_ar": "لقطة واسعة لعشرة من الطاقم الرجالي بالدقلة الشعبية السوداء والشماغ والكمامات، يحملون الدلال والمباخر، أمام قوس مبطّن مضاء فيه علم المملكة وشعار السيفين والنخلة، في قاعة مناسبات بكنب ذهبي وأزرق وطاولة ورد أبيض.",
    "keywords": [
     "طاقم ضيافة",
     "قهوجيين",
     "الدقلة الشعبية",
     "قاعة مناسبات",
-    "زواج"
+    "دلال ومباخر"
    ],
    "logos_visible": "علم المملكة وشعار الدولة داخل قوس القاعة (ضمن الديكور)",
    "faces_visible": "رجال (بكمامات)",
@@ -386,92 +386,92 @@
    "src_width": 1280,
    "src_height": 720,
    "src_bytes": 199975,
-   "master_file": "masters/works-events/hospitality-team-daqla-wedding-hall.jpg",
+   "master_file": "masters/works-events/hospitality-team-daqla-dallah-mabkhara-event-hall-wide.jpg",
    "master_width": 1280,
    "master_height": 720,
-   "master_bytes": 304470,
+   "master_bytes": 304505,
    "web_files": [
     {
-     "file": "web/works-events/hospitality-team-daqla-wedding-hall-480.avif",
+     "file": "web/works-events/hospitality-team-daqla-dallah-mabkhara-event-hall-wide-480.avif",
      "width": 480,
-     "bytes": 27470,
+     "bytes": 27487,
      "quality": "66",
      "within_budget": "yes"
     },
     {
-     "file": "web/works-events/hospitality-team-daqla-wedding-hall-480.webp",
+     "file": "web/works-events/hospitality-team-daqla-dallah-mabkhara-event-hall-wide-480.webp",
      "width": 480,
-     "bytes": 28794,
+     "bytes": 28810,
      "quality": "78",
      "within_budget": "yes"
     },
     {
-     "file": "web/works-events/hospitality-team-daqla-wedding-hall-480.jpg",
+     "file": "web/works-events/hospitality-team-daqla-dallah-mabkhara-event-hall-wide-480.jpg",
      "width": 480,
-     "bytes": 45027,
+     "bytes": 45062,
      "quality": "86",
      "within_budget": "yes"
     },
     {
-     "file": "web/works-events/hospitality-team-daqla-wedding-hall-768.avif",
+     "file": "web/works-events/hospitality-team-daqla-dallah-mabkhara-event-hall-wide-768.avif",
      "width": 768,
-     "bytes": 68684,
+     "bytes": 68701,
      "quality": "72",
      "within_budget": "yes"
     },
     {
-     "file": "web/works-events/hospitality-team-daqla-wedding-hall-768.webp",
+     "file": "web/works-events/hospitality-team-daqla-dallah-mabkhara-event-hall-wide-768.webp",
      "width": 768,
-     "bytes": 86288,
+     "bytes": 86304,
      "quality": "88",
      "within_budget": "yes"
     },
     {
-     "file": "web/works-events/hospitality-team-daqla-wedding-hall-768.jpg",
+     "file": "web/works-events/hospitality-team-daqla-dallah-mabkhara-event-hall-wide-768.jpg",
      "width": 768,
-     "bytes": 113751,
+     "bytes": 113786,
      "quality": "90",
      "within_budget": "yes"
     },
     {
-     "file": "web/works-events/hospitality-team-daqla-wedding-hall-1080.avif",
+     "file": "web/works-events/hospitality-team-daqla-dallah-mabkhara-event-hall-wide-1080.avif",
      "width": 1080,
-     "bytes": 123703,
+     "bytes": 123720,
      "quality": "72",
      "within_budget": "yes"
     },
     {
-     "file": "web/works-events/hospitality-team-daqla-wedding-hall-1080.webp",
+     "file": "web/works-events/hospitality-team-daqla-dallah-mabkhara-event-hall-wide-1080.webp",
      "width": 1080,
-     "bytes": 154774,
+     "bytes": 154790,
      "quality": "88",
      "within_budget": "yes"
     },
     {
-     "file": "web/works-events/hospitality-team-daqla-wedding-hall-1080.jpg",
+     "file": "web/works-events/hospitality-team-daqla-dallah-mabkhara-event-hall-wide-1080.jpg",
      "width": 1080,
-     "bytes": 195796,
+     "bytes": 195831,
      "quality": "89",
      "within_budget": "yes"
     },
     {
-     "file": "web/works-events/hospitality-team-daqla-wedding-hall-1280.avif",
+     "file": "web/works-events/hospitality-team-daqla-dallah-mabkhara-event-hall-wide-1280.avif",
      "width": 1280,
-     "bytes": 155791,
+     "bytes": 155808,
      "quality": "72",
      "within_budget": "yes"
     },
     {
-     "file": "web/works-events/hospitality-team-daqla-wedding-hall-1280.webp",
+     "file": "web/works-events/hospitality-team-daqla-dallah-mabkhara-event-hall-wide-1280.webp",
      "width": 1280,
-     "bytes": 199414,
+     "bytes": 199430,
      "quality": "87",
      "within_budget": "yes"
     },
     {
-     "file": "web/works-events/hospitality-team-daqla-wedding-hall-1280.jpg",
+     "file": "web/works-events/hospitality-team-daqla-dallah-mabkhara-event-hall-wide-1280.jpg",
      "width": 1280,
-     "bytes": 201385,
+     "bytes": 201420,
      "quality": "83",
      "within_budget": "yes"
     }
@@ -569,7 +569,7 @@
    "team_reviewer_round1": "gemini"
   },
   {
-   "new_name": "mabkhara-crystal-finjan-tray",
+   "new_name": "mabkhara-clear-glasses-gold-tray",
    "original_name": "2026-11-22_000150_30759.jpg",
    "sha256": "674430868afde1e65f066919739dfaa2944ef0d21e3c76840b436aa021234f9e",
    "status": "جاهز",
@@ -581,13 +581,13 @@
    "group_shape": "طولي 3:4",
    "group_common_width": 952,
    "title_ar": "مبخرة وصينية كاسات",
-   "alt_ar": "مبخرة فضية مزخرفة بجانب صينية ذهبية عليها كاسات كريستال على طاولة لامعة",
-   "alt_en": "Ornate silver mabkhara beside a golden tray of crystal glasses on a glossy table",
-   "description_ar": "مبخرة فضية كبيرة مرصّعة في مقدمة اللقطة، وخلفها صينية ذهبية مخرّمة عليها كاسات كريستال مقلوبة فوق سطح بني لامع يعكس الإضاءة.",
+   "alt_ar": "مبخرة فضية مزخرفة بجانب صينية ذهبية عليها كاسات شفافة مقلوبة",
+   "alt_en": "Ornate silver incense burner beside a gold tray of upside-down clear glasses",
+   "description_ar": "مبخرة فضية مزخرفة في المقدمة، وخلفها كاسات شفافة مقلوبة على صينية ذهبية فوق طاولة بنية لامعة.",
    "keywords": [
     "مبخرة",
-    "بخور وعود",
-    "كاسات كريستال",
+    "كاسات شفافة",
+    "صينية ذهبية",
     "ركن ضيافة",
     "تجهيز"
    ],
@@ -604,113 +604,113 @@
    "src_width": 720,
    "src_height": 1280,
    "src_bytes": 183471,
-   "master_file": "masters/oud-incense/mabkhara-crystal-finjan-tray.jpg",
+   "master_file": "masters/oud-incense/mabkhara-clear-glasses-gold-tray.jpg",
    "master_width": 1536,
    "master_height": 2048,
-   "master_bytes": 708938,
+   "master_bytes": 708898,
    "web_files": [
     {
-     "file": "web/oud-incense/mabkhara-crystal-finjan-tray-480.avif",
+     "file": "web/oud-incense/mabkhara-clear-glasses-gold-tray-480.avif",
      "width": 480,
-     "bytes": 28689,
+     "bytes": 28669,
      "quality": "53",
      "within_budget": "yes"
     },
     {
-     "file": "web/oud-incense/mabkhara-crystal-finjan-tray-480.webp",
+     "file": "web/oud-incense/mabkhara-clear-glasses-gold-tray-480.webp",
      "width": 480,
-     "bytes": 29176,
+     "bytes": 29156,
      "quality": "51",
      "within_budget": "yes"
     },
     {
-     "file": "web/oud-incense/mabkhara-crystal-finjan-tray-480.jpg",
+     "file": "web/oud-incense/mabkhara-clear-glasses-gold-tray-480.jpg",
      "width": 480,
-     "bytes": 45418,
+     "bytes": 45378,
      "quality": "65",
      "within_budget": "yes"
     },
     {
-     "file": "web/oud-incense/mabkhara-crystal-finjan-tray-768.avif",
+     "file": "web/oud-incense/mabkhara-clear-glasses-gold-tray-768.avif",
      "width": 768,
-     "bytes": 102145,
+     "bytes": 102125,
      "quality": "72",
      "within_budget": "yes"
     },
     {
-     "file": "web/oud-incense/mabkhara-crystal-finjan-tray-768.webp",
+     "file": "web/oud-incense/mabkhara-clear-glasses-gold-tray-768.webp",
      "width": 768,
-     "bytes": 123890,
+     "bytes": 123870,
      "quality": "88",
      "within_budget": "yes"
     },
     {
-     "file": "web/oud-incense/mabkhara-crystal-finjan-tray-768.jpg",
+     "file": "web/oud-incense/mabkhara-clear-glasses-gold-tray-768.jpg",
      "width": 768,
-     "bytes": 179269,
+     "bytes": 179229,
      "quality": "90",
      "within_budget": "yes"
     },
     {
-     "file": "web/oud-incense/mabkhara-crystal-finjan-tray-952.avif",
+     "file": "web/oud-incense/mabkhara-clear-glasses-gold-tray-952.avif",
      "width": 952,
-     "bytes": 137988,
+     "bytes": 137968,
      "quality": "72",
      "within_budget": "yes"
     },
     {
-     "file": "web/oud-incense/mabkhara-crystal-finjan-tray-952.webp",
+     "file": "web/oud-incense/mabkhara-clear-glasses-gold-tray-952.webp",
      "width": 952,
-     "bytes": 167704,
+     "bytes": 167684,
      "quality": "88",
      "within_budget": "yes"
     },
     {
-     "file": "web/oud-incense/mabkhara-crystal-finjan-tray-952.jpg",
+     "file": "web/oud-incense/mabkhara-clear-glasses-gold-tray-952.jpg",
      "width": 952,
-     "bytes": 203114,
+     "bytes": 203074,
      "quality": "85",
      "within_budget": "yes"
     },
     {
-     "file": "web/oud-incense/mabkhara-crystal-finjan-tray-1080.avif",
+     "file": "web/oud-incense/mabkhara-clear-glasses-gold-tray-1080.avif",
      "width": 1080,
-     "bytes": 162219,
+     "bytes": 162199,
      "quality": "72",
      "within_budget": "yes"
     },
     {
-     "file": "web/oud-incense/mabkhara-crystal-finjan-tray-1080.webp",
+     "file": "web/oud-incense/mabkhara-clear-glasses-gold-tray-1080.webp",
      "width": 1080,
-     "bytes": 198628,
+     "bytes": 198608,
      "quality": "88",
      "within_budget": "yes"
     },
     {
-     "file": "web/oud-incense/mabkhara-crystal-finjan-tray-1080.jpg",
+     "file": "web/oud-incense/mabkhara-clear-glasses-gold-tray-1080.jpg",
      "width": 1080,
-     "bytes": 202892,
+     "bytes": 202852,
      "quality": "78",
      "within_budget": "yes"
     },
     {
-     "file": "web/oud-incense/mabkhara-crystal-finjan-tray-1280.avif",
+     "file": "web/oud-incense/mabkhara-clear-glasses-gold-tray-1280.avif",
      "width": 1280,
-     "bytes": 202750,
+     "bytes": 202730,
      "quality": "72",
      "within_budget": "yes"
     },
     {
-     "file": "web/oud-incense/mabkhara-crystal-finjan-tray-1280.webp",
+     "file": "web/oud-incense/mabkhara-clear-glasses-gold-tray-1280.webp",
      "width": 1280,
-     "bytes": 200866,
+     "bytes": 200846,
      "quality": "84",
      "within_budget": "yes"
     },
     {
-     "file": "web/oud-incense/mabkhara-crystal-finjan-tray-1280.jpg",
+     "file": "web/oud-incense/mabkhara-clear-glasses-gold-tray-1280.jpg",
      "width": 1280,
-     "bytes": 201687,
+     "bytes": 201647,
      "quality": "65",
      "within_budget": "yes"
     }
@@ -885,7 +885,7 @@
    "title_ar": "طاولة ضيافة خارجية ليلاً",
    "alt_ar": "طاولة ضيافة خارجية عليها أطباق تمر وترامس وأباريق شاي زجاجية بجوار طاولات المناسبة",
    "alt_en": "Outdoor hospitality table with date platters, thermoses and glass teapots beside event tables",
-   "description_ar": "طاولة طويلة بمفرش أبيض في ساحة خارجية ليلاً، عليها أطباق تمر وحامل تمر بطبقات وترامس وأباريق زجاجية على قواعد سوداء، وفي الخلفية طاولات دائرية بأغطية بيضاء.",
+   "description_ar": "طاولة طويلة بمفرش أبيض في ساحة خارجية ليلاً، عليها أطباق تمر وحامل تمر بطبقات وترامس وأباريق زجاجية على قواعد فضية، وفي الخلفية طاولات دائرية بأغطية بيضاء.",
    "keywords": [
     "طاولة ضيافة",
     "تمر",
@@ -981,7 +981,7 @@
     "تمر",
     "ضيافة شركات"
    ],
-   "logos_visible": "Foot Locker (واضح)، شعار على قميص معروض",
+   "logos_visible": "فوت لوكر Foot Locker (واضح)، adidas على جاكيت معروض (جزئي)",
    "faces_visible": "رجل (بكمامة)",
    "ai_enhanced": "لا",
    "overlay_removed": "لا",
@@ -1103,7 +1103,7 @@
    "title_ar": "كشك ضيافة فوت لوكر",
    "alt_ar": "صبّاب بالدقلة وغترة بيضاء داخل كشك ضيافة أبيض يحمل شعار فوت لوكر في مجمع تجاري",
    "alt_en": "Server in a daqla robe and white ghutra inside a white hospitality kiosk branded Foot Locker in a mall",
-   "description_ar": "كشك ضيافة أبيض بمظلة مخططة ولوحة علوية وواجهة تحملان شعار Foot Locker، يقف داخله صبّاب بالدقلة السوداء وغترة بيضاء وأمامه تمر وأكواب.",
+   "description_ar": "كشك ضيافة أبيض بمظلة مخططة بالأسود والأبيض، تعلوه لوحة «فوت لوكر Foot Locker» وعلى واجهته عبارة «رمضان مع Foot Locker»، يقف داخله صبّاب بالدقلة السوداء وغترة بيضاء وكمامة وأمامه تمر ودلّة وأكواب، في مجمع تجاري.",
    "keywords": [
     "ضيافة متاجر",
     "كشك ضيافة",
@@ -1111,7 +1111,7 @@
     "صباب",
     "ضيافة شركات"
    ],
-   "logos_visible": "Foot Locker (واضح)",
+   "logos_visible": "فوت لوكر Foot Locker (واضح)، عبارة «رمضان مع Foot Locker / RAMADAN WITH Foot Locker» على الواجهة (واضح)",
    "faces_visible": "رجل (بكمامة)",
    "ai_enhanced": "لا",
    "overlay_removed": "لا",
@@ -1279,7 +1279,7 @@
    "title_ar": "ضيف يتناول الشاي من الصينية",
    "alt_ar": "ضيف جالس يتناول استكانة شاي من صينية يقدّمها مباشر بالدقلة فوق طاولة حلا",
    "alt_en": "A seated guest takes a glass of tea from a tray offered by an attendant in a daqla robe above a sweets table",
-   "description_ar": "مباشر بالدقلة السوداء يقدّم صينية استكانات شاي أحمر وأخضر لضيوف جالسين في مجلس، ويد ضيف تمتد لأخذ استكانة، وتحتها طاولة رخامية صغيرة عليها أطباق حلا ومعمول.",
+   "description_ar": "مباشر بالدقلة السوداء يقدّم صينية استكانات شاي أحمر وأخضر لضيوف جالسين في مجلس، ويد ضيف تمتد لأخذ استكانة، وتحتها طاولة رخامية صغيرة عليها أطباق حلويات شرقية.",
    "keywords": [
     "تقديم الشاي",
     "مباشر",
@@ -1365,9 +1365,9 @@
    "group_shape": "عرضي 16:9",
    "group_common_width": 1257,
    "title_ar": "طاولة ضيافة في جلسة خارجية",
-   "alt_ar": "طاولة ضيافة خارجية عليها أباريق شاي زجاجية وأطباق تمر أمام جلسة أرضية بسجاد أحمر",
-   "alt_en": "Outdoor hospitality table with glass teapots and date platters in front of floor seating on red carpets",
-   "description_ar": "طاولة بمفرش أبيض ليلاً عليها ستة أباريق زجاجية ودلّة وحامل تمر بطبقات وثلاثة أطباق تمر، خلفها اثنان من الطاقم بالدقلة (بلا وجوه)، وفي الخلفية جلسة أرضية بسجاد أحمر تحت عقود إنارة.",
+   "alt_ar": "طاولة ضيافة خارجية عليها أباريق شاي زجاجية وأطباق تمر أمام جلسة خارجية بسجاد أحمر",
+   "alt_en": "Outdoor hospitality table with glass teapots and date platters in front of outdoor seating on red carpets",
+   "description_ar": "طاولة بمفرش أبيض ليلاً عليها ستة أباريق زجاجية وحامل تمر بطبقات وطبقا تمر، خلفها اثنان من الطاقم بالدقلة (بلا وجوه)، وفي الخلفية جلسة خارجية بسجاد أحمر تحت عقود إنارة.",
    "keywords": [
     "ضيافة خارجية",
     "أباريق شاي",
@@ -1391,110 +1391,110 @@
    "master_file": "masters/coffee-corner/outdoor-hospitality-table-teapots-dates.jpg",
    "master_width": 1280,
    "master_height": 720,
-   "master_bytes": 300936,
+   "master_bytes": 300940,
    "web_files": [
     {
      "file": "web/coffee-corner/outdoor-hospitality-table-teapots-dates-480.avif",
      "width": 480,
-     "bytes": 27763,
+     "bytes": 27765,
      "quality": "66",
      "within_budget": "yes"
     },
     {
      "file": "web/coffee-corner/outdoor-hospitality-table-teapots-dates-480.webp",
      "width": 480,
-     "bytes": 29264,
+     "bytes": 29266,
      "quality": "77",
      "within_budget": "yes"
     },
     {
      "file": "web/coffee-corner/outdoor-hospitality-table-teapots-dates-480.jpg",
      "width": 480,
-     "bytes": 45335,
+     "bytes": 45339,
      "quality": "87",
      "within_budget": "yes"
     },
     {
      "file": "web/coffee-corner/outdoor-hospitality-table-teapots-dates-768.avif",
      "width": 768,
-     "bytes": 69134,
+     "bytes": 69136,
      "quality": "72",
      "within_budget": "yes"
     },
     {
      "file": "web/coffee-corner/outdoor-hospitality-table-teapots-dates-768.webp",
      "width": 768,
-     "bytes": 86646,
+     "bytes": 86648,
      "quality": "88",
      "within_budget": "yes"
     },
     {
      "file": "web/coffee-corner/outdoor-hospitality-table-teapots-dates-768.jpg",
      "width": 768,
-     "bytes": 109582,
+     "bytes": 109586,
      "quality": "90",
      "within_budget": "yes"
     },
     {
      "file": "web/coffee-corner/outdoor-hospitality-table-teapots-dates-1080.avif",
      "width": 1080,
-     "bytes": 119013,
+     "bytes": 119015,
      "quality": "72",
      "within_budget": "yes"
     },
     {
      "file": "web/coffee-corner/outdoor-hospitality-table-teapots-dates-1080.webp",
      "width": 1080,
-     "bytes": 151326,
+     "bytes": 151328,
      "quality": "88",
      "within_budget": "yes"
     },
     {
      "file": "web/coffee-corner/outdoor-hospitality-table-teapots-dates-1080.jpg",
      "width": 1080,
-     "bytes": 194608,
+     "bytes": 194612,
      "quality": "90",
      "within_budget": "yes"
     },
     {
      "file": "web/coffee-corner/outdoor-hospitality-table-teapots-dates-1257.avif",
      "width": 1257,
-     "bytes": 151732,
+     "bytes": 151734,
      "quality": "72",
      "within_budget": "yes"
     },
     {
      "file": "web/coffee-corner/outdoor-hospitality-table-teapots-dates-1257.webp",
      "width": 1257,
-     "bytes": 195460,
+     "bytes": 195462,
      "quality": "88",
      "within_budget": "yes"
     },
     {
      "file": "web/coffee-corner/outdoor-hospitality-table-teapots-dates-1257.jpg",
      "width": 1257,
-     "bytes": 202556,
+     "bytes": 202560,
      "quality": "84",
      "within_budget": "yes"
     },
     {
      "file": "web/coffee-corner/outdoor-hospitality-table-teapots-dates-1280.avif",
      "width": 1280,
-     "bytes": 148611,
+     "bytes": 148613,
      "quality": "72",
      "within_budget": "yes"
     },
     {
      "file": "web/coffee-corner/outdoor-hospitality-table-teapots-dates-1280.webp",
      "width": 1280,
-     "bytes": 198060,
+     "bytes": 198062,
      "quality": "88",
      "within_budget": "yes"
     },
     {
      "file": "web/coffee-corner/outdoor-hospitality-table-teapots-dates-1280.jpg",
      "width": 1280,
-     "bytes": 199352,
+     "bytes": 199356,
      "quality": "85",
      "within_budget": "yes"
     }
@@ -1606,7 +1606,7 @@
    "title_ar": "جلسة مرتفعة بوسائد السدو",
    "alt_ar": "كنبة جلسة مرتفعة بإطار معدني أسود ووسائد بنقش السدو الأحمر والأسود",
    "alt_en": "Raised sofa with a black metal frame and cushions in red-and-black Sadu pattern",
-   "description_ar": "كنبة بإطار معدني أسود وتنجيد أبيض بنقش السدو الأحمر والأسود ووسائد مطابقة، مصوّرة من الأمام على أرضية فاتحة. أزيل نص كان مكتوباً فوق الصورة.",
+   "description_ar": "كنبة مرتفعة بإطار أسود وتنجيد فاتح بنقش السدو الأحمر والأسود ووسائد مطابقة، وشراشيب ملوّنة على الحافة السفلية، مصوّرة من الأمام.",
    "keywords": [
     "جلسة نجدية",
     "سدو",
@@ -2017,7 +2017,7 @@
    "title_ar": "طاولة أباريق الشاي والتمر",
    "alt_ar": "طاولة بمفرش مخمل داكن عليها أباريق شاي زجاجية ملوّنة ودلّة وطبق تمر ومبخرتان",
    "alt_en": "Dark velvet table with colourful glass teapots, a dallah, a date platter and two incense burners",
-   "description_ar": "طاولة مستديرة بمفرش مخمل كحلي عليها أباريق زجاجية بمشروبات حمراء وصفراء وكهرمانية على قواعد سوداء، تتوسطها دلّة ذهبية وطبق تمر، وعلى الطرفين مبخرتان ذهبيتان.",
+   "description_ar": "طاولة مستطيلة بمفرش مخمل كحلي عليها أباريق زجاجية بمشروبات حمراء وصفراء وكهرمانية على قواعد سوداء، تتوسطها دلّة ذهبية وطبق تمر، وعلى الطرفين مبخرتان ذهبيتان.",
    "keywords": [
     "أباريق شاي",
     "ركن ضيافة",
@@ -2478,7 +2478,7 @@
    "title_ar": "ضيافة جناح BCI في معرض",
    "alt_ar": "صبّاب بالدقلة وغترة بيضاء خلف كاونتر جناح BCI عليه دلّة ذهبية وحامل تمر وصينية شوكولاتة",
    "alt_en": "Server in a daqla robe and white ghutra behind the BCI stand counter with a golden dallah, a date stand and a chocolate tray",
-   "description_ar": "صبّاب بالدقلة السوداء وغترة بيضاء وكمامة خلف كاونتر أبيض مضيء يحمل شعار BCI (الصناعات الكيميائية الأساسية) في جناح معرض، أمامه دلّة ذهبية وحامل تمر بطبقتين وصينية شوكولاتة مغلّفة وأكواب. أزيل ختم التاريخ المضاف أسفل الصورة.",
+   "description_ar": "صبّاب بالدقلة السوداء وغترة بيضاء وكمامة خلف كاونتر أبيض مضيء يحمل شعار BCI (الصناعات الكيميائية الأساسية) في جناح معرض، أمامه دلّة ذهبية وحامل تمر بثلاث طبقات وصينية شوكولاتة مغلّفة وأكواب.",
    "keywords": [
     "ضيافة معارض",
     "ضيافة شركات",
@@ -2486,7 +2486,7 @@
     "دلة ذهبية",
     "جناح معرض"
    ],
-   "logos_visible": "BCI الصناعات الكيميائية الأساسية (واضح)",
+   "logos_visible": "BCI الصناعات الكيميائية الأساسية Basic Chemical Industries (واضح)",
    "faces_visible": "رجل (بكمامة)",
    "ai_enhanced": "لا",
    "overlay_removed": "نعم — ختم تاريخ",
@@ -2760,10 +2760,10 @@
    "group_id": "works-corporate-P",
    "group_shape": "طولي 3:4",
    "group_common_width": 720,
-   "title_ar": "ضيافة العيد في بهو شركة",
+   "title_ar": "ضيافة العيد في فعالية نمق",
    "alt_ar": "صبّاب بالدقلة والشماغ بجانب طاولة صغيرة عليها دلّة وأكواب بجوار لافتات تهنئة العيد",
    "alt_en": "Server in a daqla robe and shemagh beside a small table with a dallah and cups next to Eid greeting signs",
-   "description_ar": "صبّاب بالدقلة السوداء والشماغ يقف بجانب طاولة صغيرة عليها دلّة وأكواب في بهو، وبجواره لافتات تهنئة بالعيد.",
+   "description_ar": "صبّاب بالدقلة السوداء والشماغ وكمامة يقف بجانب طاولة صغيرة عليها دلّة وفناجيل على صينية ذهبية، وبجواره لوحة «نمق» مكتوب عليها «كل عام وأنتم بخير، فرحة العيد اكتملت بوجودكم» ولوحة إرشادات لفقرات العيد.",
    "keywords": [
     "ضيافة العيد",
     "ضيافة شركات",
@@ -2771,8 +2771,8 @@
     "دلة",
     "معايدة"
    ],
-   "logos_visible": "لافتات عيد باسم جهة (قراءة غير مؤكدة)",
-   "faces_visible": "رجل",
+   "logos_visible": "نمق (واضح) على لوحة التهنئة ولوحة الإرشادات والجدار",
+   "faces_visible": "رجل (بكمامة)",
    "ai_enhanced": "لا",
    "overlay_removed": "لا",
    "crop_fraction_ltrb": [
@@ -2787,89 +2787,89 @@
    "master_file": "masters/works-corporate/daqla-server-dallah-eid-signs-lobby.jpg",
    "master_width": 814,
    "master_height": 1085,
-   "master_bytes": 236406,
+   "master_bytes": 236414,
    "web_files": [
     {
      "file": "web/works-corporate/daqla-server-dallah-eid-signs-lobby-480.avif",
      "width": 480,
-     "bytes": 28595,
+     "bytes": 28599,
      "quality": "54",
      "within_budget": "yes"
     },
     {
      "file": "web/works-corporate/daqla-server-dallah-eid-signs-lobby-480.webp",
      "width": 480,
-     "bytes": 29356,
+     "bytes": 29360,
      "quality": "56",
      "within_budget": "yes"
     },
     {
      "file": "web/works-corporate/daqla-server-dallah-eid-signs-lobby-480.jpg",
      "width": 480,
-     "bytes": 45025,
+     "bytes": 45033,
      "quality": "65",
      "within_budget": "yes"
     },
     {
      "file": "web/works-corporate/daqla-server-dallah-eid-signs-lobby-720.avif",
      "width": 720,
-     "bytes": 83193,
+     "bytes": 83197,
      "quality": "72",
      "within_budget": "yes"
     },
     {
      "file": "web/works-corporate/daqla-server-dallah-eid-signs-lobby-720.webp",
      "width": 720,
-     "bytes": 102472,
+     "bytes": 102476,
      "quality": "88",
      "within_budget": "yes"
     },
     {
      "file": "web/works-corporate/daqla-server-dallah-eid-signs-lobby-720.jpg",
      "width": 720,
-     "bytes": 149987,
+     "bytes": 149995,
      "quality": "90",
      "within_budget": "yes"
     },
     {
      "file": "web/works-corporate/daqla-server-dallah-eid-signs-lobby-768.avif",
      "width": 768,
-     "bytes": 91144,
+     "bytes": 91148,
      "quality": "72",
      "within_budget": "yes"
     },
     {
      "file": "web/works-corporate/daqla-server-dallah-eid-signs-lobby-768.webp",
      "width": 768,
-     "bytes": 112296,
+     "bytes": 112300,
      "quality": "88",
      "within_budget": "yes"
     },
     {
      "file": "web/works-corporate/daqla-server-dallah-eid-signs-lobby-768.jpg",
      "width": 768,
-     "bytes": 165402,
+     "bytes": 165410,
      "quality": "90",
      "within_budget": "yes"
     },
     {
      "file": "web/works-corporate/daqla-server-dallah-eid-signs-lobby-814.avif",
      "width": 814,
-     "bytes": 98350,
+     "bytes": 98354,
      "quality": "72",
      "within_budget": "yes"
     },
     {
      "file": "web/works-corporate/daqla-server-dallah-eid-signs-lobby-814.webp",
      "width": 814,
-     "bytes": 121590,
+     "bytes": 121594,
      "quality": "88",
      "within_budget": "yes"
     },
     {
      "file": "web/works-corporate/daqla-server-dallah-eid-signs-lobby-814.jpg",
      "width": 814,
-     "bytes": 178436,
+     "bytes": 178444,
      "quality": "90",
      "within_budget": "yes"
     }
@@ -2893,7 +2893,7 @@
    "title_ar": "ضيافة جناح مجموعة القريان",
    "alt_ar": "صبّاب بالدقلة وغترة بيضاء خلف كاونتر جناح مجموعة القريان عليه صينيتا حلا ودلّة",
    "alt_en": "Server in a daqla robe and white ghutra behind the Al Qaryan Group stand counter with two sweets platters and a dallah",
-   "description_ar": "صبّاب بالدقلة السوداء وغترة بيضاء وكمامة خلف كاونتر أخضر في جناح معرض يحمل شعار «مجموعة القريان Al Qaryan Group» على الجدار والواجهة، أمامه صينيتا حلا على قواعد فضية ودلّة. أزيل ختم التاريخ المضاف أسفل الصورة.",
+   "description_ar": "صبّاب بالدقلة السوداء وغترة بيضاء وكمامة خلف كاونتر أخضر في جناح معرض يحمل شعار «مجموعة القريان Al Qaryan Group» على الجدار والواجهة، أمامه صينيتا حلا على قواعد فضية ودلّة.",
    "keywords": [
     "ضيافة معارض",
     "ضيافة شركات",
@@ -2985,7 +2985,7 @@
    "title_ar": "أباريق المشروبات على قواعد مخطوطة",
    "alt_ar": "ستة أباريق زجاجية بمشروبات ساخنة على قواعد بيضاء مخطوطة وخلفها صبّاب بالدقلة",
    "alt_en": "Six glass teapots of hot drinks on white calligraphy stands with a server in a daqla robe behind",
-   "description_ar": "طاولة ضيافة عليها ستة أباريق زجاجية بمشروبات متنوعة فوق قواعد بيضاء بعبارات ترحيب، وخلفها صبّاب بالدقلة الشعبية. وجه الصبّاب مغطى بدائرة بيضاء من المصدر.",
+   "description_ar": "ستة أباريق زجاجية على قواعد بيضاء تحمل عبارات عربية، وأمام بعضها أطباق تمر صغيرة. يقف خلفها صبّاب بدقلة سوداء مطرّزة، ووجهه مغطّى بدائرة بيضاء.",
    "keywords": [
     "أباريق شاي",
     "مشروبات ساخنة",
@@ -3119,7 +3119,7 @@
    "title_ar": "ضيافة افتتاح متجر",
    "alt_ar": "طاولة ضيافة في افتتاح متجر يقف عندها الطاقم بالدقلة مع الضيوف أمام لافتة المتجر",
    "alt_en": "Hospitality table at a store opening with staff in daqla robes and guests in front of the store sign",
-   "description_ar": "طاولة ضيافة عند مدخل متجر في يوم افتتاحه، عليها دلال وأكواب، ويقف عندها أفراد من الطاقم بالدقلة وضيوف أمام لافتة المتجر وصناديق منتجات. وجوه ثلاثة رجال مغطاة بدوائر بيضاء من المصدر.",
+   "description_ar": "طاولة ضيافة بجانب رول أب «ودي ستورز» عليها مجسّم نخلة من التمر وأباريق شاي زجاجية ودلّة وأكواب وحلا، يقف عندها اثنان من الطاقم بالدقلة وضيف بثوب كحلي، وفي الخلف بالونات ورجل يتحدث بالمايك. وجوه ثلاثة رجال مغطاة بدوائر بيضاء من المصدر.",
    "keywords": [
     "افتتاح متجر",
     "ضيافة متاجر",
@@ -3127,7 +3127,7 @@
     "صباب",
     "فعاليات"
    ],
-   "logos_visible": "لافتة متجر وعلامات منتجات (قراءة غير مؤكدة)",
+   "logos_visible": "ودي ستورز (واضح، على رول أب)، كرتون منتج على الطاولة علامته غير مقروءة بوضوح",
    "faces_visible": "مغطاة بدوائر",
    "ai_enhanced": "لا",
    "overlay_removed": "لا",
@@ -3261,7 +3261,7 @@
     "متجر عطور",
     "ضيافة شركات"
    ],
-   "logos_visible": "علامة متجر عطور (قراءة غير مؤكدة)",
+   "logos_visible": "Kilian Paris (جزئي) مع عبارة «عيد سعيد»",
    "faces_visible": "مغطى بدائرة",
    "ai_enhanced": "لا",
    "overlay_removed": "لا",
@@ -3395,7 +3395,7 @@
     "متجر عطور",
     "ضيافة شركات"
    ],
-   "logos_visible": "علامة متجر عطور (قراءة غير مؤكدة)",
+   "logos_visible": "علامة متجر عطور (غير مقروء بوضوح)",
    "faces_visible": "مغطى بدائرة",
    "ai_enhanced": "لا",
    "overlay_removed": "لا",
@@ -3525,7 +3525,7 @@
     "صباب",
     "ضيافة شركات"
    ],
-   "logos_visible": "Penhaligon's (واضح) ولوحات متاجر أخرى",
+   "logos_visible": "بنهاليغونز Penhaligon's (واضح)، كارديال CARDIAL (واضح)",
    "faces_visible": "رجل (بكمامة)، مارّة في الخلفية",
    "ai_enhanced": "لا",
    "overlay_removed": "لا",
@@ -3680,7 +3680,7 @@
     "متجر حلويات",
     "صباب"
    ],
-   "logos_visible": "اسم متجر حلويات (قراءة غير مؤكدة)",
+   "logos_visible": "اسم متجر حلويات (غير مقروء بوضوح)",
    "faces_visible": "مغطى بدائرة",
    "ai_enhanced": "لا",
    "overlay_removed": "لا",
@@ -3814,7 +3814,7 @@
     "ترمس",
     "ضيافة شركات"
    ],
-   "logos_visible": "Pickup Burger (واضح)",
+   "logos_visible": "Pickup Burger (جزئي، مقلوب خلف الزجاج)",
    "faces_visible": "مغطى بدائرة",
    "ai_enhanced": "لا",
    "overlay_removed": "لا",
@@ -3940,9 +3940,9 @@
    "group_shape": "طولي 4:5",
    "group_common_width": 863,
    "title_ar": "تقديم التمر والقهوة في مجلس",
-   "alt_ar": "اثنان من الطاقم بالدقلة يقدّمان التمر والقهوة لضيف في مجلس",
-   "alt_en": "Two staff in daqla robes serve dates and coffee to a guest in a majlis",
-   "description_ar": "اثنان من الطاقم بالدقلة الشعبية يقدّمان التمر والقهوة في مجلس ويظهر خلفهما ضيف وطفل. وجها الطاقم مغطيان بدوائر بيضاء من المصدر.",
+   "alt_ar": "اثنان من الطاقم بالدقلة يقدّمان التمر والقهوة لضيوف جالسين في مجلس",
+   "alt_en": "Two staff in daqla robes serve dates and coffee to seated guests in a majlis",
+   "description_ar": "اثنان من الطاقم بالدقلة الشعبية والشماغ، أحدهما يحمل دلّة والآخر سلة تمر مذهّبة، أمام ضيوف جالسين على الكنب في مجلس. وجها الطاقم مغطيان بدوائر بيضاء من المصدر.",
    "keywords": [
     "ضيافة مجالس",
     "تقديم التمر",
@@ -3966,89 +3966,89 @@
    "master_file": "masters/works-events/two-servers-daqla-dates-coffee-majlis-guest.jpg",
    "master_width": 1018,
    "master_height": 1273,
-   "master_bytes": 255940,
+   "master_bytes": 255969,
    "web_files": [
     {
      "file": "web/works-events/two-servers-daqla-dates-coffee-majlis-guest-480.avif",
      "width": 480,
-     "bytes": 28681,
+     "bytes": 28696,
      "quality": "61",
      "within_budget": "yes"
     },
     {
      "file": "web/works-events/two-servers-daqla-dates-coffee-majlis-guest-480.webp",
      "width": 480,
-     "bytes": 29168,
+     "bytes": 29184,
      "quality": "68",
      "within_budget": "yes"
     },
     {
      "file": "web/works-events/two-servers-daqla-dates-coffee-majlis-guest-480.jpg",
      "width": 480,
-     "bytes": 44901,
+     "bytes": 44930,
      "quality": "72",
      "within_budget": "yes"
     },
     {
      "file": "web/works-events/two-servers-daqla-dates-coffee-majlis-guest-768.avif",
      "width": 768,
-     "bytes": 62219,
+     "bytes": 62234,
      "quality": "72",
      "within_budget": "yes"
     },
     {
      "file": "web/works-events/two-servers-daqla-dates-coffee-majlis-guest-768.webp",
      "width": 768,
-     "bytes": 78278,
+     "bytes": 78294,
      "quality": "88",
      "within_budget": "yes"
     },
     {
      "file": "web/works-events/two-servers-daqla-dates-coffee-majlis-guest-768.jpg",
      "width": 768,
-     "bytes": 127306,
+     "bytes": 127335,
      "quality": "90",
      "within_budget": "yes"
     },
     {
      "file": "web/works-events/two-servers-daqla-dates-coffee-majlis-guest-863.avif",
      "width": 863,
-     "bytes": 71199,
+     "bytes": 71214,
      "quality": "72",
      "within_budget": "yes"
     },
     {
      "file": "web/works-events/two-servers-daqla-dates-coffee-majlis-guest-863.webp",
      "width": 863,
-     "bytes": 87924,
+     "bytes": 87940,
      "quality": "88",
      "within_budget": "yes"
     },
     {
      "file": "web/works-events/two-servers-daqla-dates-coffee-majlis-guest-863.jpg",
      "width": 863,
-     "bytes": 149296,
+     "bytes": 149325,
      "quality": "90",
      "within_budget": "yes"
     },
     {
      "file": "web/works-events/two-servers-daqla-dates-coffee-majlis-guest-1018.avif",
      "width": 1018,
-     "bytes": 86382,
+     "bytes": 86397,
      "quality": "72",
      "within_budget": "yes"
     },
     {
      "file": "web/works-events/two-servers-daqla-dates-coffee-majlis-guest-1018.webp",
      "width": 1018,
-     "bytes": 107144,
+     "bytes": 107160,
      "quality": "88",
      "within_budget": "yes"
     },
     {
      "file": "web/works-events/two-servers-daqla-dates-coffee-majlis-guest-1018.jpg",
      "width": 1018,
-     "bytes": 186324,
+     "bytes": 186353,
      "quality": "90",
      "within_budget": "yes"
     }
@@ -4061,9 +4061,13 @@
    "new_name": "six-teapots-tea-station-daqla-team",
    "original_name": "2026-11-22_001017_30804.jpg",
    "sha256": "94dc94940381af05dc24f3eb8d205ca2c296ffd3c63f7deb7eb733f0fce72751",
-   "status": "جاهز",
-   "review_flags": [],
-   "review_reasons": [],
+   "status": "للمراجعة",
+   "review_flags": [
+    "DN"
+   ],
+   "review_reasons": [
+    "اسم المشروب يحتاج تأكيد العميل"
+   ],
    "category": "drinks",
    "section_ar": "المشروبات",
    "group_id": "drinks-W2",
@@ -4072,15 +4076,15 @@
    "title_ar": "محطة أباريق الشاي والأعشاب",
    "alt_ar": "ستة أباريق زجاجية بمشروبات ساخنة متنوعة على قواعد بيضاء مخطوطة أمام طاقم بالدقلة",
    "alt_en": "Six glass teapots of assorted hot drinks on calligraphy stands in front of staff in daqla robes",
-   "description_ar": "طاولة بمفرش أبيض عليها ستة أباريق زجاجية (شاي حليب، أعشاب، نعناع، كركديه أحمر، شاي) على قواعد بيضاء مكتوب عليها عبارات ترحيب بالخط العربي، وخلفها ثلاثة من الطاقم بالدقلة والشماغ بلا وجوه.",
+   "description_ar": "ستة أباريق زجاجية بمشروبات مختلفة الألوان على قواعد بيضاء تحمل عبارات عربية عن الكرك والنعناع والشاي. خلفها دلّة ذهبية وأكواب ورقية وثلاثة من الطاقم بالدقلة.",
    "keywords": [
-    "أباريق شاي",
-    "مشروبات ساخنة",
-    "كركديه",
-    "شاي أعشاب",
+    "أباريق زجاجية",
+    "كرك",
+    "نعناع",
+    "شاي",
     "ركن ضيافة"
    ],
-   "logos_visible": "لا (أكواب ورقية صغيرة في الخلفية)",
+   "logos_visible": "Sultan على علبة بيضاء خلف الأباريق (جزئي، علامة منتج)",
    "faces_visible": "لا",
    "ai_enhanced": "لا",
    "overlay_removed": "لا",
@@ -5155,7 +5159,7 @@
    "title_ar": "مباشر خلف طاولة الدلال والتمر",
    "alt_ar": "مباشر بالدقلة الشعبية يقف خلف طاولة عليها دلال ذهبية وحامل تمر وقوارير ماء",
    "alt_en": "Attendant in a daqla robe stands behind a table of golden dallahs, a date stand and water bottles",
-   "description_ar": "مباشر بالدقلة السوداء المطرّزة والشماغ (بلا وجه) خلف طاولة بمفرش أبيض عليها دلال ذهبية وترامس وحامل تمر بطبقتين ومبخرتان وصفّان من قوارير الماء الصغيرة.",
+   "description_ar": "مباشر بالدقلة السوداء المطرّزة والشماغ (بلا وجه) خلف طاولة بمفرش أبيض عليها دلال ذهبية وترامس وحامل تمر بثلاث طبقات ومبخرتان وصفّان من قوارير الماء الصغيرة.",
    "keywords": [
     "مباشر",
     "دلال",
@@ -5524,7 +5528,7 @@
    "title_ar": "الدقلة الشعبية مع صينية القهوة",
    "alt_ar": "مباشر بالدقلة الشعبية السوداء المطرّزة والشماغ يقف خلف صينية عليها ترمس ذهبي وكاسات",
    "alt_en": "Attendant in an embroidered black daqla robe and shemagh stands behind a tray with a golden thermos and glasses",
-   "description_ar": "لقطة كاملة لمباشر بالدقلة السوداء بتطريز فضي على الصدر والأكمام وشماغ أحمر وكمامة وقفازات سوداء، أمامه صينية ذهبية عليها ترمس ذهبي وكاسات زجاجية، وخلفه كنبة خضراء وصور معلّقة.",
+   "description_ar": "لقطة كاملة لمباشر بالدقلة السوداء بتطريز فضي على الصدر والأكمام وشماغ أحمر وكمامة وقفازات سوداء، أمامه صينية بإطار ذهبي ومقابض فضية عليها ترمس ذهبي وكاسات زجاجية، وخلفه كنبة خضراء وصور معلّقة.",
    "keywords": [
     "الدقلة الشعبية",
     "زي الطاقم",
@@ -5788,7 +5792,7 @@
    "title_ar": "ضيافة اليوم الوطني",
    "alt_ar": "مباشران بوشاحين أخضرين خلف صينية تمر بين ترمسين ذهبيين في فعالية اليوم الوطني",
    "alt_en": "Two attendants wearing green scarves behind a tray of dates between two golden thermoses at a National Day event",
-   "description_ar": "مباشران بالثوب والشماغ ووشاحين أخضرين عليهما عبارة «عزنا بطبعنا» يقفان خلف صينية تمر بين ترمسين ذهبيين وأكواب صغيرة.",
+   "description_ar": "مباشران بالدقلة السوداء المطرّزة والشماغ وكمامات وقفازات، ووشاحين أخضرين عليهما شعار اليوم الوطني «عزنا بطبعنا»، يقفان خلف صينية تمر بين ترمسين ذهبيين وأكواب صغيرة.",
    "keywords": [
     "اليوم الوطني",
     "ضيافة فعاليات",
@@ -5796,7 +5800,7 @@
     "تمر",
     "قهوة سعودية"
    ],
-   "logos_visible": "شعار اليوم الوطني «عزنا بطبعنا» على الوشاحين",
+   "logos_visible": "شعار اليوم الوطني «عزنا بطبعنا» على الوشاحين (واضح)",
    "faces_visible": "رجال",
    "ai_enhanced": "لا",
    "overlay_removed": "لا",
@@ -6035,7 +6039,7 @@
     "مباشرين",
     "ضيافة شركات"
    ],
-   "logos_visible": "مصرف الإنماء — لوحة «عيد الإنماء» (واضح)",
+   "logos_visible": "الإنماء alinma (واضح)، ولوحة «عيد الإنماء»",
    "faces_visible": "رجال (بكمامات)",
    "ai_enhanced": "لا",
    "overlay_removed": "لا",
@@ -6123,7 +6127,7 @@
     "دلال",
     "ضيافة شركات"
    ],
-   "logos_visible": "مصرف الإنماء — «عيد الإنماء» (واضح)",
+   "logos_visible": "الإنماء alinma (واضح)، ولوحتا «عيد الإنماء»",
    "faces_visible": "رجال (بكمامات)",
    "ai_enhanced": "لا",
    "overlay_removed": "لا",
@@ -6320,7 +6324,7 @@
     "الدقلة",
     "جناح معرض"
    ],
-   "logos_visible": "الخطوط الحديدية السعودية SAR (واضح)",
+   "logos_visible": "SAR (واضح)",
    "faces_visible": "رجال (بكمامات)؛ مارّة",
    "ai_enhanced": "لا",
    "overlay_removed": "لا",
@@ -6400,7 +6404,7 @@
    "title_ar": "ضيافة جناح الخطوط الحديدية السعودية",
    "alt_ar": "مباشر بالدقلة وغترة بيضاء خلف منصة جناح الخطوط الحديدية السعودية SAR",
    "alt_en": "Attendant in a daqla robe and white ghutra behind the counter of the Saudi Arabia Railways (SAR) stand",
-   "description_ar": "مباشر بالدقلة السوداء وغترة بيضاء خلف منصة داكنة تحمل اسم «الخطوط الحديدية السعودية SAR» بالعربية والإنجليزية، أمام خلفية بيضاء بزخرفة صفراء.",
+   "description_ar": "مباشر بالدقلة السوداء وغترة بيضاء وكمامة خلف منصة داكنة مكتوب عليها «الخطوط الحديدية السعودية Saudi Arabia Railways»، أمامه ترمس ومطوية عليها رمز QR، وخلفه شبك أبيض بزخرفة صفراء.",
    "keywords": [
     "ضيافة معارض",
     "ضيافة شركات",
@@ -6408,7 +6412,7 @@
     "جناح معرض",
     "الدقلة"
    ],
-   "logos_visible": "الخطوط الحديدية السعودية SAR (واضح)",
+   "logos_visible": "الخطوط الحديدية السعودية Saudi Arabia Railways (واضح)، SAR على المطوية (جزئي)",
    "faces_visible": "رجل",
    "ai_enhanced": "لا",
    "overlay_removed": "لا",
@@ -6500,7 +6504,7 @@
     "شاي",
     "ضيافة"
    ],
-   "logos_visible": "لا",
+   "logos_visible": "جزئي — كتابة على بطاقة زرقاء عند القاعدة الأمامية؛ اسم الجهة غير مقروء.",
    "faces_visible": "مغطى بدائرة",
    "ai_enhanced": "لا",
    "overlay_removed": "لا",
@@ -6592,7 +6596,7 @@
     "مباشرين",
     "جناح معرض"
    ],
-   "logos_visible": "مجموعة تداول السعودية (واضح)، لافتة معرض التوظيف في الأعلى (جزئي)",
+   "logos_visible": "مجموعة تداول السعودية Saudi Tadawul Group (واضح)، KFUPM Career Fair 2025 معرض التوظيف (جزئي)، كفالة Kafalah (جزئي)",
    "faces_visible": "مغطاة بدوائر",
    "ai_enhanced": "لا",
    "overlay_removed": "لا",
@@ -6823,7 +6827,7 @@
    "title_ar": "صبّ القهوة على كاونتر متجر فاخر",
    "alt_ar": "صبّاب بالدقلة يصب القهوة من ترمس أسود في كوب أبيض أمام واجهة عرض زجاجية",
    "alt_en": "Server in a daqla robe pours coffee from a black thermos into a white cup in front of a glass display counter",
-   "description_ar": "لقطة قريبة لصبّاب بالدقلة المطرّزة والشماغ يميل ترمساً أسود مذهّباً فوق كوب أبيض صغير ويظهر خيط القهوة، أمام واجهة زجاجية تعرض علب عطور وقوارير.",
+   "description_ar": "لقطة قريبة لصبّاب بالدقلة المطرّزة والشماغ يميل ترمساً أسود مذهّباً فوق كوب أبيض صغير ويظهر خيط القهوة، أمام واجهة زجاجية عليها علب هدايا وقوارير ماء وأكياس Tom Ford.",
    "keywords": [
     "صب القهوة",
     "متاجر فاخرة",
@@ -6831,7 +6835,7 @@
     "ضيافة متاجر",
     "صباب"
    ],
-   "logos_visible": "علامات منتجات على الواجهة (Tom Ford بحسب قراءة الزميل)",
+   "logos_visible": "TOM FORD على أكياس الهدايا (جزئي)",
    "faces_visible": "رجل (بلا وجه)",
    "ai_enhanced": "لا",
    "overlay_removed": "لا",
@@ -7414,7 +7418,7 @@
    "title_ar": "مبخرتان وتنسيق ورد",
    "alt_ar": "مبخرتان فضيتان يتصاعد منهما البخور على جانبي تنسيق ورد ملوّن على طاولة رخامية",
    "alt_en": "Two silver incense burners with rising smoke flank a colourful flower arrangement on a marble table",
-   "description_ar": "مبخرتان فضيتان بقاعدتين ذهبيتين يتصاعد منهما دخان البخور، بينهما تنسيق ورد أحمر وأبيض وأصفر على أرضية رخامية، وخلفهما مباشر بالدقلة وضيوف واقفون.",
+   "description_ar": "على سطح فاتح مبخرتان فضيتان بتفاصيل ذهبية وبينهما باقة ورد حمراء وبيضاء وصفراء. يتصاعد الدخان أمام مباشر بدقلة سوداء، ويظهر أشخاص خلفه.",
    "keywords": [
     "مبخرة",
     "بخور",
@@ -8160,7 +8164,7 @@
    "title_ar": "ضيافة فعالية خارجية",
    "alt_ar": "مباشرون بالدقلة عند طاولة مفروشة بالسدو عليها دلال وسلال تمر في فعالية خارجية",
    "alt_en": "Attendants in daqla robes at a Sadu-covered table with dallahs and date baskets at an outdoor event",
-   "description_ar": "مباشرون بالدقلة والشماغ يقفون عند طاولة بمفرش سدو أحمر عليها دلال وسلال تمر بجوار سياج ملعب، وضيوف حولها، وفي المقدمة طاولة خضراء عليها شعار السيفين والنخلة وإبريق زجاجي طويل.",
+   "description_ar": "مباشرون بالدقلة والشماغ عند طاولة بمفرش سدو أحمر عليها دلال ومباخر ذهبية وسلال تمر بجوار سياج ملعب، وضيوف حولها، وفي المقدمة قاعدة دائرية مكسوّة بسدو أخضر عليها شعار السيفين والنخلة، وأمامها على العشب إبريق زجاجي بغطاء ذهبي.",
    "keywords": [
     "ضيافة فعاليات",
     "ضيافة خارجية",
@@ -8384,7 +8388,7 @@
    "title_ar": "طاولة دلال ومبخرة وكاسات",
    "alt_ar": "طاولة ضيافة عليها دلال ذهبية ومبخرة وصواني كاسات كريستال بجوار ممر سجاد بنفسجي",
    "alt_en": "Hospitality table with golden dallahs, a mabkhara and trays of crystal glasses beside a purple carpet walkway",
-   "description_ar": "طاولة بمفرش ذهبي فاتح عليها مبخرة ذهبية ودلال وصواني ذهبية بكاسات كريستال، وبجانبها نبتة وممر مفروش بسجاد بنفسجي.",
+   "description_ar": "طاولة بمفرش ذهبي فاتح عليها مبخرتان ذهبيتان ودلال وصواني ذهبية بكاسات كريستال، وبجانبها نبتة وممر مفروش بسجاد بنفسجي.",
    "keywords": [
     "طاولة ضيافة",
     "دلال",
@@ -8910,14 +8914,14 @@
    "group_shape": "عرضي 4:3",
    "group_common_width": 2048,
    "title_ar": "صينية حلا مشكّل من الأعلى",
-   "alt_ar": "صينية كبيرة مرصوصة بصفوف من الحلا والمعمول والتمر المحشي حول وعاء صغير",
-   "alt_en": "Large platter lined with rows of sweets, maamoul and stuffed dates around a small bowl",
-   "description_ar": "لقطة علوية لصينية كبيرة رُصّت فيها قطع الحلا المستديرة والمعمول والتمر في صفوف مائلة حول وعاء صغير مغطى في الوسط.",
+   "alt_ar": "صفوف مائلة من الحلا والتمر والمكسرات تحيط بوعاء صغير وسط صينية كبيرة",
+   "alt_en": "Diagonal rows of sweets, dates and nuts surround a small bowl on a large platter",
+   "description_ar": "صينية كبيرة تتوزع فيها قطع الحلا والتمر والمكسرات في صفوف مائلة على جانبي وعاء صغير مغطى في الوسط.",
    "keywords": [
     "حلا",
-    "معمول",
+    "مكسرات",
     "صينية حلا",
-    "تمر محشي",
+    "تمر",
     "ضيافة"
    ],
    "logos_visible": "لا",
@@ -8936,110 +8940,110 @@
    "master_file": "masters/sweets/assorted-sweets-platter-rows-top-view.jpg",
    "master_width": 2048,
    "master_height": 1536,
-   "master_bytes": 1275694,
+   "master_bytes": 1275686,
    "web_files": [
     {
      "file": "web/sweets/assorted-sweets-platter-rows-top-view-480.avif",
      "width": 480,
-     "bytes": 28518,
+     "bytes": 28514,
      "quality": "51",
      "within_budget": "yes"
     },
     {
      "file": "web/sweets/assorted-sweets-platter-rows-top-view-480.webp",
      "width": 480,
-     "bytes": 35826,
+     "bytes": 35822,
      "quality": "45",
      "within_budget": "NO"
     },
     {
      "file": "web/sweets/assorted-sweets-platter-rows-top-view-480.jpg",
      "width": 480,
-     "bytes": 45381,
+     "bytes": 45373,
      "quality": "64",
      "within_budget": "yes"
     },
     {
      "file": "web/sweets/assorted-sweets-platter-rows-top-view-768.avif",
      "width": 768,
-     "bytes": 123354,
+     "bytes": 123350,
      "quality": "72",
      "within_budget": "yes"
     },
     {
      "file": "web/sweets/assorted-sweets-platter-rows-top-view-768.webp",
      "width": 768,
-     "bytes": 163604,
+     "bytes": 163600,
      "quality": "88",
      "within_budget": "yes"
     },
     {
      "file": "web/sweets/assorted-sweets-platter-rows-top-view-768.jpg",
      "width": 768,
-     "bytes": 183396,
+     "bytes": 183388,
      "quality": "90",
      "within_budget": "yes"
     },
     {
      "file": "web/sweets/assorted-sweets-platter-rows-top-view-1080.avif",
      "width": 1080,
-     "bytes": 201297,
+     "bytes": 201293,
      "quality": "70",
      "within_budget": "yes"
     },
     {
      "file": "web/sweets/assorted-sweets-platter-rows-top-view-1080.webp",
      "width": 1080,
-     "bytes": 195648,
+     "bytes": 195644,
      "quality": "79",
      "within_budget": "yes"
     },
     {
      "file": "web/sweets/assorted-sweets-platter-rows-top-view-1080.jpg",
      "width": 1080,
-     "bytes": 200503,
+     "bytes": 200495,
      "quality": "73",
      "within_budget": "yes"
     },
     {
      "file": "web/sweets/assorted-sweets-platter-rows-top-view-1280.avif",
      "width": 1280,
-     "bytes": 199589,
+     "bytes": 199585,
      "quality": "63",
      "within_budget": "yes"
     },
     {
      "file": "web/sweets/assorted-sweets-platter-rows-top-view-1280.webp",
      "width": 1280,
-     "bytes": 200908,
+     "bytes": 200904,
      "quality": "69",
      "within_budget": "yes"
     },
     {
      "file": "web/sweets/assorted-sweets-platter-rows-top-view-1280.jpg",
      "width": 1280,
-     "bytes": 201761,
+     "bytes": 201753,
      "quality": "55",
      "within_budget": "yes"
     },
     {
      "file": "web/sweets/assorted-sweets-platter-rows-top-view-2048.avif",
      "width": 2048,
-     "bytes": 199456,
+     "bytes": 199452,
      "quality": "44",
      "within_budget": "yes"
     },
     {
      "file": "web/sweets/assorted-sweets-platter-rows-top-view-2048.webp",
      "width": 2048,
-     "bytes": 285650,
+     "bytes": 285646,
      "quality": "45",
      "within_budget": "NO"
     },
     {
      "file": "web/sweets/assorted-sweets-platter-rows-top-view-2048.jpg",
      "width": 2048,
-     "bytes": 387766,
+     "bytes": 387758,
      "quality": "50",
      "within_budget": "NO"
     }
@@ -9061,17 +9065,17 @@
    "group_shape": "عرضي 4:3",
    "group_common_width": 2048,
    "title_ar": "صينية حلا مشكّل",
-   "alt_ar": "صينية كبيرة مرصوصة بحلا ومعمول وشوكولاتة في حلقات دائرية يتوسطها التمر",
-   "alt_en": "Large platter of assorted sweets, maamoul and chocolates arranged in rings around dates",
-   "description_ar": "صينية كبيرة بحواف زرقاء رُصّت فيها قطع الحلا والمعمول والشوكولاتة والبسكويت في حلقات دائرية، وفي وسطها تمر.",
+   "alt_ar": "صينية بحافة زرقاء فيها حلقات من الحلا والشوكولاتة تتوسطها كومة تمر",
+   "alt_en": "A blue-rimmed tray holds rings of sweets and chocolates around a mound of dates",
+   "description_ar": "تنتظم قطع الحلا والبسكويت والشوكولاتة في حلقات حول تمر في وسط صينية بحافة زرقاء.",
    "keywords": [
     "حلا",
-    "معمول",
+    "بسكويت",
     "صينية حلا",
     "شوكولاتة",
-    "ضيافة"
+    "تمر"
    ],
-   "logos_visible": "نقش علامة على طرف الصينية (غير مقروء بوضوح)",
+   "logos_visible": "جزئي — نقش على الحافة الزرقاء للصينية؛ اسم الجهة غير مقروء.",
    "faces_visible": "لا",
    "ai_enhanced": "نعم",
    "overlay_removed": "لا",
@@ -9087,110 +9091,110 @@
    "master_file": "masters/sweets/assorted-sweets-platter-spiral.jpg",
    "master_width": 2048,
    "master_height": 1536,
-   "master_bytes": 993688,
+   "master_bytes": 993672,
    "web_files": [
     {
      "file": "web/sweets/assorted-sweets-platter-spiral-480.avif",
      "width": 480,
-     "bytes": 29081,
+     "bytes": 29073,
      "quality": "59",
      "within_budget": "yes"
     },
     {
      "file": "web/sweets/assorted-sweets-platter-spiral-480.webp",
      "width": 480,
-     "bytes": 29088,
+     "bytes": 29080,
      "quality": "65",
      "within_budget": "yes"
     },
     {
      "file": "web/sweets/assorted-sweets-platter-spiral-480.jpg",
      "width": 480,
-     "bytes": 45132,
+     "bytes": 45116,
      "quality": "78",
      "within_budget": "yes"
     },
     {
      "file": "web/sweets/assorted-sweets-platter-spiral-768.avif",
      "width": 768,
-     "bytes": 91644,
+     "bytes": 91636,
      "quality": "72",
      "within_budget": "yes"
     },
     {
      "file": "web/sweets/assorted-sweets-platter-spiral-768.webp",
      "width": 768,
-     "bytes": 116324,
+     "bytes": 116316,
      "quality": "88",
      "within_budget": "yes"
     },
     {
      "file": "web/sweets/assorted-sweets-platter-spiral-768.jpg",
      "width": 768,
-     "bytes": 141064,
+     "bytes": 141048,
      "quality": "90",
      "within_budget": "yes"
     },
     {
      "file": "web/sweets/assorted-sweets-platter-spiral-1080.avif",
      "width": 1080,
-     "bytes": 155840,
+     "bytes": 155832,
      "quality": "72",
      "within_budget": "yes"
     },
     {
      "file": "web/sweets/assorted-sweets-platter-spiral-1080.webp",
      "width": 1080,
-     "bytes": 193494,
+     "bytes": 193486,
      "quality": "88",
      "within_budget": "yes"
     },
     {
      "file": "web/sweets/assorted-sweets-platter-spiral-1080.jpg",
      "width": 1080,
-     "bytes": 201866,
+     "bytes": 201850,
      "quality": "85",
      "within_budget": "yes"
     },
     {
      "file": "web/sweets/assorted-sweets-platter-spiral-1280.avif",
      "width": 1280,
-     "bytes": 193358,
+     "bytes": 193350,
      "quality": "72",
      "within_budget": "yes"
     },
     {
      "file": "web/sweets/assorted-sweets-platter-spiral-1280.webp",
      "width": 1280,
-     "bytes": 201874,
+     "bytes": 201866,
      "quality": "84",
      "within_budget": "yes"
     },
     {
      "file": "web/sweets/assorted-sweets-platter-spiral-1280.jpg",
      "width": 1280,
-     "bytes": 203234,
+     "bytes": 203218,
      "quality": "76",
      "within_budget": "yes"
     },
     {
      "file": "web/sweets/assorted-sweets-platter-spiral-2048.avif",
      "width": 2048,
-     "bytes": 198574,
+     "bytes": 198566,
      "quality": "53",
      "within_budget": "yes"
     },
     {
      "file": "web/sweets/assorted-sweets-platter-spiral-2048.webp",
      "width": 2048,
-     "bytes": 201174,
+     "bytes": 201166,
      "quality": "56",
      "within_budget": "yes"
     },
     {
      "file": "web/sweets/assorted-sweets-platter-spiral-2048.jpg",
      "width": 2048,
-     "bytes": 274073,
+     "bytes": 274057,
      "quality": "50",
      "within_budget": "NO"
     }
@@ -9212,13 +9216,12 @@
    "group_shape": "مربع 1:1",
    "group_common_width": 2048,
    "title_ar": "تشكيلة صواني الحلا",
-   "alt_ar": "تشكيلة من صواني الحلا والبقلاوة والمعمول والشوكولاتة مرتّبة على طاولة بيضاء",
-   "alt_en": "An assortment of trays of sweets, baklava, maamoul and chocolates arranged on a white table",
-   "description_ar": "لقطة علوية لصوانٍ ذهبية مستديرة وأخرى مربعة مليئة بالبقلاوة والمعمول والشوكولاتة وكرات الحلا بالفستق على طاولة بيضاء.",
+   "alt_ar": "صوانٍ مستديرة ومستطيلة فيها قطع شوكولاتة وحلا مزيّن بالمكسرات على سطح أبيض",
+   "alt_en": "Round and rectangular trays of chocolates and nut-topped sweets on a white surface",
+   "description_ar": "تجاور الصواني المستديرة المزخرفة صواني مستطيلة فيها صفوف من قطع الحلا والشوكولاتة، وتظهر مكسرات خضراء على بعض القطع.",
    "keywords": [
     "حلا",
-    "بقلاوة",
-    "معمول",
+    "مكسرات",
     "شوكولاتة",
     "صواني ضيافة"
    ],
@@ -9238,110 +9241,110 @@
    "master_file": "masters/sweets/assorted-sweets-trays-display.jpg",
    "master_width": 2048,
    "master_height": 2048,
-   "master_bytes": 1729447,
+   "master_bytes": 1729442,
    "web_files": [
     {
      "file": "web/sweets/assorted-sweets-trays-display-480.avif",
      "width": 480,
-     "bytes": 28504,
+     "bytes": 28501,
      "quality": "41",
      "within_budget": "yes"
     },
     {
      "file": "web/sweets/assorted-sweets-trays-display-480.webp",
      "width": 480,
-     "bytes": 49374,
+     "bytes": 49370,
      "quality": "45",
      "within_budget": "NO"
     },
     {
      "file": "web/sweets/assorted-sweets-trays-display-480.jpg",
      "width": 480,
-     "bytes": 51497,
+     "bytes": 51492,
      "quality": "50",
      "within_budget": "NO"
     },
     {
      "file": "web/sweets/assorted-sweets-trays-display-768.avif",
      "width": 768,
-     "bytes": 167429,
+     "bytes": 167426,
      "quality": "72",
      "within_budget": "yes"
     },
     {
      "file": "web/sweets/assorted-sweets-trays-display-768.webp",
      "width": 768,
-     "bytes": 200340,
+     "bytes": 200336,
      "quality": "86",
      "within_budget": "yes"
     },
     {
      "file": "web/sweets/assorted-sweets-trays-display-768.jpg",
      "width": 768,
-     "bytes": 202061,
+     "bytes": 202056,
      "quality": "84",
      "within_budget": "yes"
     },
     {
      "file": "web/sweets/assorted-sweets-trays-display-1080.avif",
      "width": 1080,
-     "bytes": 201077,
+     "bytes": 201074,
      "quality": "61",
      "within_budget": "yes"
     },
     {
      "file": "web/sweets/assorted-sweets-trays-display-1080.webp",
      "width": 1080,
-     "bytes": 202802,
+     "bytes": 202798,
      "quality": "59",
      "within_budget": "yes"
     },
     {
      "file": "web/sweets/assorted-sweets-trays-display-1080.jpg",
      "width": 1080,
-     "bytes": 203511,
+     "bytes": 203506,
      "quality": "52",
      "within_budget": "yes"
     },
     {
      "file": "web/sweets/assorted-sweets-trays-display-1280.avif",
      "width": 1280,
-     "bytes": 195409,
+     "bytes": 195406,
      "quality": "53",
      "within_budget": "yes"
     },
     {
      "file": "web/sweets/assorted-sweets-trays-display-1280.webp",
      "width": 1280,
-     "bytes": 219860,
+     "bytes": 219856,
      "quality": "45",
      "within_budget": "NO"
     },
     {
      "file": "web/sweets/assorted-sweets-trays-display-1280.jpg",
      "width": 1280,
-     "bytes": 262215,
+     "bytes": 262210,
      "quality": "50",
      "within_budget": "NO"
     },
     {
      "file": "web/sweets/assorted-sweets-trays-display-2048.avif",
      "width": 2048,
-     "bytes": 195629,
+     "bytes": 195626,
      "quality": "34",
      "within_budget": "yes"
     },
     {
      "file": "web/sweets/assorted-sweets-trays-display-2048.webp",
      "width": 2048,
-     "bytes": 405086,
+     "bytes": 405082,
      "quality": "45",
      "within_budget": "NO"
     },
     {
      "file": "web/sweets/assorted-sweets-trays-display-2048.jpg",
      "width": 2048,
-     "bytes": 538591,
+     "bytes": 538586,
      "quality": "50",
      "within_budget": "NO"
     }
@@ -9373,7 +9376,7 @@
     "مكسرات",
     "ضيافة"
    ],
-   "logos_visible": "دارنا DARNA — مورّد الحلا (واضح)",
+   "logos_visible": "مخبوزات وحلويات دارنا / DARNA SWEET BAKERY — واضح على غطاء العلبة",
    "faces_visible": "لا",
    "ai_enhanced": "نعم",
    "overlay_removed": "لا",
@@ -9524,7 +9527,7 @@
     "هدايا ضيافة",
     "ضيافة"
    ],
-   "logos_visible": "دارنا DARNA — مورّد الحلا (واضح)",
+   "logos_visible": "مخبوزات وحلويات دارنا / DARNA — واضح على العبوات المزهّرة",
    "faces_visible": "لا",
    "ai_enhanced": "نعم",
    "overlay_removed": "لا",
@@ -9665,13 +9668,13 @@
    "group_shape": "طولي 3:4",
    "group_common_width": 1536,
    "title_ar": "صينية حلا ذهبية",
-   "alt_ar": "صينية ذهبية مرصوصة بحلا ومعمول في حلقات يتوسطها تمر محشي",
-   "alt_en": "Golden tray of sweets and maamoul arranged in rings around stuffed dates",
-   "description_ar": "صينية مستطيلة بإطار ذهبي رُصّت فيها قطع الحلا والمعمول بألوان ذهبية وخضراء في حلقات، ويتوسطها تمر.",
+   "alt_ar": "صفوف دائرية من الحلا تحيط بالتمر في صينية مستطيلة بإطار ذهبي",
+   "alt_en": "Rings of sweets surround dates in a rectangular gold-framed tray",
+   "description_ar": "تنتظم قطع حلا بألوان ذهبية وبنية وخضراء في حلقات حول التمر وسط صينية مستطيلة بإطار ذهبي.",
    "keywords": [
     "حلا",
     "صينية حلا",
-    "معمول",
+    "إطار ذهبي",
     "تمر",
     "ضيافة مناسبات"
    ],
@@ -9691,110 +9694,110 @@
    "master_file": "masters/sweets/sweets-gold-tray-dates-center.jpg",
    "master_width": 1536,
    "master_height": 2048,
-   "master_bytes": 931519,
+   "master_bytes": 931532,
    "web_files": [
     {
      "file": "web/sweets/sweets-gold-tray-dates-center-480.avif",
      "width": 480,
-     "bytes": 27962,
+     "bytes": 27969,
      "quality": "44",
      "within_budget": "yes"
     },
     {
      "file": "web/sweets/sweets-gold-tray-dates-center-480.webp",
      "width": 480,
-     "bytes": 38258,
+     "bytes": 38266,
      "quality": "45",
      "within_budget": "NO"
     },
     {
      "file": "web/sweets/sweets-gold-tray-dates-center-480.jpg",
      "width": 480,
-     "bytes": 49281,
+     "bytes": 49294,
      "quality": "50",
      "within_budget": "NO"
     },
     {
      "file": "web/sweets/sweets-gold-tray-dates-center-768.avif",
      "width": 768,
-     "bytes": 133917,
+     "bytes": 133924,
      "quality": "72",
      "within_budget": "yes"
     },
     {
      "file": "web/sweets/sweets-gold-tray-dates-center-768.webp",
      "width": 768,
-     "bytes": 171858,
+     "bytes": 171866,
      "quality": "88",
      "within_budget": "yes"
     },
     {
      "file": "web/sweets/sweets-gold-tray-dates-center-768.jpg",
      "width": 768,
-     "bytes": 198694,
+     "bytes": 198707,
      "quality": "87",
      "within_budget": "yes"
     },
     {
      "file": "web/sweets/sweets-gold-tray-dates-center-1080.avif",
      "width": 1080,
-     "bytes": 200523,
+     "bytes": 200530,
      "quality": "71",
      "within_budget": "yes"
     },
     {
      "file": "web/sweets/sweets-gold-tray-dates-center-1080.webp",
      "width": 1080,
-     "bytes": 203122,
+     "bytes": 203130,
      "quality": "83",
      "within_budget": "yes"
     },
     {
      "file": "web/sweets/sweets-gold-tray-dates-center-1080.jpg",
      "width": 1080,
-     "bytes": 200669,
+     "bytes": 200682,
      "quality": "67",
      "within_budget": "yes"
     },
     {
      "file": "web/sweets/sweets-gold-tray-dates-center-1280.avif",
      "width": 1280,
-     "bytes": 198007,
+     "bytes": 198014,
      "quality": "63",
      "within_budget": "yes"
     },
     {
      "file": "web/sweets/sweets-gold-tray-dates-center-1280.webp",
      "width": 1280,
-     "bytes": 197928,
+     "bytes": 197936,
      "quality": "77",
      "within_budget": "yes"
     },
     {
      "file": "web/sweets/sweets-gold-tray-dates-center-1280.jpg",
      "width": 1280,
-     "bytes": 205363,
+     "bytes": 205376,
      "quality": "50",
      "within_budget": "NO"
     },
     {
      "file": "web/sweets/sweets-gold-tray-dates-center-1536.avif",
      "width": 1536,
-     "bytes": 201746,
+     "bytes": 201753,
      "quality": "57",
      "within_budget": "yes"
     },
     {
      "file": "web/sweets/sweets-gold-tray-dates-center-1536.webp",
      "width": 1536,
-     "bytes": 202332,
+     "bytes": 202340,
      "quality": "66",
      "within_budget": "yes"
     },
     {
      "file": "web/sweets/sweets-gold-tray-dates-center-1536.jpg",
      "width": 1536,
-     "bytes": 261130,
+     "bytes": 261143,
      "quality": "50",
      "within_budget": "NO"
     }
@@ -9955,29 +9958,33 @@
    "team_reviewer_round1": "claude"
   },
   {
-   "new_name": "teapots-gold-lattice-stands-pouring-hands",
+   "new_name": "glass-teapots-gold-stands-hand-holding-cup",
    "original_name": "2026-11-22_002302_30896.jpg",
    "sha256": "e377f32f9c12f14c77b70feb6a31bf0c9df572bed08b7e37bc7718dc28086d99",
-   "status": "جاهز",
-   "review_flags": [],
-   "review_reasons": [],
+   "status": "للمراجعة",
+   "review_flags": [
+    "DN"
+   ],
+   "review_reasons": [
+    "اسم المشروب يحتاج تأكيد العميل"
+   ],
    "category": "drinks",
    "section_ar": "المشروبات",
    "group_id": "drinks-P45",
    "group_shape": "طولي 4:5",
    "group_common_width": 705,
    "title_ar": "ركن الأباريق الذهبي",
-   "alt_ar": "أباريق زجاجية بمشروبات ملوّنة على قواعد ذهبية مخرّمة ويد تصب في كوب",
-   "alt_en": "Glass teapots of colourful drinks on gold lattice stands while a hand pours into a cup",
-   "description_ar": "ركن مشروبات بأباريق زجاجية (شاي حليب، مشروب أصفر، أحمر، أعشاب بالليمون) على قواعد ذهبية مخرّمة فوق صينية ذهبية طويلة، ويد رجل تمسك كوباً وأخرى تمتد إلى إبريق.",
+   "alt_ar": "يد تمسك كوباً بجانب أباريق زجاجية بمشروبات ملوّنة على قواعد ذهبية مخرّمة",
+   "alt_en": "A hand holds a cup beside glass teapots of colourful drinks on gold lattice stands",
+   "description_ar": "أباريق زجاجية بمشروبات صفراء وبيضاء وكهرمانية وداكنة على قواعد ذهبية مخرّمة. تظهر شرائح حمضيات في أحدها ويد تمسك كوباً وأخرى ممتدة فوق الأباريق.",
    "keywords": [
-    "أباريق شاي",
-    "مشروبات ساخنة",
+    "أباريق زجاجية",
+    "قواعد ذهبية",
     "ركن مشروبات",
-    "شاي حليب",
+    "أكواب",
     "ضيافة"
    ],
-   "logos_visible": "طباعة على الأكواب غير مقروءة",
+   "logos_visible": "جزئي — طباعة على الأكواب؛ اسم الجهة غير مقروء.",
    "faces_visible": "أيدٍ فقط",
    "ai_enhanced": "لا",
    "overlay_removed": "لا",
@@ -9990,50 +9997,50 @@
    "src_width": 720,
    "src_height": 881,
    "src_bytes": 164432,
-   "master_file": "masters/drinks/teapots-gold-lattice-stands-pouring-hands.jpg",
+   "master_file": "masters/drinks/glass-teapots-gold-stands-hand-holding-cup.jpg",
    "master_width": 705,
    "master_height": 881,
-   "master_bytes": 269485,
+   "master_bytes": 269505,
    "web_files": [
     {
-     "file": "web/drinks/teapots-gold-lattice-stands-pouring-hands-480.avif",
+     "file": "web/drinks/glass-teapots-gold-stands-hand-holding-cup-480.avif",
      "width": 480,
-     "bytes": 28030,
+     "bytes": 28040,
      "quality": "39",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/teapots-gold-lattice-stands-pouring-hands-480.webp",
+     "file": "web/drinks/glass-teapots-gold-stands-hand-holding-cup-480.webp",
      "width": 480,
-     "bytes": 51798,
+     "bytes": 51808,
      "quality": "45",
      "within_budget": "NO"
     },
     {
-     "file": "web/drinks/teapots-gold-lattice-stands-pouring-hands-480.jpg",
+     "file": "web/drinks/glass-teapots-gold-stands-hand-holding-cup-480.jpg",
      "width": 480,
-     "bytes": 58525,
+     "bytes": 58545,
      "quality": "50",
      "within_budget": "NO"
     },
     {
-     "file": "web/drinks/teapots-gold-lattice-stands-pouring-hands-705.avif",
+     "file": "web/drinks/glass-teapots-gold-stands-hand-holding-cup-705.avif",
      "width": 705,
-     "bytes": 129632,
+     "bytes": 129642,
      "quality": "72",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/teapots-gold-lattice-stands-pouring-hands-705.webp",
+     "file": "web/drinks/glass-teapots-gold-stands-hand-holding-cup-705.webp",
      "width": 705,
-     "bytes": 189248,
+     "bytes": 189258,
      "quality": "88",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/teapots-gold-lattice-stands-pouring-hands-705.jpg",
+     "file": "web/drinks/glass-teapots-gold-stands-hand-holding-cup-705.jpg",
      "width": 705,
-     "bytes": 198860,
+     "bytes": 198880,
      "quality": "90",
      "within_budget": "yes"
     }
@@ -10046,9 +10053,13 @@
    "new_name": "colored-teapots-gold-stands-row",
    "original_name": "2026-11-22_002302_30897.jpg",
    "sha256": "c35a6fdf2679fc23a59c0c45e4124e1b8caec964cd9b96179c6b068079e87650",
-   "status": "جاهز",
-   "review_flags": [],
-   "review_reasons": [],
+   "status": "للمراجعة",
+   "review_flags": [
+    "DN"
+   ],
+   "review_reasons": [
+    "اسم المشروب يحتاج تأكيد العميل"
+   ],
    "category": "drinks",
    "section_ar": "المشروبات",
    "group_id": "drinks-P45",
@@ -10059,11 +10070,10 @@
    "alt_en": "A row of glass teapots with colourful drinks on gold lattice stands over an embroidered runner",
    "description_ar": "خمسة أباريق زجاجية بمقابض ذهبية فيها مشروبات حمراء وصفراء وبيضاء على قواعد ذهبية مخرّمة، فوق مفرش أبيض مطرّز بالذهبي، وخلفها رفوف دلال.",
    "keywords": [
-    "أباريق شاي",
-    "مشروبات",
-    "كركديه",
-    "ركن ضيافة",
-    "ضيافة"
+    "أباريق زجاجية",
+    "مشروبات ملوّنة",
+    "قواعد ذهبية",
+    "ركن ضيافة"
    ],
    "logos_visible": "لا",
    "faces_visible": "لا",
@@ -10173,26 +10183,30 @@
    "team_reviewer_round1": "claude"
   },
   {
-   "new_name": "milk-tea-herbal-teapots-marble-table",
+   "new_name": "milk-tea-glass-teapots-gold-stands-white-counter",
    "original_name": "2026-11-22_002526_30921.jpg",
    "sha256": "3b049fa5014ca378aaf71ef45276780e56c1c0c0fc7037843b787b3b95e53656",
-   "status": "جاهز",
-   "review_flags": [],
-   "review_reasons": [],
+   "status": "للمراجعة",
+   "review_flags": [
+    "DN"
+   ],
+   "review_reasons": [
+    "اسم المشروب يحتاج تأكيد العميل"
+   ],
    "category": "drinks",
    "section_ar": "المشروبات",
    "group_id": "drinks-P45",
    "group_shape": "طولي 4:5",
    "group_common_width": 705,
    "title_ar": "أباريق المشروبات الساخنة",
-   "alt_ar": "صف أباريق زجاجية بشاي حليب ومشروبات صفراء وحمراء على قواعد ذهبية فوق طاولة رخامية",
-   "alt_en": "A row of glass teapots with milk tea and yellow and red drinks on gold stands on a marble table",
-   "description_ar": "ستة أباريق زجاجية بمقابض ذهبية على قواعد ذهبية مخرّمة فوق طاولة رخام أبيض؛ الأقرب شاي بالحليب ثم مشروب أصفر ثم أحمر، وفي الخلفية واجهة زجاجية.",
+   "alt_ar": "صف أباريق زجاجية بمقابض وقواعد ذهبية فيها شاي حليب ومشروبات صفراء وداكنة على سطح أبيض",
+   "alt_en": "A row of glass teapots with gold handles and stands holding milk tea and yellow and dark drinks on a white counter",
+   "description_ar": "ستة أباريق زجاجية بمقابض وقواعد ذهبية على سطح أبيض بعروق رمادية. في المقدمة مشروب بني فاتح وخلفه مشروبات صفراء وداكنة أمام واجهة زجاجية.",
    "keywords": [
     "شاي حليب",
-    "كرك",
-    "أباريق",
+    "أباريق زجاجية",
     "مشروبات ساخنة",
+    "ركن مشروبات",
     "ضيافة"
    ],
    "logos_visible": "لا",
@@ -10208,113 +10222,113 @@
    "src_width": 1033,
    "src_height": 1280,
    "src_bytes": 163867,
-   "master_file": "masters/drinks/milk-tea-herbal-teapots-marble-table.jpg",
+   "master_file": "masters/drinks/milk-tea-glass-teapots-gold-stands-white-counter.jpg",
    "master_width": 1638,
    "master_height": 2048,
-   "master_bytes": 669112,
+   "master_bytes": 669125,
    "web_files": [
     {
-     "file": "web/drinks/milk-tea-herbal-teapots-marble-table-480.avif",
+     "file": "web/drinks/milk-tea-glass-teapots-gold-stands-white-counter-480.avif",
      "width": 480,
-     "bytes": 29145,
+     "bytes": 29152,
      "quality": "53",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/milk-tea-herbal-teapots-marble-table-480.webp",
+     "file": "web/drinks/milk-tea-glass-teapots-gold-stands-white-counter-480.webp",
      "width": 480,
-     "bytes": 30784,
+     "bytes": 30792,
      "quality": "45",
      "within_budget": "NO"
     },
     {
-     "file": "web/drinks/milk-tea-herbal-teapots-marble-table-480.jpg",
+     "file": "web/drinks/milk-tea-glass-teapots-gold-stands-white-counter-480.jpg",
      "width": 480,
-     "bytes": 45363,
+     "bytes": 45376,
      "quality": "61",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/milk-tea-herbal-teapots-marble-table-705.avif",
+     "file": "web/drinks/milk-tea-glass-teapots-gold-stands-white-counter-705.avif",
      "width": 705,
-     "bytes": 78421,
+     "bytes": 78428,
      "quality": "72",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/milk-tea-herbal-teapots-marble-table-705.webp",
+     "file": "web/drinks/milk-tea-glass-teapots-gold-stands-white-counter-705.webp",
      "width": 705,
-     "bytes": 100474,
+     "bytes": 100482,
      "quality": "88",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/milk-tea-herbal-teapots-marble-table-705.jpg",
+     "file": "web/drinks/milk-tea-glass-teapots-gold-stands-white-counter-705.jpg",
      "width": 705,
-     "bytes": 143856,
+     "bytes": 143869,
      "quality": "90",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/milk-tea-herbal-teapots-marble-table-768.avif",
+     "file": "web/drinks/milk-tea-glass-teapots-gold-stands-white-counter-768.avif",
      "width": 768,
-     "bytes": 86286,
+     "bytes": 86293,
      "quality": "72",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/milk-tea-herbal-teapots-marble-table-768.webp",
+     "file": "web/drinks/milk-tea-glass-teapots-gold-stands-white-counter-768.webp",
      "width": 768,
-     "bytes": 111608,
+     "bytes": 111616,
      "quality": "88",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/milk-tea-herbal-teapots-marble-table-768.jpg",
+     "file": "web/drinks/milk-tea-glass-teapots-gold-stands-white-counter-768.jpg",
      "width": 768,
-     "bytes": 161213,
+     "bytes": 161226,
      "quality": "90",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/milk-tea-herbal-teapots-marble-table-1080.avif",
+     "file": "web/drinks/milk-tea-glass-teapots-gold-stands-white-counter-1080.avif",
      "width": 1080,
-     "bytes": 126499,
+     "bytes": 126506,
      "quality": "72",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/milk-tea-herbal-teapots-marble-table-1080.webp",
+     "file": "web/drinks/milk-tea-glass-teapots-gold-stands-white-counter-1080.webp",
      "width": 1080,
-     "bytes": 164822,
+     "bytes": 164830,
      "quality": "88",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/milk-tea-herbal-teapots-marble-table-1080.jpg",
+     "file": "web/drinks/milk-tea-glass-teapots-gold-stands-white-counter-1080.jpg",
      "width": 1080,
-     "bytes": 203829,
+     "bytes": 203842,
      "quality": "83",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/milk-tea-herbal-teapots-marble-table-1280.avif",
+     "file": "web/drinks/milk-tea-glass-teapots-gold-stands-white-counter-1280.avif",
      "width": 1280,
-     "bytes": 153083,
+     "bytes": 153090,
      "quality": "72",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/milk-tea-herbal-teapots-marble-table-1280.webp",
+     "file": "web/drinks/milk-tea-glass-teapots-gold-stands-white-counter-1280.webp",
      "width": 1280,
-     "bytes": 199328,
+     "bytes": 199336,
      "quality": "88",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/milk-tea-herbal-teapots-marble-table-1280.jpg",
+     "file": "web/drinks/milk-tea-glass-teapots-gold-stands-white-counter-1280.jpg",
      "width": 1280,
-     "bytes": 202657,
+     "bytes": 202670,
      "quality": "73",
      "within_budget": "yes"
     }
@@ -10336,9 +10350,9 @@
    "group_shape": "عرضي 16:9",
    "group_common_width": 1280,
    "title_ar": "كابتشينو",
-   "alt_ar": "أكواب كابتشينو بيضاء برغوة ورشة كاكاو على صينية فضية مع لوحة باسم المشروب",
-   "alt_en": "White cappuccino cups with foam and cocoa dusting on a silver tray with a name card",
-   "description_ar": "لقطة مقرّبة لأكواب كابتشينو بيضاء على صحون فوق صينية فضية، برغوة ورشة كاكاو، وخلفها لوحة صغيرة مكتوب عليها «كابتشينو».",
+   "alt_ar": "أكواب كابتشينو برغوة ورشة بنية على صينية فضية أمام بطاقة باسم المشروب",
+   "alt_en": "Cups of cappuccino with foam and brown dusting on a silver tray in front of a drink label",
+   "description_ar": "أكواب بيضاء على صحون فوق صينية فضية، وعلى الرغوة رشة بنية. خلف الأكواب بطاقة مكتوب عليها «كابتشينو / CAPPUCCINO».",
    "keywords": [
     "كابتشينو",
     "مشروبات ساخنة",
@@ -10362,89 +10376,89 @@
    "master_file": "masters/drinks/cappuccino-cups-tray.jpg",
    "master_width": 2048,
    "master_height": 1152,
-   "master_bytes": 450812,
+   "master_bytes": 450799,
    "web_files": [
     {
      "file": "web/drinks/cappuccino-cups-tray-480.avif",
      "width": 480,
-     "bytes": 25362,
+     "bytes": 25355,
      "quality": "72",
      "within_budget": "yes"
     },
     {
      "file": "web/drinks/cappuccino-cups-tray-480.webp",
      "width": 480,
-     "bytes": 28928,
+     "bytes": 28920,
      "quality": "86",
      "within_budget": "yes"
     },
     {
      "file": "web/drinks/cappuccino-cups-tray-480.jpg",
      "width": 480,
-     "bytes": 42418,
+     "bytes": 42405,
      "quality": "90",
      "within_budget": "yes"
     },
     {
      "file": "web/drinks/cappuccino-cups-tray-768.avif",
      "width": 768,
-     "bytes": 44231,
+     "bytes": 44224,
      "quality": "72",
      "within_budget": "yes"
     },
     {
      "file": "web/drinks/cappuccino-cups-tray-768.webp",
      "width": 768,
-     "bytes": 55370,
+     "bytes": 55362,
      "quality": "88",
      "within_budget": "yes"
     },
     {
      "file": "web/drinks/cappuccino-cups-tray-768.jpg",
      "width": 768,
-     "bytes": 80895,
+     "bytes": 80882,
      "quality": "90",
      "within_budget": "yes"
     },
     {
      "file": "web/drinks/cappuccino-cups-tray-1080.avif",
      "width": 1080,
-     "bytes": 66399,
+     "bytes": 66392,
      "quality": "72",
      "within_budget": "yes"
     },
     {
      "file": "web/drinks/cappuccino-cups-tray-1080.webp",
      "width": 1080,
-     "bytes": 85048,
+     "bytes": 85040,
      "quality": "88",
      "within_budget": "yes"
     },
     {
      "file": "web/drinks/cappuccino-cups-tray-1080.jpg",
      "width": 1080,
-     "bytes": 130821,
+     "bytes": 130808,
      "quality": "90",
      "within_budget": "yes"
     },
     {
      "file": "web/drinks/cappuccino-cups-tray-1280.avif",
      "width": 1280,
-     "bytes": 80451,
+     "bytes": 80444,
      "quality": "72",
      "within_budget": "yes"
     },
     {
      "file": "web/drinks/cappuccino-cups-tray-1280.webp",
      "width": 1280,
-     "bytes": 103946,
+     "bytes": 103938,
      "quality": "88",
      "within_budget": "yes"
     },
     {
      "file": "web/drinks/cappuccino-cups-tray-1280.jpg",
      "width": 1280,
-     "bytes": 161449,
+     "bytes": 161436,
      "quality": "90",
      "within_budget": "yes"
     }
@@ -10466,15 +10480,15 @@
    "group_shape": "عرضي 16:9",
    "group_common_width": 1280,
    "title_ar": "شاي",
-   "alt_ar": "أكواب شاي أحمر وأخضر على صينية مرايا مزيّنة بورد وردي مع لوحة «شاي»",
-   "alt_en": "Glasses of red and green tea on a mirrored tray decorated with pink roses and a tea card",
-   "description_ar": "صينية بسطح مرآة وحافة ذهبية عليها أكواب زجاجية بشاي أحمر وأخضر، ومزهرية ورد وردي ولوحة صغيرة «TEA شاي»، تحملها مباشرة بقفازات دانتيل.",
+   "alt_ar": "أكواب شاي فاتح وداكن على صينية بحافة ذهبية بجانب باقة ورد وردي",
+   "alt_en": "Glasses of light and dark tea on a gold-rimmed tray beside pink roses",
+   "description_ar": "مباشرة بقفازات دانتيل تحمل صينية بسطح عاكس وحافة ذهبية، عليها أكواب شاي فاتح وداكن وباقة ورد وردي وبطاقة مكتوب عليها TEA.",
    "keywords": [
     "شاي",
-    "شاي أخضر",
+    "أكواب زجاجية",
     "ضيافة نسائية",
     "صينية",
-    "منيو"
+    "ورد"
    ],
    "logos_visible": "لا",
    "faces_visible": "لا",
@@ -10492,89 +10506,89 @@
    "master_file": "masters/drinks/tea-glasses-tray-roses.jpg",
    "master_width": 1280,
    "master_height": 720,
-   "master_bytes": 251126,
+   "master_bytes": 251109,
    "web_files": [
     {
      "file": "web/drinks/tea-glasses-tray-roses-480.avif",
      "width": 480,
-     "bytes": 28886,
+     "bytes": 28877,
      "quality": "65",
      "within_budget": "yes"
     },
     {
      "file": "web/drinks/tea-glasses-tray-roses-480.webp",
      "width": 480,
-     "bytes": 28600,
+     "bytes": 28590,
      "quality": "76",
      "within_budget": "yes"
     },
     {
      "file": "web/drinks/tea-glasses-tray-roses-480.jpg",
      "width": 480,
-     "bytes": 45240,
+     "bytes": 45223,
      "quality": "86",
      "within_budget": "yes"
     },
     {
      "file": "web/drinks/tea-glasses-tray-roses-768.avif",
      "width": 768,
-     "bytes": 64501,
+     "bytes": 64492,
      "quality": "72",
      "within_budget": "yes"
     },
     {
      "file": "web/drinks/tea-glasses-tray-roses-768.webp",
      "width": 768,
-     "bytes": 79852,
+     "bytes": 79842,
      "quality": "88",
      "within_budget": "yes"
     },
     {
      "file": "web/drinks/tea-glasses-tray-roses-768.jpg",
      "width": 768,
-     "bytes": 103058,
+     "bytes": 103041,
      "quality": "90",
      "within_budget": "yes"
     },
     {
      "file": "web/drinks/tea-glasses-tray-roses-1080.avif",
      "width": 1080,
-     "bytes": 98637,
+     "bytes": 98628,
      "quality": "72",
      "within_budget": "yes"
     },
     {
      "file": "web/drinks/tea-glasses-tray-roses-1080.webp",
      "width": 1080,
-     "bytes": 120926,
+     "bytes": 120916,
      "quality": "88",
      "within_budget": "yes"
     },
     {
      "file": "web/drinks/tea-glasses-tray-roses-1080.jpg",
      "width": 1080,
-     "bytes": 169041,
+     "bytes": 169024,
      "quality": "90",
      "within_budget": "yes"
     },
     {
      "file": "web/drinks/tea-glasses-tray-roses-1280.avif",
      "width": 1280,
-     "bytes": 111201,
+     "bytes": 111192,
      "quality": "72",
      "within_budget": "yes"
     },
     {
      "file": "web/drinks/tea-glasses-tray-roses-1280.webp",
      "width": 1280,
-     "bytes": 143488,
+     "bytes": 143478,
      "quality": "88",
      "within_budget": "yes"
     },
     {
      "file": "web/drinks/tea-glasses-tray-roses-1280.jpg",
      "width": 1280,
-     "bytes": 186360,
+     "bytes": 186343,
      "quality": "90",
      "within_budget": "yes"
     }
@@ -10601,7 +10615,7 @@
    "description_ar": "لقطة مقرّبة لكاسات زجاجية مضلّعة بسيقان قصيرة فيها مشروبات زرقاء ووردية وبرتقالية بشرائح ليمون، ولوحة «المشروب الترحيبي»، وورد وردي.",
    "keywords": [
     "مشروب ترحيبي",
-    "عصائر",
+    "مشروبات ملوّنة",
     "ضيافة نسائية",
     "كاسات",
     "استقبال"
@@ -10733,10 +10747,10 @@
     "مشروب ترحيبي",
     "مباشرات",
     "ضيافة نسائية",
-    "عصائر",
+    "كاسات ملوّنة",
     "صينية"
    ],
-   "logos_visible": "كيس بعلامة LEE أسفل الصورة",
+   "logos_visible": "LEE على الكيس أسفل الصينية (واضح)؛ الكتابة الأصغر غير مقروءة",
    "faces_visible": "لا",
    "ai_enhanced": "لا",
    "overlay_removed": "لا",
@@ -10847,9 +10861,13 @@
    "new_name": "red-orange-juice-glasses-tray",
    "original_name": "2026-11-22_005324_30931.jpg",
    "sha256": "110567d39c297c76a08f73b5983a0b68c47e68cfed46b012411eb6e09e08d366",
-   "status": "جاهز",
-   "review_flags": [],
-   "review_reasons": [],
+   "status": "للمراجعة",
+   "review_flags": [
+    "DN"
+   ],
+   "review_reasons": [
+    "اسم المشروب يحتاج تأكيد العميل"
+   ],
    "category": "drinks",
    "section_ar": "المشروبات",
    "group_id": "drinks-W",
@@ -10858,7 +10876,7 @@
    "title_ar": "عصائر على صينية",
    "alt_ar": "كاسات عصير أحمر وبرتقالي على صينية مرايا تحملها مباشرة بقفازات دانتيل",
    "alt_en": "Glasses of red and orange juice on a mirrored tray carried by a hostess in lace gloves",
-   "description_ar": "كاسات زجاجية بخصر فيها عصير أحمر وآخر برتقالي على صينية بسطح مرآة، تحملها مباشرة بزي رمادي وقفازات دانتيل بيضاء.",
+   "description_ar": "مباشرة بزي رمادي وقفازات دانتيل بيضاء تحمل صينية بسطح عاكس عليها كاسات ذات خصر ضيق فيها عصير أحمر وآخر برتقالي.",
    "keywords": [
     "عصائر",
     "مشروبات باردة",
@@ -11122,7 +11140,7 @@
    "title_ar": "موهيتو",
    "alt_ar": "كاسات موهيتو أحمر وأزرق بإكليل الجبل على صينية فضية مع لوحة باسم المشروب",
    "alt_en": "Red and blue mojito glasses with rosemary on a silver tray with a name card",
-   "description_ar": "صينية فضية عليها كاسات مضلّعة بموهيتو أحمر وأزرق مزيّنة بإكليل الجبل والتوت، ولوحة صغيرة «موهيتو MOJITO»، تحملها مباشرة بزي أبيض.",
+   "description_ar": "مباشرة بزي أبيض تحمل صينية فضية عليها كاسات مضلّعة بموهيتو أحمر وأزرق، وبعضها مزيّن بأغصان خضراء وحبات داكنة. أمامها لوحة «الموهيتو / MOJITO».",
    "keywords": [
     "موهيتو",
     "مشروبات باردة",
@@ -11720,7 +11738,7 @@
    "team_reviewer_round1": "claude"
   },
   {
-   "new_name": "milk-tea-glasses-tray",
+   "new_name": "milk-tea-seven-glass-cups-clear-tray",
    "original_name": "2026-11-22_005326_30940.jpg",
    "sha256": "c14f1b714751b39a4e5011e1b976de5c28c22150ecd82f85c5116cbc2f56cd68",
    "status": "للمراجعة",
@@ -11736,13 +11754,13 @@
    "group_shape": "عرضي 4:3",
    "group_common_width": 729,
    "title_ar": "شاي بالحليب",
-   "alt_ar": "أكواب زجاجية بشاي الحليب على صحون فوق صينية شفافة مع وردة بيضاء",
-   "alt_en": "Glass cups of milk tea on saucers on a clear tray with a white rose",
-   "description_ar": "مباشرة بزي أبيض (بلا وجه) تحمل صينية شفافة عليها ثمانية أكواب زجاجية مضلّعة بشاي الحليب على صحون زجاجية، ووردة بيضاء.",
+   "alt_ar": "سبعة أكواب زجاجية بشاي الحليب على صحون فوق صينية شفافة مع وردة بيضاء",
+   "alt_en": "Seven glass cups of milk tea on saucers on a clear tray with a white rose",
+   "description_ar": "مباشرة بزي أبيض (بلا وجه) تحمل صينية شفافة عليها سبعة أكواب زجاجية مضلّعة بشاي الحليب على صحون زجاجية، وبجانبها وردة بيضاء.",
    "keywords": [
     "شاي حليب",
-    "كرك",
     "مشروبات ساخنة",
+    "أكواب زجاجية",
     "ضيافة نسائية",
     "منيو"
    ],
@@ -11759,113 +11777,113 @@
    "src_width": 1280,
    "src_height": 960,
    "src_bytes": 146446,
-   "master_file": "masters/drinks/milk-tea-glasses-tray.jpg",
+   "master_file": "masters/drinks/milk-tea-seven-glass-cups-clear-tray.jpg",
    "master_width": 1280,
    "master_height": 960,
-   "master_bytes": 251002,
+   "master_bytes": 251021,
    "web_files": [
     {
-     "file": "web/drinks/milk-tea-glasses-tray-480.avif",
+     "file": "web/drinks/milk-tea-seven-glass-cups-clear-tray-480.avif",
      "width": 480,
-     "bytes": 29390,
+     "bytes": 29399,
      "quality": "69",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/milk-tea-glasses-tray-480.webp",
+     "file": "web/drinks/milk-tea-seven-glass-cups-clear-tray-480.webp",
      "width": 480,
-     "bytes": 28592,
+     "bytes": 28600,
      "quality": "82",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/milk-tea-glasses-tray-480.jpg",
+     "file": "web/drinks/milk-tea-seven-glass-cups-clear-tray-480.jpg",
      "width": 480,
-     "bytes": 44791,
+     "bytes": 44810,
      "quality": "87",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/milk-tea-glasses-tray-729.avif",
+     "file": "web/drinks/milk-tea-seven-glass-cups-clear-tray-729.avif",
      "width": 729,
-     "bytes": 53180,
+     "bytes": 53189,
      "quality": "72",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/milk-tea-glasses-tray-729.webp",
+     "file": "web/drinks/milk-tea-seven-glass-cups-clear-tray-729.webp",
      "width": 729,
-     "bytes": 60894,
+     "bytes": 60902,
      "quality": "88",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/milk-tea-glasses-tray-729.jpg",
+     "file": "web/drinks/milk-tea-seven-glass-cups-clear-tray-729.jpg",
      "width": 729,
-     "bytes": 93521,
+     "bytes": 93540,
      "quality": "90",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/milk-tea-glasses-tray-768.avif",
+     "file": "web/drinks/milk-tea-seven-glass-cups-clear-tray-768.avif",
      "width": 768,
-     "bytes": 56565,
+     "bytes": 56574,
      "quality": "72",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/milk-tea-glasses-tray-768.webp",
+     "file": "web/drinks/milk-tea-seven-glass-cups-clear-tray-768.webp",
      "width": 768,
-     "bytes": 65180,
+     "bytes": 65188,
      "quality": "88",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/milk-tea-glasses-tray-768.jpg",
+     "file": "web/drinks/milk-tea-seven-glass-cups-clear-tray-768.jpg",
      "width": 768,
-     "bytes": 99914,
+     "bytes": 99933,
      "quality": "90",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/milk-tea-glasses-tray-1080.avif",
+     "file": "web/drinks/milk-tea-seven-glass-cups-clear-tray-1080.avif",
      "width": 1080,
-     "bytes": 88019,
+     "bytes": 88028,
      "quality": "72",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/milk-tea-glasses-tray-1080.webp",
+     "file": "web/drinks/milk-tea-seven-glass-cups-clear-tray-1080.webp",
      "width": 1080,
-     "bytes": 97526,
+     "bytes": 97534,
      "quality": "88",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/milk-tea-glasses-tray-1080.jpg",
+     "file": "web/drinks/milk-tea-seven-glass-cups-clear-tray-1080.jpg",
      "width": 1080,
-     "bytes": 162868,
+     "bytes": 162887,
      "quality": "90",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/milk-tea-glasses-tray-1280.avif",
+     "file": "web/drinks/milk-tea-seven-glass-cups-clear-tray-1280.avif",
      "width": 1280,
-     "bytes": 101001,
+     "bytes": 101010,
      "quality": "72",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/milk-tea-glasses-tray-1280.webp",
+     "file": "web/drinks/milk-tea-seven-glass-cups-clear-tray-1280.webp",
      "width": 1280,
-     "bytes": 119244,
+     "bytes": 119252,
      "quality": "88",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/milk-tea-glasses-tray-1280.jpg",
+     "file": "web/drinks/milk-tea-seven-glass-cups-clear-tray-1280.jpg",
      "width": 1280,
-     "bytes": 188753,
+     "bytes": 188772,
      "quality": "90",
      "within_budget": "yes"
     }
@@ -11875,7 +11893,7 @@
    "team_reviewer_round1": "claude"
   },
   {
-   "new_name": "sahlab-cups-pistachio-tray",
+   "new_name": "sahlab-seven-white-cups-clear-tray",
    "original_name": "2026-11-22_005326_30941.jpg",
    "sha256": "dc9c4652628082a46e56d6168bb5385c907147ae79073179b3ce48b3d75ceb4c",
    "status": "للمراجعة",
@@ -11891,13 +11909,13 @@
    "group_shape": "عرضي 4:3",
    "group_common_width": 729,
    "title_ar": "سحلب",
-   "alt_ar": "أكواب بيضاء بمشروب حليبي مزيّن بالفستق على صينية شفافة مع وردة بيضاء",
-   "alt_en": "White cups of a creamy milk drink topped with pistachio on a clear tray with a white rose",
-   "description_ar": "صينية شفافة عليها أكواب بيضاء على صحون فيها مشروب أبيض كريمي مرشوش بالفستق، ووردة بيضاء، تحملها مباشرة بزي أبيض (بلا وجه). يُرجَّح أنه سحلب.",
+   "alt_ar": "سبعة أكواب بيضاء بمشروب أبيض كريمي بتزيين أخضر على صينية شفافة مع وردة بيضاء",
+   "alt_en": "Seven white cups of a creamy white drink with green garnish on a clear tray with a white rose",
+   "description_ar": "مباشرة بزي أبيض تحمل صينية شفافة عليها سبعة أكواب بيضاء على صحون مطابقة. يظهر تزيين أخضر فوق المشروب ووردة بيضاء بجانب الأكواب.",
    "keywords": [
     "سحلب",
     "مشروبات ساخنة",
-    "فستق",
+    "أكواب بيضاء",
     "ضيافة نسائية",
     "منيو"
    ],
@@ -11914,113 +11932,113 @@
    "src_width": 1280,
    "src_height": 960,
    "src_bytes": 125763,
-   "master_file": "masters/drinks/sahlab-cups-pistachio-tray.jpg",
+   "master_file": "masters/drinks/sahlab-seven-white-cups-clear-tray.jpg",
    "master_width": 1280,
    "master_height": 960,
-   "master_bytes": 224432,
+   "master_bytes": 224460,
    "web_files": [
     {
-     "file": "web/drinks/sahlab-cups-pistachio-tray-480.avif",
+     "file": "web/drinks/sahlab-seven-white-cups-clear-tray-480.avif",
      "width": 480,
-     "bytes": 27453,
+     "bytes": 27467,
      "quality": "72",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/sahlab-cups-pistachio-tray-480.webp",
+     "file": "web/drinks/sahlab-seven-white-cups-clear-tray-480.webp",
      "width": 480,
-     "bytes": 28194,
+     "bytes": 28208,
      "quality": "86",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/sahlab-cups-pistachio-tray-480.jpg",
+     "file": "web/drinks/sahlab-seven-white-cups-clear-tray-480.jpg",
      "width": 480,
-     "bytes": 44194,
+     "bytes": 44222,
      "quality": "89",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/sahlab-cups-pistachio-tray-729.avif",
+     "file": "web/drinks/sahlab-seven-white-cups-clear-tray-729.avif",
      "width": 729,
-     "bytes": 45256,
+     "bytes": 45270,
      "quality": "72",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/sahlab-cups-pistachio-tray-729.webp",
+     "file": "web/drinks/sahlab-seven-white-cups-clear-tray-729.webp",
      "width": 729,
-     "bytes": 51212,
+     "bytes": 51226,
      "quality": "88",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/sahlab-cups-pistachio-tray-729.jpg",
+     "file": "web/drinks/sahlab-seven-white-cups-clear-tray-729.jpg",
      "width": 729,
-     "bytes": 83700,
+     "bytes": 83728,
      "quality": "90",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/sahlab-cups-pistachio-tray-768.avif",
+     "file": "web/drinks/sahlab-seven-white-cups-clear-tray-768.avif",
      "width": 768,
-     "bytes": 47228,
+     "bytes": 47242,
      "quality": "72",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/sahlab-cups-pistachio-tray-768.webp",
+     "file": "web/drinks/sahlab-seven-white-cups-clear-tray-768.webp",
      "width": 768,
-     "bytes": 53692,
+     "bytes": 53706,
      "quality": "88",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/sahlab-cups-pistachio-tray-768.jpg",
+     "file": "web/drinks/sahlab-seven-white-cups-clear-tray-768.jpg",
      "width": 768,
-     "bytes": 89227,
+     "bytes": 89255,
      "quality": "90",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/sahlab-cups-pistachio-tray-1080.avif",
+     "file": "web/drinks/sahlab-seven-white-cups-clear-tray-1080.avif",
      "width": 1080,
-     "bytes": 71252,
+     "bytes": 71266,
      "quality": "72",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/sahlab-cups-pistachio-tray-1080.webp",
+     "file": "web/drinks/sahlab-seven-white-cups-clear-tray-1080.webp",
      "width": 1080,
-     "bytes": 78758,
+     "bytes": 78772,
      "quality": "88",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/sahlab-cups-pistachio-tray-1080.jpg",
+     "file": "web/drinks/sahlab-seven-white-cups-clear-tray-1080.jpg",
      "width": 1080,
-     "bytes": 142546,
+     "bytes": 142574,
      "quality": "90",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/sahlab-cups-pistachio-tray-1280.avif",
+     "file": "web/drinks/sahlab-seven-white-cups-clear-tray-1280.avif",
      "width": 1280,
-     "bytes": 81809,
+     "bytes": 81823,
      "quality": "72",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/sahlab-cups-pistachio-tray-1280.webp",
+     "file": "web/drinks/sahlab-seven-white-cups-clear-tray-1280.webp",
      "width": 1280,
-     "bytes": 94284,
+     "bytes": 94298,
      "quality": "88",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/sahlab-cups-pistachio-tray-1280.jpg",
+     "file": "web/drinks/sahlab-seven-white-cups-clear-tray-1280.jpg",
      "width": 1280,
-     "bytes": 167639,
+     "bytes": 167667,
      "quality": "90",
      "within_budget": "yes"
     }
@@ -12534,7 +12552,7 @@
    "title_ar": "طاولة ترحيب بالدلال",
    "alt_ar": "دلال ذهبية على طاولة بمفارش مطرّزة بعبارة «شرفتونا» وخلفها كاسات وورد أبيض",
    "alt_en": "Golden dallahs on a table with runners embroidered with a welcome phrase, glasses and white flowers behind",
-   "description_ar": "طاولة بمفرش أبيض ومفارش صغيرة مطرّزة بالذهبي بعبارتي «شرفتونا» و«حياكم»، عليها ثلاث دلال ذهبية وكاسات كريستال وورد أبيض صغير.",
+   "description_ar": "طاولة بمفرش أبيض ومفارش صغيرة مطرّزة بالذهبي بعبارات «شرفتونا» و«نورتونا» و«حياكم الله»، عليها أربع دلال ذهبية وكاسات كريستال وورد أبيض صغير.",
    "keywords": [
     "دلال",
     "استقبال",
@@ -13332,7 +13350,7 @@
    "title_ar": "ضيافة جناح SAMI",
    "alt_ar": "قهوجي بالشماغ خلف منصة جناح SAMI للإلكترونيات المتقدمة عليها تمر وفناجيل وعلم المملكة",
    "alt_en": "Coffee host in a shemagh behind the SAMI Advanced Electronics stand counter with dates, cups and the Saudi flag",
-   "description_ar": "قهوجي بالسديري والشماغ خلف منصة مضيئة تحمل شعار «SAMI Advanced Electronics السعودية للإلكترونيات المتقدمة»، عليها حامل تمر وصفوف فناجيل وورد وعلم المملكة. وجهه ووجه شخص خلفه مغطيان بدائرتين بيضاوين من المصدر.",
+   "description_ar": "قهوجي بالسديري والشماغ خلف منصة مضيئة تحمل شعار «SAMI Advanced Electronics شركة الإلكترونيات المتقدمة»، عليها حامل تمر وصفوف فناجيل وورد وعلم المملكة. وجهه ووجه شخص خلفه مغطيان بدائرتين بيضاوين من المصدر.",
    "keywords": [
     "ضيافة معارض",
     "ضيافة شركات",
@@ -13340,7 +13358,7 @@
     "تمر",
     "جناح معرض"
    ],
-   "logos_visible": "SAMI Advanced Electronics (واضح)، علم المملكة",
+   "logos_visible": "SAMI Advanced Electronics شركة الإلكترونيات المتقدمة (واضح)، علم المملكة",
    "faces_visible": "مغطاة بدوائر",
    "ai_enhanced": "لا",
    "overlay_removed": "لا",
@@ -13448,7 +13466,7 @@
    "team_reviewer_round1": "claude"
   },
   {
-   "new_name": "black-gold-sideri-host-al-hajri-office-lobby",
+   "new_name": "black-gold-sideri-host-al-hajry-overseas-lobby",
    "original_name": "2026-11-30_001719_31731.jpg",
    "sha256": "c2e679b4d323a2aedb67123b84ff3aa2684e2bb89e7959407346600603760133",
    "status": "جاهز",
@@ -13483,90 +13501,90 @@
    "src_width": 960,
    "src_height": 1280,
    "src_bytes": 142905,
-   "master_file": "masters/works-corporate/black-gold-sideri-host-al-hajri-office-lobby.jpg",
+   "master_file": "masters/works-corporate/black-gold-sideri-host-al-hajry-overseas-lobby.jpg",
    "master_width": 960,
    "master_height": 1280,
    "master_bytes": 247258,
    "web_files": [
     {
-     "file": "web/works-corporate/black-gold-sideri-host-al-hajri-office-lobby-480.avif",
+     "file": "web/works-corporate/black-gold-sideri-host-al-hajry-overseas-lobby-480.avif",
      "width": 480,
      "bytes": 29381,
      "quality": "61",
      "within_budget": "yes"
     },
     {
-     "file": "web/works-corporate/black-gold-sideri-host-al-hajri-office-lobby-480.webp",
+     "file": "web/works-corporate/black-gold-sideri-host-al-hajry-overseas-lobby-480.webp",
      "width": 480,
      "bytes": 29016,
      "quality": "69",
      "within_budget": "yes"
     },
     {
-     "file": "web/works-corporate/black-gold-sideri-host-al-hajri-office-lobby-480.jpg",
+     "file": "web/works-corporate/black-gold-sideri-host-al-hajry-overseas-lobby-480.jpg",
      "width": 480,
      "bytes": 45226,
      "quality": "73",
      "within_budget": "yes"
     },
     {
-     "file": "web/works-corporate/black-gold-sideri-host-al-hajri-office-lobby-720.avif",
+     "file": "web/works-corporate/black-gold-sideri-host-al-hajry-overseas-lobby-720.avif",
      "width": 720,
      "bytes": 66527,
      "quality": "72",
      "within_budget": "yes"
     },
     {
-     "file": "web/works-corporate/black-gold-sideri-host-al-hajri-office-lobby-720.webp",
+     "file": "web/works-corporate/black-gold-sideri-host-al-hajry-overseas-lobby-720.webp",
      "width": 720,
      "bytes": 81312,
      "quality": "88",
      "within_budget": "yes"
     },
     {
-     "file": "web/works-corporate/black-gold-sideri-host-al-hajri-office-lobby-720.jpg",
+     "file": "web/works-corporate/black-gold-sideri-host-al-hajry-overseas-lobby-720.jpg",
      "width": 720,
      "bytes": 128779,
      "quality": "90",
      "within_budget": "yes"
     },
     {
-     "file": "web/works-corporate/black-gold-sideri-host-al-hajri-office-lobby-768.avif",
+     "file": "web/works-corporate/black-gold-sideri-host-al-hajry-overseas-lobby-768.avif",
      "width": 768,
      "bytes": 72194,
      "quality": "72",
      "within_budget": "yes"
     },
     {
-     "file": "web/works-corporate/black-gold-sideri-host-al-hajri-office-lobby-768.webp",
+     "file": "web/works-corporate/black-gold-sideri-host-al-hajry-overseas-lobby-768.webp",
      "width": 768,
      "bytes": 87518,
      "quality": "88",
      "within_budget": "yes"
     },
     {
-     "file": "web/works-corporate/black-gold-sideri-host-al-hajri-office-lobby-768.jpg",
+     "file": "web/works-corporate/black-gold-sideri-host-al-hajry-overseas-lobby-768.jpg",
      "width": 768,
      "bytes": 140903,
      "quality": "90",
      "within_budget": "yes"
     },
     {
-     "file": "web/works-corporate/black-gold-sideri-host-al-hajri-office-lobby-960.avif",
+     "file": "web/works-corporate/black-gold-sideri-host-al-hajry-overseas-lobby-960.avif",
      "width": 960,
      "bytes": 91419,
      "quality": "72",
      "within_budget": "yes"
     },
     {
-     "file": "web/works-corporate/black-gold-sideri-host-al-hajri-office-lobby-960.webp",
+     "file": "web/works-corporate/black-gold-sideri-host-al-hajry-overseas-lobby-960.webp",
      "width": 960,
      "bytes": 118748,
      "quality": "88",
      "within_budget": "yes"
     },
     {
-     "file": "web/works-corporate/black-gold-sideri-host-al-hajri-office-lobby-960.jpg",
+     "file": "web/works-corporate/black-gold-sideri-host-al-hajry-overseas-lobby-960.jpg",
      "width": 960,
      "bytes": 180933,
      "quality": "90",
@@ -13604,7 +13622,7 @@
     "دلة ذهبية",
     "جناح معرض"
    ],
-   "logos_visible": "صناع الخليج Gulf Makers (واضح)، Solido وعلامات أخرى (جزئي)",
+   "logos_visible": "صناع الخليج Gulf Makers (واضح)، Solido وGold Stone وsaviola وLG Hausys وblum وstaron وALVIC وMASTERgas (جزئي)",
    "faces_visible": "مغطى بإيموجي",
    "ai_enhanced": "لا",
    "overlay_removed": "لا",
@@ -13952,7 +13970,7 @@
    "title_ar": "جناح اليوم الوطني",
    "alt_ar": "قهوجيان بأوشحة خضراء خلف كاونتر أخضر عليه ترمس ودلّة وتمر في جناح اليوم الوطني",
    "alt_en": "Two coffee hosts in green scarves behind a green counter with a thermos, a dallah and dates at a National Day stand",
-   "description_ar": "قهوجيان بالثوب والشماغ ووشاحين أخضرين خلف كاونتر أخضر عليه ترمس ودلّة وتمر وفناجيل، وخلفهما لوحة داكنة عليها «المنطقة الشرقية» وشعار اليوم الوطني «عزنا بطبعنا». وجهاهما مغطيان بدائرتين من المصدر.",
+   "description_ar": "قهوجيان بالثوب والسديري والشماغ ووشاحين أخضرين خلف كاونتر أخضر عليه ترمس ودلّة وتمر وفناجيل ولوحة «القهوة الشرقية»، وخلفهما لوحة داكنة عليها «المنطقة الشرقية» وشعار اليوم الوطني «عزنا بطبعنا» وشعار شركة علي زيد القرشي وإخوانه. وجهاهما مغطيان بدائرتين من المصدر.",
    "keywords": [
     "اليوم الوطني",
     "ضيافة فعاليات",
@@ -13960,7 +13978,7 @@
     "قهوة سعودية",
     "تمر"
    ],
-   "logos_visible": "شعار اليوم الوطني، وشعار شركة على اللوحة (قراءة جزئية)",
+   "logos_visible": "شعار اليوم الوطني السعودي 95 «عزنا بطبعنا» (واضح)، شركة علي زيد القرشي وإخوانه Ali Zaid Al Quraishi & Brothers (واضح)، زخارف جصية أحسائية Al Ahsa Decoration (جزئي)، المنطقة الشرقية Eastern Region (واضح)",
    "faces_visible": "مغطاة بدوائر",
    "ai_enhanced": "لا",
    "overlay_removed": "لا",
@@ -14073,7 +14091,7 @@
     "دلة فضية",
     "جناح معرض"
    ],
-   "logos_visible": "الخطوط الحديدية السعودية SAR (واضح)",
+   "logos_visible": "SAR (واضح)",
    "faces_visible": "واحد بكمامة وواحد مغطى بإيموجي",
    "ai_enhanced": "لا",
    "overlay_removed": "لا",
@@ -14203,7 +14221,7 @@
     "تجهيزات",
     "ضيافة شركات"
    ],
-   "logos_visible": "deem على الجهاز (علامة الجهاز)",
+   "logos_visible": "deem على الجهاز (واضح، علامة الجهاز)، اكتفاء iktva على لافتة المعرض المعلّقة (واضح)",
    "faces_visible": "زوّار في الخلفية",
    "ai_enhanced": "لا",
    "overlay_removed": "لا",
@@ -14291,7 +14309,7 @@
     "قهوة سعودية",
     "تجهيزات"
    ],
-   "logos_visible": "deem على الأجهزة (علامة الجهاز)",
+   "logos_visible": "ديم / deem — واضح على حافظات القهوة",
    "faces_visible": "لا",
    "ai_enhanced": "نعم",
    "overlay_removed": "لا",
@@ -14425,10 +14443,12 @@
    "sha256": "629602f3b0ee4d82998d29b959740442c791f5000a74c79c0784bf527111d0f1",
    "status": "للمراجعة",
    "review_flags": [
-    "SRC"
+    "SRC",
+    "PN"
    ],
    "review_reasons": [
-    "مصدر الصورة يحتاج تأكيد العميل (تبدو تصويراً احترافياً منسقاً)"
+    "مصدر الصورة يحتاج تأكيد العميل (تبدو تصويراً احترافياً منسقاً)",
+    "اسم المنتج (عود) يحتاج تأكيد العميل"
    ],
    "category": "oud-incense",
    "section_ar": "الطيب والعود",
@@ -14446,7 +14466,7 @@
     "عربة ضيافة",
     "مجلس"
    ],
-   "logos_visible": "لا — اللقطة تبدو تصويراً احترافياً منسّقاً: مصدرها يحتاج تأكيد العميل",
+   "logos_visible": "لا",
    "faces_visible": "لا",
    "ai_enhanced": "لا",
    "overlay_removed": "لا",
@@ -14555,7 +14575,7 @@
     "تجهيزات",
     "ضيافة شركات"
    ],
-   "logos_visible": "deem على الجهاز (علامة الجهاز)",
+   "logos_visible": "ديم / deem — واضح على الحافظة؛ «Saudi Arabian … Co. Ltd» — جزئي على اللوحة أعلى آلة القهوة؛ لا يمكن تثبيت الاسم العربي أو بقية الاسم الإنجليزي.",
    "faces_visible": "لا",
    "ai_enhanced": "نعم",
    "overlay_removed": "لا",
@@ -14681,7 +14701,7 @@
    "title_ar": "ضيافة جناح أسري ASRY",
    "alt_ar": "قهوجي بسديري أخضر وأسود يصب من دلّة فضية لضيفين في جناح أسري ASRY الأحمر",
    "alt_en": "Coffee host in a green-and-black sideri vest pours from a silver dallah for two guests at the red ASRY stand",
-   "description_ar": "قهوجي بثوب أبيض وسديري أخضر مع أسود يصب من دلّة فضية عند منصة بيضاء في جناح أحمر يحمل شعار «ASRY أسري»، وأمامه ضيفان وخلفه أعلام البحرين. وجهه مغطى بدائرة بيضاء من المصدر. أزيل ختم التاريخ المضاف أسفل الصورة.",
+   "description_ar": "قهوجي بثوب أبيض وسديري أخضر مع أسود يصب من دلّة فضية عند منصة بيضاء في جناح أحمر يحمل شعار «ASRY أسري»، وأمامه ضيفان وخلفه أعلام البحرين. وجهه مغطى بدائرة بيضاء من المصدر.",
    "keywords": [
     "ضيافة معارض",
     "ضيافة شركات",
@@ -14815,7 +14835,7 @@
    "title_ar": "ضيافة جناح العجيمي القابضة",
    "alt_ar": "صبّابان بالدقلة والشماغ ورجل بقميص أبيض خلف كاونتر خشبي محفور عليه العجيمي القابضة",
    "alt_en": "Two servers in daqla robes and shemaghs and a man in a white shirt behind a wooden counter engraved Al Ojaimi Holding",
-   "description_ar": "صبّابان بالدقلة السوداء المطرّزة والشماغ ورجل بقميص أبيض خلف كاونتر خشبي في معرض، عليه ترامس ودلال ذهبية وورد وشوكولاتة، ومحفور على واجهته «العجيمي القابضة AL OJAIMI Holding». وجها الصبّابين مغطيان بدائرتين من المصدر. أزيل الرقم والاسم المكتوبان فوق الصورة.",
+   "description_ar": "صبّابان بالدقلة السوداء المطرّزة والشماغ ورجل بقميص أبيض خلف كاونتر خشبي في معرض، عليه ترامس ودلال ذهبية وورد وشوكولاتة، ومحفور على واجهته «العجيمي القابضة AL OJAIMI Holding». وجها الصبّابين مغطيان بدائرتين من المصدر.",
    "keywords": [
     "ضيافة معارض",
     "ضيافة شركات",
@@ -14951,7 +14971,7 @@
    "title_ar": "ضيافة مركز خدمات ناجز",
    "alt_ar": "صبّاب بالدقلة والشماغ يحمل دلّة ذهبية خلف كاونتر عليه تمر وأكواب أمام شعار ناجز",
    "alt_en": "Server in a daqla robe and shemagh holds a golden dallah behind a counter with dates and cups in front of the Najiz logo",
-   "description_ar": "صبّاب بالدقلة السوداء والشماغ الأحمر يحمل دلّة ذهبية خلف كاونتر أبيض عليه صينية تمر وصينية أكواب، وخلفه على الجدار شعار «ناجز Najiz — مركز الخدمات». وجهه مغطى بدائرة بيضاء من المصدر. أزيل الاسم والرقم وختم التاريخ المكتوبة فوق الصورة.",
+   "description_ar": "صبّاب بالدقلة السوداء والشماغ الأحمر يحمل دلّة ذهبية خلف كاونتر أبيض عليه صينية تمر وصينية أكواب، وخلفه على الجدار شعار «ناجز Najiz — مركز الخدمات». وجهه مغطى بدائرة بيضاء من المصدر.",
    "keywords": [
     "ضيافة جهات حكومية",
     "ضيافة شركات",
@@ -15479,7 +15499,7 @@
    "title_ar": "ثلاث دفايات هرمية في فناء",
    "alt_ar": "ثلاث دفايات هرمية سوداء في فناء مبلّط تحت مظلة نهاراً",
    "alt_en": "Three black pyramid heaters in a tiled courtyard under a canopy by day",
-   "description_ar": "ثلاث دفايات هرمية سوداء موزّعة في فناء منزل مبلّط تحت مظلة بيج في وضح النهار.",
+   "description_ar": "ثلاث دفايات هرمية سوداء مصطفة في فناء مبلّط نهاراً أمام جدار فاتح ومظلّة بيج.",
    "keywords": [
     "دفايات الهرم",
     "تأجير دفايات",
@@ -15781,11 +15801,11 @@
    "title_ar": "جلسة شعبية بالسدو في حديقة",
    "alt_ar": "جلسة شعبية في حديقة بسجاد أحمر ووسائد سدو ومساند بيضاء ودفايتين هرميتين",
    "alt_en": "Traditional garden majlis with red carpets, Sadu cushions, white seating and two pyramid heaters",
-   "description_ar": "جلسة أرضية شعبية في حديقة: سجاد أحمر منقوش ومساند بيضاء بوسائد سدو ملوّنة وشرائط سدو معلّقة، طاولة خشبية منقوشة عليها مباخر ومناقل، ودفايتان هرميتان بيضاوان.",
+   "description_ar": "جلسة خارجية بسجاد أحمر ووسائد سدو على مقاعد مرتفعة. تتوسطها طاولة منقوشة عليها مباخر، وبين المقاعد دفايتان هرميتان وتعلوها شرائط سدو.",
    "keywords": [
     "جلسة شعبية",
     "سدو",
-    "جلسات أرضية",
+    "سجاد أحمر",
     "دفايات",
     "مجلس"
    ],
@@ -15940,7 +15960,7 @@
     "تأجير",
     "شتاء"
    ],
-   "logos_visible": "علب مشروبات بعيدة على الطاولة",
+   "logos_visible": "بيبسي / Pepsi — واضح بالشعار الدائري على العلب الزرقاء؛ علامات بقية العلب غير مقروءة.",
    "faces_visible": "رجل جالس بعيد في الخلفية",
    "ai_enhanced": "لا",
    "overlay_removed": "لا",
@@ -16211,9 +16231,9 @@
    "group_shape": "عرضي 4:3",
    "group_common_width": 1075,
    "title_ar": "دفايات وسجاد أحمر في ساحة",
-   "alt_ar": "دفايات هرمية موزّعة على سجاد أحمر منقوش في ساحة خارجية نهاراً مع أعمدة حواجز",
-   "alt_en": "Pyramid heaters spread over patterned red carpets in an outdoor yard by day with stanchions",
-   "description_ar": "ساحة مرصوفة نهاراً فُرشت بسجاد أحمر منقوش، وُزّعت عليها دفايات هرمية من الستيل وأعمدة حواجز بحبال حمراء، وفي الخلفية أشجار ومبانٍ.",
+   "alt_ar": "دفايات هرمية تحيط بسجاد أحمر منقوش في ساحة مرصوفة تحدّها حواجز بأشرطة حمراء",
+   "alt_en": "Pyramid heaters surround patterned red carpets in a paved courtyard bordered by red belt barriers",
+   "description_ar": "سجاد أحمر منقوش مفروش في ساحة مرصوفة نهاراً، وعند أطرافه دفايات هرمية وأعمدة حواجز بأشرطة حمراء مسطحة. تظهر أشجار ومبانٍ في الخلفية.",
    "keywords": [
     "دفايات الهرم",
     "سجاد أحمر",
@@ -16237,12 +16257,12 @@
    "master_file": "masters/rentals/pyramid-heaters-red-carpets-outdoor.jpg",
    "master_width": 2048,
    "master_height": 1536,
-   "master_bytes": 1064050,
+   "master_bytes": 1064047,
    "web_files": [
     {
      "file": "web/rentals/pyramid-heaters-red-carpets-outdoor-480.avif",
      "width": 480,
-     "bytes": 28383,
+     "bytes": 28382,
      "quality": "59",
      "within_budget": "yes"
     },
@@ -16256,14 +16276,14 @@
     {
      "file": "web/rentals/pyramid-heaters-red-carpets-outdoor-480.jpg",
      "width": 480,
-     "bytes": 45253,
+     "bytes": 45250,
      "quality": "80",
      "within_budget": "yes"
     },
     {
      "file": "web/rentals/pyramid-heaters-red-carpets-outdoor-768.avif",
      "width": 768,
-     "bytes": 88183,
+     "bytes": 88182,
      "quality": "72",
      "within_budget": "yes"
     },
@@ -16277,14 +16297,14 @@
     {
      "file": "web/rentals/pyramid-heaters-red-carpets-outdoor-768.jpg",
      "width": 768,
-     "bytes": 140029,
+     "bytes": 140026,
      "quality": "90",
      "within_budget": "yes"
     },
     {
      "file": "web/rentals/pyramid-heaters-red-carpets-outdoor-1075.avif",
      "width": 1075,
-     "bytes": 155034,
+     "bytes": 155033,
      "quality": "72",
      "within_budget": "yes"
     },
@@ -16298,14 +16318,14 @@
     {
      "file": "web/rentals/pyramid-heaters-red-carpets-outdoor-1075.jpg",
      "width": 1075,
-     "bytes": 202062,
+     "bytes": 202059,
      "quality": "84",
      "within_budget": "yes"
     },
     {
      "file": "web/rentals/pyramid-heaters-red-carpets-outdoor-1080.avif",
      "width": 1080,
-     "bytes": 156301,
+     "bytes": 156300,
      "quality": "72",
      "within_budget": "yes"
     },
@@ -16319,14 +16339,14 @@
     {
      "file": "web/rentals/pyramid-heaters-red-carpets-outdoor-1080.jpg",
      "width": 1080,
-     "bytes": 203750,
+     "bytes": 203747,
      "quality": "84",
      "within_budget": "yes"
     },
     {
      "file": "web/rentals/pyramid-heaters-red-carpets-outdoor-1280.avif",
      "width": 1280,
-     "bytes": 201329,
+     "bytes": 201328,
      "quality": "72",
      "within_budget": "yes"
     },
@@ -16340,7 +16360,7 @@
     {
      "file": "web/rentals/pyramid-heaters-red-carpets-outdoor-1280.jpg",
      "width": 1280,
-     "bytes": 201180,
+     "bytes": 201177,
      "quality": "72",
      "within_budget": "yes"
     }
@@ -16350,7 +16370,7 @@
    "team_reviewer_round1": "brand"
   },
   {
-   "new_name": "aerial-majlis-blue-carpets-night",
+   "new_name": "high-angle-majlis-blue-carpets-night",
    "original_name": "2026-12-01_220151_31946.jpg",
    "sha256": "a68e783bedc056508a3442fe4a8bb0a4999a7290fc52778ec0010a92a1f5522a",
    "status": "جاهز",
@@ -16362,9 +16382,9 @@
    "group_shape": "عرضي 4:3",
    "group_common_width": 1075,
    "title_ar": "جلسة أرضية بسجاد أزرق من الأعلى",
-   "alt_ar": "لقطة علوية ليلية لجلسة أرضية واسعة بسجاد أزرق منقوش ومساند رمادية وإنارة معلّقة",
-   "alt_en": "Night aerial view of a wide floor majlis with patterned blue carpets, grey seating and hanging lights",
-   "description_ar": "لقطة من الأعلى ليلاً لجلسة أرضية مربّعة: سجاد أزرق بنقوش ذهبية وسجاد سدو، مساند رمادية ووسائد، طاولات صغيرة ومنقل، وإنارة معلّقة.",
+   "alt_ar": "لقطة علوية لجلسة ليلية بسجاد أزرق منقوش ومقاعد رمادية تحت إنارة معلّقة",
+   "alt_en": "High-angle view of a night-time majlis with patterned blue carpets and grey seating beneath string lights",
+   "description_ar": "تظهر الجلسة من أعلى، وفيها سجاد أزرق بنقوش ذهبية وفرش مخطّط ومقاعد رمادية حول الأطراف، مع طاولات صغيرة ومنقل وإنارة معلّقة.",
    "keywords": [
     "جلسات أرضية",
     "سجاد أزرق",
@@ -16385,71 +16405,71 @@
    "src_width": 1080,
    "src_height": 806,
    "src_bytes": 256562,
-   "master_file": "masters/rentals/aerial-majlis-blue-carpets-night.jpg",
+   "master_file": "masters/rentals/high-angle-majlis-blue-carpets-night.jpg",
    "master_width": 1075,
    "master_height": 806,
-   "master_bytes": 458258,
+   "master_bytes": 458223,
    "web_files": [
     {
-     "file": "web/rentals/aerial-majlis-blue-carpets-night-480.avif",
+     "file": "web/rentals/high-angle-majlis-blue-carpets-night-480.avif",
      "width": 480,
-     "bytes": 26822,
+     "bytes": 26805,
      "quality": "44",
      "within_budget": "yes"
     },
     {
-     "file": "web/rentals/aerial-majlis-blue-carpets-night-480.webp",
+     "file": "web/rentals/high-angle-majlis-blue-carpets-night-480.webp",
      "width": 480,
-     "bytes": 43334,
+     "bytes": 43318,
      "quality": "45",
      "within_budget": "NO"
     },
     {
-     "file": "web/rentals/aerial-majlis-blue-carpets-night-480.jpg",
+     "file": "web/rentals/high-angle-majlis-blue-carpets-night-480.jpg",
      "width": 480,
-     "bytes": 45348,
+     "bytes": 45313,
      "quality": "52",
      "within_budget": "yes"
     },
     {
-     "file": "web/rentals/aerial-majlis-blue-carpets-night-768.avif",
+     "file": "web/rentals/high-angle-majlis-blue-carpets-night-768.avif",
      "width": 768,
-     "bytes": 134658,
+     "bytes": 134641,
      "quality": "72",
      "within_budget": "yes"
     },
     {
-     "file": "web/rentals/aerial-majlis-blue-carpets-night-768.webp",
+     "file": "web/rentals/high-angle-majlis-blue-carpets-night-768.webp",
      "width": 768,
-     "bytes": 177990,
+     "bytes": 177974,
      "quality": "88",
      "within_budget": "yes"
     },
     {
-     "file": "web/rentals/aerial-majlis-blue-carpets-night-768.jpg",
+     "file": "web/rentals/high-angle-majlis-blue-carpets-night-768.jpg",
      "width": 768,
-     "bytes": 202368,
+     "bytes": 202333,
      "quality": "90",
      "within_budget": "yes"
     },
     {
-     "file": "web/rentals/aerial-majlis-blue-carpets-night-1075.avif",
+     "file": "web/rentals/high-angle-majlis-blue-carpets-night-1075.avif",
      "width": 1075,
-     "bytes": 193107,
+     "bytes": 193090,
      "quality": "66",
      "within_budget": "yes"
     },
     {
-     "file": "web/rentals/aerial-majlis-blue-carpets-night-1075.webp",
+     "file": "web/rentals/high-angle-majlis-blue-carpets-night-1075.webp",
      "width": 1075,
-     "bytes": 203436,
+     "bytes": 203420,
      "quality": "72",
      "within_budget": "yes"
     },
     {
-     "file": "web/rentals/aerial-majlis-blue-carpets-night-1075.jpg",
+     "file": "web/rentals/high-angle-majlis-blue-carpets-night-1075.jpg",
      "width": 1075,
-     "bytes": 203348,
+     "bytes": 203313,
      "quality": "64",
      "within_budget": "yes"
     }
@@ -16691,7 +16711,7 @@
    "title_ar": "سجاد بنفسجي بحواف منقوشة",
    "alt_ar": "لقطة قريبة لممر سجاد بنفسجي بحواف بيضاء منقوشة يمتد نحو مدخل مبنى",
    "alt_en": "Close view of a purple carpet runner with patterned white borders leading to a building entrance",
-   "description_ar": "سجاد بنفسجي مخملي بحافتين بنقش هندسي أبيض يمتد على أرضية حجرية نحو مدخل، وعلى الجانب كراسي بظهر بيضاوي.",
+   "description_ar": "يمتد سجاد بنفسجي بحافتين منقوشتين بالأبيض فوق أرضية حجرية نحو مدخل مبنى، وعلى الجانب كراسي بظهور بيضاوية.",
    "keywords": [
     "سجاد الخزامى",
     "سجاد بنفسجي",
@@ -16840,9 +16860,9 @@
    "group_shape": "طولي 3:4",
    "group_common_width": 720,
    "title_ar": "ممر سجاد بنفسجي في بهو معرض",
-   "alt_ar": "ممر سجاد بنفسجي بين أعمدة حواجز فضية في بهو رخامي بجانب أجنحة معرض",
-   "alt_en": "Purple carpet walkway between silver stanchions in a marble lobby beside exhibition stands",
-   "description_ar": "ممر طويل مفروش بسجاد بنفسجي بحواف منقوشة داخل بهو رخامي، تحفّه أعمدة حواجز فضية بحبال بنفسجية، وعلى جانبه أجنحة عرض بيضاء وسماعات.",
+   "alt_ar": "ممر بسجاد بنفسجي في بهو معرض تحاذيه حواجز فضية ومنصات عرض بيضاء",
+   "alt_en": "A purple carpet runner in an exhibition lobby with silver stanchions and white display stands alongside",
+   "description_ar": "يمتد سجاد بنفسجي بحافتين منقوشتين داخل بهو بأرضية لامعة. على يساره أعمدة حواجز فضية بحبال بنفسجية وسماعات، وعلى يمينه منصات عرض بيضاء.",
    "keywords": [
     "سجاد الخزامى",
     "سجاد بنفسجي",
@@ -16850,7 +16870,7 @@
     "معارض",
     "تأجير سجاد"
    ],
-   "logos_visible": "شعارات أجنحة صغيرة غير مقروءة",
+   "logos_visible": "جزئي — شعارات على منصات العرض البيضاء؛ أسماء الجهات غير مقروءة.",
    "faces_visible": "أشخاص بعيدون",
    "ai_enhanced": "لا",
    "overlay_removed": "لا",
@@ -16866,68 +16886,68 @@
    "master_file": "masters/rentals/purple-carpet-walkway-exhibition-hall.jpg",
    "master_width": 765,
    "master_height": 1020,
-   "master_bytes": 238856,
+   "master_bytes": 238845,
    "web_files": [
     {
      "file": "web/rentals/purple-carpet-walkway-exhibition-hall-480.avif",
      "width": 480,
-     "bytes": 28637,
+     "bytes": 28632,
      "quality": "46",
      "within_budget": "yes"
     },
     {
      "file": "web/rentals/purple-carpet-walkway-exhibition-hall-480.webp",
      "width": 480,
-     "bytes": 38348,
+     "bytes": 38344,
      "quality": "45",
      "within_budget": "NO"
     },
     {
      "file": "web/rentals/purple-carpet-walkway-exhibition-hall-480.jpg",
      "width": 480,
-     "bytes": 47422,
+     "bytes": 47411,
      "quality": "50",
      "within_budget": "NO"
     },
     {
      "file": "web/rentals/purple-carpet-walkway-exhibition-hall-720.avif",
      "width": 720,
-     "bytes": 113490,
+     "bytes": 113485,
      "quality": "72",
      "within_budget": "yes"
     },
     {
      "file": "web/rentals/purple-carpet-walkway-exhibition-hall-720.webp",
      "width": 720,
-     "bytes": 150658,
+     "bytes": 150654,
      "quality": "88",
      "within_budget": "yes"
     },
     {
      "file": "web/rentals/purple-carpet-walkway-exhibition-hall-720.jpg",
      "width": 720,
-     "bytes": 194948,
+     "bytes": 194937,
      "quality": "90",
      "within_budget": "yes"
     },
     {
      "file": "web/rentals/purple-carpet-walkway-exhibition-hall-765.avif",
      "width": 765,
-     "bytes": 115074,
+     "bytes": 115069,
      "quality": "72",
      "within_budget": "yes"
     },
     {
      "file": "web/rentals/purple-carpet-walkway-exhibition-hall-765.webp",
      "width": 765,
-     "bytes": 161178,
+     "bytes": 161174,
      "quality": "88",
      "within_budget": "yes"
     },
     {
      "file": "web/rentals/purple-carpet-walkway-exhibition-hall-765.jpg",
      "width": 765,
-     "bytes": 184327,
+     "bytes": 184316,
      "quality": "90",
      "within_budget": "yes"
     }
@@ -17234,15 +17254,15 @@
    "group_shape": "1200×630",
    "group_common_width": 1200,
    "title_ar": "طاقم الضيافة بالدقلة في قاعة مناسبات",
-   "alt_ar": "عشرة من طاقم الضيافة بالدقلة السوداء المطرّزة يحملون الدلال في قاعة مناسبات",
-   "alt_en": "Ten hospitality staff in embroidered black daqla robes hold dallahs in an event hall",
-   "description_ar": "لقطة واسعة لعشرة من الطاقم الرجالي بالدقلة الشعبية السوداء والشماغ والكمامات، يحمل كل منهم دلّة، أمام قوس مبطّن مضاء فيه علم المملكة وشعار السيفين والنخلة، في قاعة مناسبات بكنب ذهبي وأزرق وطاولة ورد أبيض.",
+   "alt_ar": "عشرة من طاقم الضيافة بالدقلة السوداء المطرّزة يحملون الدلال والمباخر في قاعة مناسبات",
+   "alt_en": "Ten hospitality staff in embroidered black daqla robes hold dallahs and incense burners in an event hall",
+   "description_ar": "لقطة واسعة لعشرة من الطاقم الرجالي بالدقلة الشعبية السوداء والشماغ والكمامات، يحملون الدلال والمباخر، أمام قوس مبطّن مضاء فيه علم المملكة وشعار السيفين والنخلة، في قاعة مناسبات بكنب ذهبي وأزرق وطاولة ورد أبيض.",
    "keywords": [
     "طاقم ضيافة",
     "قهوجيين",
     "الدقلة الشعبية",
     "قاعة مناسبات",
-    "زواج"
+    "دلال ومباخر"
    ],
    "logos_visible": "علم المملكة وشعار الدولة داخل قوس القاعة (ضمن الديكور)",
    "faces_visible": "رجال (بكمامات)",
@@ -17277,7 +17297,7 @@
      "within_budget": "yes"
     }
    ],
-   "derived_from": "hospitality-team-daqla-wedding-hall",
+   "derived_from": "hospitality-team-daqla-dallah-mabkhara-event-hall-wide",
    "team_decision_round1": "exclude",
    "team_reviewer_round1": "gemini"
   },
@@ -17349,9 +17369,13 @@
    "new_name": "og-tea-station-six-teapots",
    "original_name": "2026-11-22_001017_30804.jpg",
    "sha256": "94dc94940381af05dc24f3eb8d205ca2c296ffd3c63f7deb7eb733f0fce72751",
-   "status": "جاهز",
-   "review_flags": [],
-   "review_reasons": [],
+   "status": "للمراجعة",
+   "review_flags": [
+    "DN"
+   ],
+   "review_reasons": [
+    "اسم المشروب يحتاج تأكيد العميل"
+   ],
    "category": "og",
    "section_ar": "صور المشاركة",
    "group_id": "og",
@@ -17360,15 +17384,15 @@
    "title_ar": "محطة أباريق الشاي والأعشاب",
    "alt_ar": "ستة أباريق زجاجية بمشروبات ساخنة متنوعة على قواعد بيضاء مخطوطة أمام طاقم بالدقلة",
    "alt_en": "Six glass teapots of assorted hot drinks on calligraphy stands in front of staff in daqla robes",
-   "description_ar": "طاولة بمفرش أبيض عليها ستة أباريق زجاجية (شاي حليب، أعشاب، نعناع، كركديه أحمر، شاي) على قواعد بيضاء مكتوب عليها عبارات ترحيب بالخط العربي، وخلفها ثلاثة من الطاقم بالدقلة والشماغ بلا وجوه.",
+   "description_ar": "ستة أباريق زجاجية بمشروبات مختلفة الألوان على قواعد بيضاء تحمل عبارات عربية عن الكرك والنعناع والشاي. خلفها دلّة ذهبية وأكواب ورقية وثلاثة من الطاقم بالدقلة.",
    "keywords": [
-    "أباريق شاي",
-    "مشروبات ساخنة",
-    "كركديه",
-    "شاي أعشاب",
+    "أباريق زجاجية",
+    "كرك",
+    "نعناع",
+    "شاي",
     "ركن ضيافة"
    ],
-   "logos_visible": "لا (أكواب ورقية صغيرة في الخلفية)",
+   "logos_visible": "Sultan على علبة بيضاء خلف الأباريق (جزئي، علامة منتج)",
    "faces_visible": "لا",
    "ai_enhanced": "لا",
    "overlay_removed": "لا",
