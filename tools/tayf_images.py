@@ -408,6 +408,7 @@ class Item:
     focus: str = "center"
     title: str = ""
     alt: str = ""
+    extra_width: str = ""  # عرض إضافي موحّد لمجموعة العرض (كل صور الصف تتوفر بهذا العرض نفسه)
     prepared: str = ""   # اختياري: ملف مُحضَّر (بعد prepare.py) تؤخذ منه البكسلات؛ الأصل يبقى src للبصمة والأرشفة
 
 
@@ -508,6 +509,8 @@ def cmd_process(args) -> None:
             widths = [w for w in WEB_WIDTHS if w <= mw] or [mw]
             if mw not in widths and mw < WEB_WIDTHS[-1] and mw > widths[-1]:
                 widths.append(mw)  # أكبر عرض متاح فعلًا من الأصل
+            if it.extra_width and int(it.extra_width) <= mw and int(it.extra_width) not in widths:
+                widths = sorted(widths + [int(it.extra_width)])
             variants = [(w, master.resize((w, round(w * mh / mw)), Image.LANCZOS) if w != mw else master)
                         for w in widths]
             fmts = FORMATS

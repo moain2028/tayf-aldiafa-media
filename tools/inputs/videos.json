@@ -1,11 +1,172 @@
 [
-{"src":"30762","name":"outdoor-event-string-lights-tables-night","start":0.5,"dur":6.5,"title":"عقود الإنارة فوق طاولات المناسبة ليلاً","desc":"حركة كاميرا على ساحة خارجية ليلاً: عقود إنارة ممتدة فوق طاولات دائرية وكراسي بأغطية بيضاء.","cat":"rental-lighting"},
-{"src":"30849","name":"colored-teapots-closeup-pan","start":2.5,"dur":7,"title":"أباريق المشروبات الساخنة عن قرب","desc":"لقطة مقرّبة تمر على أباريق زجاجية بمشروبات صفراء وحمراء على قواعد سوداء مخرّمة مع دلال ذهبية صغيرة.","cat":"drinks"},
-{"src":"30853","name":"golden-dallah-row-pan","start":2,"dur":4.5,"title":"صف الدلال الذهبية","desc":"حركة كاميرا على صف طويل من الدلال الذهبية المصفوفة على رف التحضير.","cat":"coffee-service"},
-{"src":"30871","name":"golden-trays-finjan-stack-pan","start":3,"dur":6.5,"title":"صواني الفناجيل الذهبية","desc":"حركة كاميرا على صوانٍ ذهبية مزخرفة مرصوصة عليها كاسات شفافة قبل بدء الضيافة.","cat":"coffee-service"},
-{"src":"30867","name":"sadu-table-dallah-dates-outdoor","start":4,"dur":6,"title":"طاولة السدو بالدلال والتمر","desc":"طاولة خارجية بمفرش سدو أحمر وأبيض عليها دلال ذهبية وسلال تمر، وخلفها الطاقم بالدقلة بلا وجوه.","cat":"coffee-corner"},
-{"src":"31941","name":"pyramid-heater-flame-night","start":0,"dur":7,"title":"دفاية الهرم مشتعلة ليلاً","desc":"لقطة ليلية تدور حول دفاية هرمية مشتعلة في فناء بجانب طاولة زجاج وكراسي شفافة.","cat":"rental-heaters"},
-{"src":"31942","name":"glass-table-transparent-chairs-garden-pan","start":6.3,"dur":7,"title":"طاولة زجاج وكراسي شفافة في الحديقة","desc":"حركة كاميرا على طاولة زجاجية طويلة مجهّزة بالورد والأطباق وحولها كراسي شفافة على العشب.","cat":"rental-tables-chairs"},
-{"src":"30750","name":"teapots-dates-stand-closeup","start":0.5,"dur":5,"title":"أباريق الشاي وحامل التمر","desc":"لقطة مقرّبة على ترمس وأباريق زجاجية بمشروبات ساخنة وحامل تمر ذهبي بثلاث طبقات.","cat":"coffee-corner"},
-{"src":"30756","name":"crystal-finjan-golden-tray-pan","start":0,"dur":4,"title":"كاسات الكريستال على صينية ذهبية","desc":"حركة كاميرا على صينية ذهبية مزخرفة عليها كاسات كريستال فوق سطح لامع.","cat":"coffee-service"}
+ {
+  "src": "30762",
+  "name": "outdoor-event-string-lights-tables-night",
+  "start": 0.5,
+  "dur": 6.5,
+  "title": "عقود الإنارة فوق طاولات المناسبة ليلاً",
+  "desc": "حركة كاميرا على ساحة خارجية ليلاً: عقود إنارة ممتدة فوق طاولات دائرية وكراسي بأغطية بيضاء.",
+  "cat": "rental-lighting",
+  "flags": ""
+ },
+ {
+  "src": "30849",
+  "name": "colored-teapots-closeup-pan",
+  "start": 2.5,
+  "dur": 7,
+  "title": "أباريق المشروبات الساخنة عن قرب",
+  "desc": "لقطة مقرّبة تمر على أباريق زجاجية بمشروبات صفراء وحمراء على قواعد سوداء مخرّمة مع دلال ذهبية صغيرة.",
+  "cat": "drinks",
+  "flags": ""
+ },
+ {
+  "src": "30853",
+  "name": "golden-dallah-row-pan",
+  "start": 2,
+  "dur": 4.5,
+  "title": "صف الدلال الذهبية",
+  "desc": "حركة كاميرا على صف طويل من الدلال الذهبية المصفوفة على رف التحضير.",
+  "cat": "coffee-service",
+  "flags": ""
+ },
+ {
+  "src": "30871",
+  "name": "golden-trays-finjan-stack-pan",
+  "start": 3,
+  "dur": 6.5,
+  "title": "صواني الفناجيل الذهبية",
+  "desc": "حركة كاميرا على صوانٍ ذهبية مزخرفة مرصوصة عليها كاسات شفافة قبل بدء الضيافة.",
+  "cat": "coffee-service",
+  "flags": ""
+ },
+ {
+  "src": "30867",
+  "name": "sadu-table-dallah-dates-outdoor",
+  "start": 4,
+  "dur": 6,
+  "title": "طاولة السدو بالدلال والتمر",
+  "desc": "طاولة خارجية بمفرش سدو أحمر وأبيض عليها دلال ذهبية وسلال تمر، وخلفها الطاقم بالدقلة بلا وجوه.",
+  "cat": "coffee-corner",
+  "flags": ""
+ },
+ {
+  "src": "31941",
+  "name": "pyramid-heater-flame-night",
+  "start": 0,
+  "dur": 7,
+  "title": "دفاية الهرم مشتعلة ليلاً",
+  "desc": "لقطة ليلية تدور حول دفاية هرمية مشتعلة في فناء بجانب طاولة زجاج وكراسي شفافة.",
+  "cat": "rental-heaters",
+  "flags": ""
+ },
+ {
+  "src": "31942",
+  "name": "glass-table-transparent-chairs-garden-pan",
+  "start": 6.3,
+  "dur": 7,
+  "title": "طاولة زجاج وكراسي شفافة في الحديقة",
+  "desc": "حركة كاميرا على طاولة زجاجية طويلة مجهّزة بالورد والأطباق وحولها كراسي شفافة على العشب.",
+  "cat": "rental-tables-chairs",
+  "flags": ""
+ },
+ {
+  "src": "30750",
+  "name": "teapots-dates-stand-closeup",
+  "start": 0.5,
+  "dur": 5,
+  "title": "أباريق الشاي وحامل التمر",
+  "desc": "لقطة مقرّبة على ترمس وأباريق زجاجية بمشروبات ساخنة وحامل تمر ذهبي بثلاث طبقات.",
+  "cat": "coffee-corner",
+  "flags": ""
+ },
+ {
+  "src": "30756",
+  "name": "crystal-finjan-golden-tray-pan",
+  "start": 0,
+  "dur": 4,
+  "title": "كاسات الكريستال على صينية ذهبية",
+  "desc": "حركة كاميرا على صينية ذهبية مزخرفة عليها كاسات كريستال فوق سطح لامع.",
+  "cat": "coffee-service",
+  "flags": ""
+ },
+ {
+  "src": "30857",
+  "name": "hospitality-team-daqla-lineup-pan",
+  "start": 0,
+  "dur": 5,
+  "title": "صف طاقم الضيافة بالدقلة",
+  "desc": "حركة كاميرا على صف طاقم الضيافة بالدقلة السوداء والشماغ خلف طاولات ذهبية عليها دلال وفناجيل.",
+  "cat": "staff-men",
+  "flags": ""
+ },
+ {
+  "src": "30785",
+  "name": "golden-hospitality-corner-walkaround",
+  "start": 1,
+  "dur": 6,
+  "title": "جولة حول ركن الضيافة الذهبي",
+  "desc": "حركة كاميرا حول ركن الضيافة الذهبي المضاء برفوفه ودلاله. تظهر على لوحته عبارة «الضيافة السعودية».",
+  "cat": "coffee-corner",
+  "flags": "ON"
+ },
+ {
+  "src": "30814",
+  "name": "golden-corner-server-pouring-teapots",
+  "start": 3,
+  "dur": 6.5,
+  "title": "صبّ المشروبات على الركن الذهبي",
+  "desc": "لقطة تقترب من الركن الذهبي وأباريقه ثم من مباشر يصب مشروباً في كوب. تظهر لوحة «الضيافة السعودية» وعلم المملكة.",
+  "cat": "coffee-corner",
+  "flags": "ON"
+ },
+ {
+  "src": "31738",
+  "name": "x-belt-uniform-host-regional-coffee-corners",
+  "start": 3,
+  "dur": 6.5,
+  "title": "زي حزام الإكس في أركان قهوة المناطق",
+  "desc": "قهوجي بثوب أبيض وحزام إكس أسود وشماغ يقف خلف منصة بيضاء عليها دلال، ثم تنتقل الكاميرا بين أركان شعبية بلوحات «نجد» و«المنطقة الغربية».",
+  "cat": "uniforms",
+  "flags": ""
+ },
+ {
+  "src": "30771",
+  "name": "servers-pouring-outdoor-night-dates-table",
+  "start": 0,
+  "dur": 6,
+  "title": "الصبّابون في مناسبة خارجية ليلاً",
+  "desc": "صبّابان بالدقلة يصبّان القهوة عند طاولة تمر وأباريق في مناسبة خارجية ليلاً تحت عقود الإنارة.",
+  "cat": "works-events",
+  "flags": ""
+ },
+ {
+  "src": "31948",
+  "name": "red-carpets-forecourt-bin-sultan-halls-pan",
+  "start": 4.5,
+  "dur": 6,
+  "title": "السجاد الأحمر أمام قاعات بن سلطان",
+  "desc": "حركة كاميرا على ساحة مفروشة بالسجاد الأحمر المنقوش أمام مبنى «قاعات بن سلطان».",
+  "cat": "works-events",
+  "flags": ""
+ },
+ {
+  "src": "30813",
+  "name": "golden-corner-guests-evening",
+  "start": 1,
+  "dur": 6,
+  "title": "الضيوف عند ركن الضيافة",
+  "desc": "ضيوف يقفون عند ركن الضيافة الذهبي المضاء مساءً. تظهر لوحة «الضيافة السعودية» وعلم المملكة وأطفال بين الضيوف.",
+  "cat": "coffee-corner",
+  "flags": "ON,CH"
+ },
+ {
+  "src": "30855",
+  "name": "server-mabkhara-welcoming-guests-hall",
+  "start": 5,
+  "dur": 4.5,
+  "title": "التبخير عند استقبال الضيوف",
+  "desc": "مباشر بالدقلة يحمل مبخرة ذهبية ويبخّر الضيوف عند دخولهم القاعة.",
+  "cat": "works-events",
+  "flags": ""
+ }
 ]

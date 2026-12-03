@@ -1,0 +1,717 @@
+[
+ {
+  "slug": "foot-locker",
+  "name_en": "Foot Locker",
+  "name_ar": "فوت لوكر",
+  "official_domain": "footlocker.com",
+  "source_page_url": "https://www.footlocker.com/",
+  "file_url": "https://www.footlocker.com/images/FL/logo.svg",
+  "retrieved_date": "2026-12-03",
+  "format": "svg",
+  "width": 182,
+  "height": 29,
+  "background": "transparent",
+  "colour_variant": "colour",
+  "government": false,
+  "status": "found",
+  "note": "Standard logo SVG on the official domain. The homepage header currently shows a seasonal holiday PNG (/images/FL/logo-holiday-*.png); the standard file sits in the same official folder but is not linked from the homepage today (found by path, HTTP 200). The white box behind the wordmark is part of the official file.",
+  "evidence_photos": [
+   {
+    "new_name": "daqla-server-dates-thermos-foot-locker-store",
+    "original": "2026-11-22_000150_30765.jpg"
+   },
+   {
+    "new_name": "daqla-server-hospitality-kiosk-foot-locker",
+    "original": "2026-11-22_000150_30766.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح",
+  "in_uniform_set": true
+ },
+ {
+  "slug": "bci",
+  "name_en": "BCI - Basic Chemical Industries",
+  "name_ar": "الصناعات الكيميائية الأساسية",
+  "official_domain": "bci.sa",
+  "source_page_url": "https://www.bci.sa/",
+  "file_url": "https://www.bci.sa/website/assets/images/rgb-logo.svg",
+  "retrieved_date": "2026-12-03",
+  "format": "svg",
+  "width": 98,
+  "height": 48,
+  "background": "transparent",
+  "colour_variant": "colour",
+  "government": false,
+  "status": "found",
+  "note": "Header logo (www.bci.com.sa redirects to bci.sa).",
+  "evidence_photos": [
+   {
+    "new_name": "daqla-server-dallah-dates-bci-exhibition-stand",
+    "original": "2026-11-22_001017_30791.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح",
+  "in_uniform_set": true
+ },
+ {
+  "slug": "al-qaryan-group",
+  "name_en": "Al Qaryan Group",
+  "name_ar": "مجموعة القريان",
+  "official_domain": "alqaryan.com",
+  "source_page_url": "https://alqaryan.com/",
+  "file_url": "https://alqaryan.com/wp-content/uploads/2025/04/AQG-NEW-LOGO.png",
+  "retrieved_date": "2026-12-03",
+  "format": "png",
+  "width": 926,
+  "height": 269,
+  "background": "transparent",
+  "colour_variant": "colour",
+  "government": false,
+  "status": "found",
+  "note": "Current header logo, transparent PNG. The SVGs on the site are not better: one is a white raster wrapped in SVG, the other (2024) has a white rounded panel; both kept in alternates/.",
+  "evidence_photos": [
+   {
+    "new_name": "daqla-server-sweets-al-qaryan-group-stand",
+    "original": "2026-11-22_001017_30794.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح",
+  "in_uniform_set": true
+ },
+ {
+  "slug": "roshn",
+  "name_en": "ROSHN",
+  "name_ar": "روشن",
+  "official_domain": "roshn.sa",
+  "source_page_url": "https://www.roshn.sa/",
+  "file_url": "https://www.roshn.sa/images/roshn-footer-rebrand-logo.svg",
+  "retrieved_date": "2026-12-03",
+  "format": "svg",
+  "width": 208,
+  "height": 182,
+  "background": "transparent",
+  "colour_variant": "colour",
+  "government": false,
+  "status": "found",
+  "note": "Green footer logo; it reads \"ROSHN Group / مجموعة روشن\" (current rebrand, stacked). The header version is the same mark in white, horizontal (alternates/roshn-header-white.svg).",
+  "evidence_photos": [
+   {
+    "new_name": "daqla-server-dallah-dates-roshn-stand",
+    "original": "2026-11-22_001017_30807.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح",
+  "in_uniform_set": true
+ },
+ {
+  "slug": "pickup-burger",
+  "name_en": "Pickup Burger",
+  "name_ar": "بيك أب برجر",
+  "official_domain": null,
+  "source_page_url": null,
+  "file_url": null,
+  "retrieved_date": "2026-12-03",
+  "format": null,
+  "width": null,
+  "height": null,
+  "background": null,
+  "colour_variant": null,
+  "government": false,
+  "status": "not found",
+  "note": "لا موقع رسمي؛ حسابات إنستقرام/تيك توك فقط (@pickup.burger.sa) — لا ملف شعار رسمي. لم يوضع بديل.",
+  "evidence_photos": [
+   {
+    "new_name": "daqla-server-thermos-pickup-burger",
+    "original": "2026-11-22_001017_30801.jpg"
+   },
+   {
+    "new_name": "server-pouring-thermos-pickup-burger-sign",
+    "original": "2026-11-22_001018_30810.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح",
+  "in_uniform_set": false
+ },
+ {
+  "slug": "penhaligons",
+  "name_en": "Penhaligon's",
+  "name_ar": "بنهاليغونز",
+  "official_domain": "penhaligons.com",
+  "source_page_url": "https://www.penhaligons.com/",
+  "file_url": "https://www.penhaligons.com/assets/img/logo.png",
+  "retrieved_date": "2026-12-03",
+  "format": "png",
+  "width": 1920,
+  "height": 458,
+  "background": "transparent",
+  "colour_variant": "colour",
+  "government": false,
+  "status": "found",
+  "note": "Site is a JS app with no logo in the HTML; this is the logo file named in the site script (schema.org organisation logo). No SVG wordmark found, only an SVG \"P\" favicon.",
+  "evidence_photos": [
+   {
+    "new_name": "daqla-server-silver-dallah-mall-penhaligons",
+    "original": "2026-11-22_001017_30799.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح (واجهة متجر في الخلفية — المتجر مجاور، ليس مؤكداً أنه الجهة المخدومة)",
+  "in_uniform_set": true
+ },
+ {
+  "slug": "tom-ford",
+  "name_en": "Tom Ford (Tom Ford Beauty)",
+  "name_ar": "توم فورد",
+  "official_domain": "tomfordbeauty.com",
+  "source_page_url": "https://www.tomfordbeauty.com/",
+  "file_url": "https://www.tomfordbeauty.com/cdn/shop/files/TF_Logo.svg?v=1756924083",
+  "retrieved_date": "2026-12-03",
+  "format": "svg",
+  "width": 213,
+  "height": 32,
+  "background": "transparent",
+  "colour_variant": "colour",
+  "government": false,
+  "status": "found",
+  "note": "Header logo. First request got 403; worked with full browser headers.",
+  "evidence_photos": [
+   {
+    "new_name": "daqla-server-thermos-tom-ford-store",
+    "original": "2026-11-22_001042_30823.jpg"
+   },
+   {
+    "new_name": "daqla-server-full-body-tom-ford-store",
+    "original": "2026-11-22_001103_30847.jpg"
+   },
+   {
+    "new_name": "server-pouring-black-thermos-luxury-counter",
+    "original": "2026-11-22_001103_30846.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح في 058 و076؛ 075 بقراءة الزميل",
+  "in_uniform_set": true
+ },
+ {
+  "slug": "alinma-bank",
+  "name_en": "Alinma Bank",
+  "name_ar": "مصرف الإنماء",
+  "official_domain": "alinma.com",
+  "source_page_url": "https://www.alinma.com/",
+  "file_url": "https://www.alinma.com/-/media/Project/AlinmaRevamp/shared/alinma-logo.svg",
+  "retrieved_date": "2026-12-03",
+  "format": "svg",
+  "width": 180,
+  "height": 69,
+  "background": "transparent",
+  "colour_variant": "white (for dark backgrounds)",
+  "government": false,
+  "status": "found",
+  "note": "Header logo SVG is white. The only other official file found is an opaque dark-navy PNG (alternates/alinma-bank-opaque-navy.png).",
+  "evidence_photos": [
+   {
+    "new_name": "two-servers-mabkhara-eid-alinma-sign",
+    "original": "2026-11-22_001042_30831.jpg"
+   },
+   {
+    "new_name": "three-servers-daqla-eid-alinma-welcome-table",
+    "original": "2026-11-22_001042_30832.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح",
+  "in_uniform_set": true
+ },
+ {
+  "slug": "saudi-arabia-railways",
+  "name_en": "Saudi Arabia Railways (SAR)",
+  "name_ar": "الخطوط الحديدية السعودية",
+  "official_domain": "sar.com.sa",
+  "source_page_url": "https://www.sar.com.sa/",
+  "file_url": null,
+  "retrieved_date": "2026-12-03",
+  "format": "svg",
+  "width": 212,
+  "height": 24,
+  "background": "transparent",
+  "colour_variant": "white (for dark backgrounds)",
+  "government": false,
+  "status": "found",
+  "note": "Inline SVG from homepage header, copied verbatim (desktop horizontal version). It is white; no coloured logo file found on the site. Stacked mobile version in alternates/.",
+  "evidence_photos": [
+   {
+    "new_name": "two-servers-daqla-sar-railways-booth-entrance",
+    "original": "2026-11-22_001042_30835.jpg"
+   },
+   {
+    "new_name": "daqla-server-sar-railways-stand",
+    "original": "2026-11-22_001042_30836.jpg"
+   },
+   {
+    "new_name": "two-sideri-servers-sar-stand-dallah-dates",
+    "original": "2026-11-30_001719_31736.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح",
+  "in_uniform_set": true
+ },
+ {
+  "slug": "saudi-tadawul-group",
+  "name_en": "Saudi Tadawul Group",
+  "name_ar": "مجموعة تداول السعودية",
+  "official_domain": "tadawulgroup.sa",
+  "source_page_url": "https://www.tadawulgroup.sa/wps/portal/tadawulgroup/home",
+  "file_url": "https://www.tadawulgroup.sa/wps/wcm/connect/6364cc36-aee6-4c24-9ccf-9e20e09e4b8b/Saudi+Tadawul+Group+logo+-+Coloured-01.png?MOD=AJPERES&CACHEID=ROOTWORKSPACE-6364cc36-aee6-4c24-9ccf-9e20e09e4b8b-nOrirps",
+  "retrieved_date": "2026-12-03",
+  "format": "png",
+  "width": 280,
+  "height": 85,
+  "background": "transparent",
+  "colour_variant": "colour",
+  "government": false,
+  "status": "found",
+  "note": "Header logo, transparent PNG, only 280x85 px (small; no SVG or larger file found). Needed browser headers + referer.",
+  "evidence_photos": [
+   {
+    "new_name": "two-servers-saudi-tadawul-group-career-fair-stand",
+    "original": "2026-11-22_001042_30839.jpg"
+   },
+   {
+    "new_name": "green-sideri-servers-saudi-tadawul-group-stand",
+    "original": "2026-11-30_001719_31734.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح",
+  "in_uniform_set": true
+ },
+ {
+  "slug": "caribou-coffee",
+  "name_en": "Caribou Coffee",
+  "name_ar": "كاريبو كوفي",
+  "official_domain": "cariboucoffee.com.kw",
+  "source_page_url": "https://www.cariboucoffee.com.kw/",
+  "file_url": "https://www.cariboucoffee.com.kw/wp-content/uploads/2026/01/Caribou-Coffee-logo.svg",
+  "retrieved_date": "2026-12-03",
+  "format": "svg",
+  "width": 344,
+  "height": 86,
+  "background": "transparent",
+  "colour_variant": "colour",
+  "government": false,
+  "status": "found",
+  "note": "من موقع الامتياز الرسمي في الكويت/الخليج (الموقع العالمي يحجب التحميل الآلي). الثقة: موقع إقليمي رسمي. وجده Gemini ونزّله وفتحه Spark.",
+  "found_by": "Gemini (round 2)",
+  "evidence_photos": [
+   {
+    "new_name": "golden-dallah-cups-chocolate-coffee-shop-counter",
+    "original": "2026-11-22_001042_30840.jpg"
+   }
+  ],
+  "confidence_in_photo": "جزئي — الاسم مقطوع عند حافة الصورة",
+  "in_uniform_set": true
+ },
+ {
+  "slug": "marafiq",
+  "name_en": "Marafiq",
+  "name_ar": "مرافق",
+  "official_domain": "marafiq.com.sa",
+  "source_page_url": "https://career.marafiq.com.sa/",
+  "file_url": "https://rmkcdn.successfactors.com/22727c72/2109c310-2a72-4b6d-8c4b-2.png",
+  "retrieved_date": "2026-12-03",
+  "format": "png",
+  "width": 132,
+  "height": 67,
+  "background": "transparent",
+  "colour_variant": "white (for dark backgrounds)",
+  "government": false,
+  "status": "found — too small, white only (not in uniform set)",
+  "note": "رسمي (من بوابة التوظيف) لكنه 132×67 بكسل فقط وأبيض على شفاف: لم يُكبَّر ولم يُعَد رسمه ولم يدخل مجموعة الشريط. يحتاج ملفاً أفضل من الجهة.",
+  "found_by": "Gemini (round 2)",
+  "evidence_photos": [
+   {
+    "new_name": "daqla-server-dallah-dates-marafiq-counter",
+    "original": "2026-11-30_001719_31727.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح",
+  "in_uniform_set": false
+ },
+ {
+  "slug": "ajdan",
+  "name_en": "Ajdan",
+  "name_ar": "أجدان",
+  "official_domain": "ajdan.com",
+  "source_page_url": "https://www.ajdan.com/",
+  "file_url": "https://www.ajdan.com/assets/ajdan-DipMD4ba.png",
+  "retrieved_date": "2026-12-03",
+  "format": "png",
+  "width": 400,
+  "height": 174,
+  "background": "transparent",
+  "colour_variant": "colour",
+  "government": false,
+  "status": "found",
+  "note": "Site is a JS app; logo file taken from its script bundle. Black on transparent, 400x174. (ajdan.com.sa, named in the page metadata, has an expired certificate.)",
+  "evidence_photos": [
+   {
+    "new_name": "daqla-server-dallah-ajdan-green-wall",
+    "original": "2026-11-30_001719_31728.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح",
+  "in_uniform_set": true
+ },
+ {
+  "slug": "sail",
+  "name_en": "SAIL - Marine Operations for Environmental Services",
+  "name_ar": "سيل",
+  "official_domain": "sirc.com.sa",
+  "source_page_url": "https://sirc.com.sa/",
+  "file_url": "https://sirc.com.sa/storage/subsidiaries/XQMoc5aqom9i3rHduEgfUtiHWEEPzbDWBFZmIbY2.webp",
+  "retrieved_date": "2026-12-03",
+  "format": "webp",
+  "width": 390,
+  "height": 236,
+  "background": "transparent",
+  "colour_variant": "colour",
+  "government": false,
+  "status": "found",
+  "note": "من قسم الشركات التابعة في موقع الشركة الأم SIRC. وجده Gemini ونزّله وفتحه Spark.",
+  "found_by": "Gemini (round 2)",
+  "evidence_photos": [
+   {
+    "new_name": "sideri-server-dallah-sail-exhibition-stand",
+    "original": "2026-11-30_001719_31729.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح",
+  "in_uniform_set": true
+ },
+ {
+  "slug": "sami-advanced-electronics",
+  "name_en": "SAMI Advanced Electronics",
+  "name_ar": "السعودية للإلكترونيات المتقدمة",
+  "official_domain": "aecl.com",
+  "source_page_url": "https://www.aecl.com/ar/",
+  "file_url": "http://www.aecl.com/media/3429/sami-aec-logo-colored.svg",
+  "retrieved_date": "2026-12-03",
+  "format": "svg",
+  "width": 356,
+  "height": 248,
+  "background": "transparent",
+  "colour_variant": "colour",
+  "government": false,
+  "status": "found",
+  "note": "Coloured header logo from the company site aecl.com (https fetch of the file failed, http worked).",
+  "evidence_photos": [
+   {
+    "new_name": "server-dates-cups-sami-advanced-electronics-stand",
+    "original": "2026-11-30_001719_31730.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح",
+  "in_uniform_set": true
+ },
+ {
+  "slug": "gulf-makers",
+  "name_en": "Gulf Makers",
+  "name_ar": "صناع الخليج",
+  "official_domain": "gulfmakers.sa",
+  "source_page_url": "https://gulfmakers.sa/",
+  "file_url": "https://gulfmakers.sa/wp-content/uploads/2023/10/gulf-makers-logo.webp",
+  "retrieved_date": "2026-12-03",
+  "format": "webp",
+  "width": 1024,
+  "height": 193,
+  "background": "transparent",
+  "colour_variant": "white (for dark backgrounds)",
+  "government": false,
+  "status": "found",
+  "note": "الهوية: شركة صناع الخليج للمقاولات بالخبر (gulfmakers.sa) بحسب بحث Gemini. تحقّق Spark بالمقارنة: أيقونة الصندوق المخطط وعبارة «GULF MAKERS صناع الخليج» في الملف تطابقان اللوحة الظاهرة في صورة الجناح. الملف أبيض WebP من الموقع نفسه.",
+  "evidence_photos": [
+   {
+    "new_name": "sideri-server-dallah-gulf-makers-stand",
+    "original": "2026-11-30_001719_31732.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح",
+  "in_uniform_set": true
+ },
+ {
+  "slug": "ades",
+  "name_en": "ADES Holding",
+  "name_ar": "أديس القابضة",
+  "official_domain": "adesgroup.com",
+  "source_page_url": "https://adesgroup.com/",
+  "file_url": "https://adesgroup.com/wp-content/uploads/2023/08/ADES-Holding-colors-png.png",
+  "retrieved_date": "2026-12-03",
+  "format": "png",
+  "width": 1182,
+  "height": 453,
+  "background": "transparent",
+  "colour_variant": "colour",
+  "government": false,
+  "status": "found",
+  "note": "Header logo, coloured transparent PNG 1182x453. No SVG on the site.",
+  "evidence_photos": [
+   {
+    "new_name": "sideri-server-silver-dallah-ades-stand",
+    "original": "2026-11-30_001719_31733.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح",
+  "in_uniform_set": true
+ },
+ {
+  "slug": "ali-zaid-al-quraishi-brothers",
+  "name_en": "Ali Zaid Al Quraishi & Brothers (AZAQ)",
+  "name_ar": "علي زيد القريشي وإخوانه",
+  "official_domain": "alquraishi.com",
+  "source_page_url": "https://www.alquraishi.com/",
+  "file_url": "https://cdn.prod.website-files.com/658a3fbe0852c83f0be39c12/658a3fbe0852c83f0be39c4b_Logo.svg",
+  "retrieved_date": "2026-12-03",
+  "format": "svg",
+  "width": 225,
+  "height": 60,
+  "background": "transparent",
+  "colour_variant": "white (for dark backgrounds)",
+  "government": false,
+  "status": "found",
+  "note": "Header logo of alquraishi.com; the file is served from the site's own Webflow asset CDN. White only; no coloured version found on the site.",
+  "evidence_photos": [
+   {
+    "new_name": "two-servers-national-day-stand-eastern-region",
+    "original": "2026-11-30_001719_31735.jpg"
+   }
+  ],
+  "confidence_in_photo": "جزئي — شعار صغير على لوحة جناح اليوم الوطني",
+  "in_uniform_set": true
+ },
+ {
+  "slug": "asry",
+  "name_en": "ASRY - Arab Shipbuilding and Repair Yard",
+  "name_ar": "أسري - الشركة العربية لبناء وإصلاح السفن",
+  "official_domain": "asry.net",
+  "source_page_url": "https://www.asry.net/",
+  "file_url": "https://www.asry.net/MediaManager/Media/Logo-Sticky.svg",
+  "retrieved_date": "2026-12-03",
+  "format": "svg",
+  "width": 173,
+  "height": 51,
+  "background": "transparent",
+  "colour_variant": "colour",
+  "government": false,
+  "status": "found",
+  "note": "Coloured sticky-header logo. White version in alternates/.",
+  "evidence_photos": [
+   {
+    "new_name": "sideri-server-pouring-asry-stand-guests",
+    "original": "2026-11-30_001727_31751.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح",
+  "in_uniform_set": true
+ },
+ {
+  "slug": "al-ojaimi-holding",
+  "name_en": "Al Ojaimi Holding",
+  "name_ar": "العجيمي القابضة",
+  "official_domain": "alojaimi.com",
+  "source_page_url": "https://www.alojaimi.com/index.html",
+  "file_url": null,
+  "retrieved_date": "2026-12-03",
+  "format": "svg",
+  "width": 655,
+  "height": 267,
+  "background": "transparent",
+  "colour_variant": "colour",
+  "government": false,
+  "status": "found",
+  "note": "Inline SVG from homepage header. The page stores it as a <symbol> whose colours are CSS variables, so the standalone file is the symbol body wrapped in <svg> with the site's own header values filled in (--gold-logo #bc965a, --brown-logo #554a42). Untouched symbol kept in alternates/. Paths unchanged.",
+  "evidence_photos": [
+   {
+    "new_name": "two-servers-daqla-al-ojaimi-holding-counter",
+    "original": "2026-11-30_001727_31752.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح",
+  "in_uniform_set": true
+ },
+ {
+  "slug": "najiz",
+  "name_en": "Najiz (Ministry of Justice)",
+  "name_ar": "ناجز",
+  "official_domain": "najiz.sa",
+  "source_page_url": "https://www.najiz.sa/applications/landing",
+  "file_url": "https://najizcdn.moj.gov.sa/shared/V3/images/dist/svg/logo.svg",
+  "retrieved_date": "2026-12-03",
+  "format": "svg",
+  "width": 123,
+  "height": 64,
+  "background": "transparent",
+  "colour_variant": "colour",
+  "government": true,
+  "status": "found",
+  "note": "Header logo, served from the Ministry of Justice CDN (moj.gov.sa) used by najiz.sa.",
+  "evidence_photos": [
+   {
+    "new_name": "daqla-server-dallah-dates-najiz-services-center",
+    "original": "2026-11-30_001727_31755.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح",
+  "in_uniform_set": true
+ },
+ {
+  "slug": "al-ahsa-development-authority",
+  "name_en": "Al Ahsa Development Authority",
+  "name_ar": "هيئة تطوير الأحساء",
+  "official_domain": "ahda.gov.sa",
+  "source_page_url": null,
+  "file_url": null,
+  "retrieved_date": "2026-12-03",
+  "format": null,
+  "width": null,
+  "height": null,
+  "background": null,
+  "colour_variant": null,
+  "government": true,
+  "status": "not found",
+  "note": "صفحة الهوية البصرية الرسمية https://www.ahda.gov.sa/media-center/visual-identity تحجب التحميل الآلي (403). يستطيع المالك تنزيل الشعار منها يدوياً. لم يوضع بديل.",
+  "evidence_photos": [
+   {
+    "new_name": "three-servers-daqla-al-ahsa-development-authority",
+    "original": "2026-11-30_064349_31802.jpg"
+   },
+   {
+    "new_name": "four-servers-daqla-al-ahsa-development-authority",
+    "original": "2026-11-30_065607_31806.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح",
+  "in_uniform_set": false
+ },
+ {
+  "slug": "wolffkran",
+  "name_en": "Wolffkran",
+  "name_ar": "ولف كران",
+  "official_domain": "wolffkran.com",
+  "source_page_url": "https://www.wolffkran.com/website/en/de",
+  "file_url": "https://www.wolffkran.com/ecics/images/logo.svg",
+  "retrieved_date": "2026-12-03",
+  "format": "svg",
+  "width": 213,
+  "height": 28,
+  "background": "opaque (official file)",
+  "colour_variant": "colour",
+  "government": false,
+  "status": "found",
+  "note": "Header logo (white wordmark on its red bar, as designed).",
+  "evidence_photos": [
+   {
+    "new_name": "electric-dallah-dispenser-wolffkran-office",
+    "original": "2026-11-30_001727_31762.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح",
+  "in_uniform_set": true
+ },
+ {
+  "slug": "al-hajry-overseas",
+  "name_en": "Al Hajry Overseas",
+  "name_ar": "الهاجري لما وراء البحار",
+  "official_domain": "alhajry-overseas.com.sa",
+  "source_page_url": "https://alhajry-overseas.com.sa/",
+  "file_url": "https://alhajry-overseas.com.sa/wp-content/uploads/2020/01/al-hajry-logo.png",
+  "retrieved_date": "2026-12-03",
+  "format": "png",
+  "width": 283,
+  "height": 117,
+  "background": "transparent",
+  "colour_variant": "colour",
+  "government": false,
+  "status": "found",
+  "note": "Coloured logo from the site's own media library (283x117, small). The page itself shows the white footer version (alternates/). A newer 2026 file on the site holds the emblem only, no name.",
+  "evidence_photos": [
+   {
+    "new_name": "black-gold-sideri-host-al-hajri-office-lobby",
+    "original": "2026-11-30_001719_31731.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح",
+  "in_uniform_set": true
+ },
+ {
+  "slug": "nahdi",
+  "name_en": "Nahdi",
+  "name_ar": "النهدي",
+  "official_domain": "nahdionline.com",
+  "source_page_url": "https://www.nahdionline.com/ar-sa",
+  "file_url": "https://dam.nahdionline.com/m/327e4991e1ff7c60/original/Nahdi_Logo_White.svg",
+  "retrieved_date": "2026-12-03",
+  "format": "svg",
+  "width": 140,
+  "height": 64,
+  "background": "transparent",
+  "colour_variant": "white wordmark + coloured heart (for dark backgrounds)",
+  "government": false,
+  "status": "found",
+  "note": "Only SVG on the site: white wordmark with the coloured heart. The dark-teal wordmark version exists only as a 390x192 transparent PNG (alternates/nahdi-colour.png).",
+  "evidence_photos": [
+   {
+    "new_name": "daqla-server-dallah-pharmacy-opening-flowers",
+    "original": "2026-12-02_233945_32159.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح",
+  "in_uniform_set": true
+ },
+ {
+  "slug": "kfupm",
+  "name_en": "KFUPM - King Fahd University of Petroleum & Minerals",
+  "name_ar": "جامعة الملك فهد للبترول والمعادن",
+  "official_domain": "kfupm.edu.sa",
+  "source_page_url": "https://www.kfupm.edu.sa/",
+  "file_url": "https://www.kfupm.edu.sa/images/default-source/default-album/kfupm_logo_en.svg",
+  "retrieved_date": "2026-12-03",
+  "format": "svg",
+  "width": 184,
+  "height": 31,
+  "background": "transparent",
+  "colour_variant": "colour",
+  "government": true,
+  "status": "found",
+  "note": "Header logo. The file declares encoding utf-16 but is utf-8, so some viewers refuse it; kept exactly as downloaded (browsers open it fine).",
+  "evidence_photos": [
+   {
+    "new_name": "two-servers-saudi-tadawul-group-career-fair-stand",
+    "original": "2026-11-22_001042_30839.jpg"
+   }
+  ],
+  "confidence_in_photo": "جزئي — لافتة معرض التوظيف أعلى الصورة؛ الجهة المنظِّمة لا الجهة المخدومة",
+  "in_uniform_set": true
+ },
+ {
+  "slug": "bin-sultan-hospitality",
+  "name_en": "Bin Sultan Hospitality (Bin Sultan Halls)",
+  "name_ar": "بن سلطان للضيافة (قاعات بن سلطان)",
+  "official_domain": "bin-sultan.com",
+  "source_page_url": "https://bin-sultan.com/",
+  "file_url": "https://bin-sultan.com/wp-content/uploads/2025/04/hospotality@4x.png",
+  "retrieved_date": "2026-12-03",
+  "format": "png",
+  "width": 1492,
+  "height": 590,
+  "background": "transparent",
+  "colour_variant": "colour",
+  "government": false,
+  "status": "found",
+  "note": "القاعات تتبع ذراع الضيافة في مجموعة بن سلطان؛ استُخدم شعار «بن سلطان للضيافة» بدل شعار المجموعة (شعار المجموعة الأبيض في alternates/). وجده Gemini ونزّله وفتحه Spark.",
+  "found_by": "Gemini (round 2)",
+  "evidence_photos": [
+   {
+    "new_name": "red-carpets-forecourt-bin-sultan-halls",
+    "original": "2026-12-01_220151_31947.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح (لافتة «قاعات بن سلطان»)",
+  "in_uniform_set": true
+ }
+]

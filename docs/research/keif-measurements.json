@@ -1,0 +1,2399 @@
+{
+ "measured_on": "2026-12-03",
+ "site": "https://keifaldiafa.com",
+ "live_site_reachable": true,
+ "http_status": {
+  "/": 200,
+  "/services": 200,
+  "/portfolio": 200,
+  "/about": 200,
+  "/offerings": 200
+ },
+ "stack": {
+  "server": "Vercel",
+  "framework": "Next.js (next/image, /_next/image optimizer)",
+  "css_files": [
+   "/_next/static/css/0e62bef8495f0607.css (12.0 KB)",
+   "/_next/static/css/1b7b3b21e32494eb.css (68.5 KB)"
+  ],
+  "breakpoint_px": 900,
+  "container": ".wrap max-width 560px padding-inline 20px; >=900px max-width 1180px padding-inline 40px",
+  "section_padding_block": "48px; >=900px 88px",
+  "image_cache_control": "public, max-age=31536000, immutable",
+  "delivered_format": "image/avif when Accept allows (source files are WebP)",
+  "optimizer_note": "w= larger than source is not upscaled (w=1920 on a 675px source returns 675px). One uncached variant returned HTTP 402 OPTIMIZED_IMAGE_REQUEST_PAYMENT_REQUIRED.",
+  "hero_video": "/video/hero-bg.mp4 245.7 KB, muted loop playsinline preload=none"
+ },
+ "img_counts": {
+  "home": 103,
+  "services": 90,
+  "portfolio": 131,
+  "about": 13,
+  "offerings": 113
+ },
+ "catalog_originals_sampled": {
+  "n": 33,
+  "kb_min": 32.5,
+  "kb_max": 204.9,
+  "kb_median": 89.1,
+  "kb_mean": 101.0
+ },
+ "attr_equals_intrinsic": {
+  "checked": 38,
+  "equal": 37
+ },
+ "sections": {
+  "hero": {
+   "pages": [
+    "about",
+    "home",
+    "offerings",
+    "portfolio",
+    "services"
+   ],
+   "n_images": 5,
+   "distinct_intrinsic_sizes": 4,
+   "most_common_size": "1200x900",
+   "most_common_share_pct": 40,
+   "width_min": 675,
+   "width_max": 1200,
+   "height_min": 675,
+   "height_max": 1200,
+   "ratio_min": 0.562,
+   "ratio_max": 1.778,
+   "portrait_pct": 40,
+   "square_pct": 0,
+   "landscape_pct": 60,
+   "long_side_1200_pct": 100,
+   "sizes_attr": [
+    "100vw"
+   ],
+   "srcset_widths": [
+    [
+     640,
+     750,
+     828,
+     1080,
+     1200,
+     1920
+    ]
+   ],
+   "quality": [
+    "70"
+   ],
+   "loading": {
+    "eager": 5
+   },
+   "displayed": {
+    "css": ".hero .bg img{object-fit:cover;object-position:center 22%}; mobile min-height calc(100svh - 106px), max-height 960px; >=900px height min(84vh,820px)",
+    "disp_ratio": null
+   },
+   "avg_area_cropped_pct_mobile": null,
+   "avg_area_cropped_pct_desktop": null,
+   "sample_files": {
+    "n_downloaded": 5,
+    "orig_kb_min": 70.3,
+    "orig_kb_max": 189.8,
+    "orig_kb_mean": 127.6,
+    "formats": {
+     "WEBP": 5
+    },
+    "luma_min": 109.1,
+    "luma_max": 147.4,
+    "r_over_b_min": 1.2,
+    "r_over_b_max": 1.86
+   }
+  },
+  "who": {
+   "pages": [
+    "home"
+   ],
+   "n_images": 3,
+   "distinct_intrinsic_sizes": 3,
+   "most_common_size": "900x1200",
+   "most_common_share_pct": 33,
+   "width_min": 675,
+   "width_max": 900,
+   "height_min": 1200,
+   "height_max": 1200,
+   "ratio_min": 0.562,
+   "ratio_max": 0.75,
+   "portrait_pct": 100,
+   "square_pct": 0,
+   "landscape_pct": 0,
+   "long_side_1200_pct": 100,
+   "sizes_attr": [
+    "(max-width:899px) 31vw, 380px"
+   ],
+   "srcset_widths": [
+    [
+     256,
+     384,
+     640,
+     750,
+     828,
+     1080,
+     1200,
+     1920
+    ]
+   ],
+   "quality": [
+    "72"
+   ],
+   "loading": {
+    "lazy": 3
+   },
+   "displayed": {
+    "css": ".who-grid 3 cols gap 8px (>=900: 18px); .who aspect-ratio 3/4 (>=900: 16/10); radius 14px; cover",
+    "disp_ratio_m": 0.75,
+    "disp_ratio_d": 1.6,
+    "box_m": "111x148",
+    "box_d": "355x222"
+   },
+   "avg_area_cropped_pct_mobile": 16.1,
+   "avg_area_cropped_pct_desktop": 60.7,
+   "sample_files": {
+    "n_downloaded": 3,
+    "orig_kb_min": 51.8,
+    "orig_kb_max": 150.6,
+    "orig_kb_mean": 88.0,
+    "formats": {
+     "WEBP": 3
+    },
+    "luma_min": 97.6,
+    "luma_max": 141.3,
+    "r_over_b_min": 0.93,
+    "r_over_b_max": 1.75
+   }
+  },
+  "works": {
+   "pages": [
+    "home"
+   ],
+   "n_images": 12,
+   "distinct_intrinsic_sizes": 7,
+   "most_common_size": "900x1200",
+   "most_common_share_pct": 33,
+   "width_min": 681,
+   "width_max": 1200,
+   "height_min": 675,
+   "height_max": 1200,
+   "ratio_min": 0.568,
+   "ratio_max": 1.778,
+   "portrait_pct": 83,
+   "square_pct": 0,
+   "landscape_pct": 17,
+   "long_side_1200_pct": 75,
+   "sizes_attr": [
+    "(max-width:899px) 72vw, 260px"
+   ],
+   "srcset_widths": [
+    [
+     640,
+     750,
+     828,
+     1080,
+     1200,
+     1920
+    ]
+   ],
+   "quality": [
+    "72"
+   ],
+   "loading": {
+    "lazy": 12
+   },
+   "displayed": {
+    "css": ".strip flex gap 10px (>=900: 16px) scroll-snap; .shot width 72% max 300px (>=900: 260px) aspect-ratio 3/4 radius 14px cover",
+    "disp_ratio_m": 0.75,
+    "disp_ratio_d": 0.75,
+    "box_m": "252x336",
+    "box_d": "260x347"
+   },
+   "avg_area_cropped_pct_mobile": 18.4,
+   "avg_area_cropped_pct_desktop": 18.4,
+   "sample_files": {
+    "n_downloaded": 5,
+    "orig_kb_min": 54.2,
+    "orig_kb_max": 122.9,
+    "orig_kb_mean": 90.2,
+    "formats": {
+     "WEBP": 5
+    },
+    "luma_min": 104.0,
+    "luma_max": 155.3,
+    "r_over_b_min": 0.79,
+    "r_over_b_max": 1.52
+   }
+  },
+  "partners": {
+   "pages": [
+    "home"
+   ],
+   "n_images": 46,
+   "distinct_intrinsic_sizes": 1,
+   "most_common_size": "400x400",
+   "most_common_share_pct": 100,
+   "width_min": 400,
+   "width_max": 400,
+   "height_min": 400,
+   "height_max": 400,
+   "ratio_min": 1.0,
+   "ratio_max": 1.0,
+   "portrait_pct": 0,
+   "square_pct": 100,
+   "landscape_pct": 0,
+   "long_side_1200_pct": 0,
+   "sizes_attr": [
+    "(max-width:899px) 30vw, 180px"
+   ],
+   "srcset_widths": [
+    [
+     256,
+     384,
+     640,
+     750,
+     828,
+     1080,
+     1200,
+     1920
+    ]
+   ],
+   "quality": [
+    "80"
+   ],
+   "loading": {
+    "lazy": 46
+   },
+   "displayed": {
+    "css": ".logos grid 3 cols gap 8px (>=900: 6 cols gap 14px); .logo height 96px padding 12px (>=900: 110px/16px) radius 12px white bg; img object-fit contain",
+    "box_m": "card 111x96, logo area 87x72",
+    "box_d": "card 172x110, logo area 140x78"
+   },
+   "avg_area_cropped_pct_mobile": null,
+   "avg_area_cropped_pct_desktop": null,
+   "sample_files": {
+    "n_downloaded": 4,
+    "orig_kb_min": 7.2,
+    "orig_kb_max": 21.8,
+    "orig_kb_mean": 13.8,
+    "formats": {
+     "WEBP": 4
+    },
+    "luma_min": 16.8,
+    "luma_max": 114.7,
+    "r_over_b_min": 0.71,
+    "r_over_b_max": 0.98
+   },
+   "all_46_logo_files": {
+    "n": 46,
+    "format": "image/webp (RGBA, transparent)",
+    "intrinsic": "400x400 (attr on all 46; verified on 4 downloads)",
+    "kb_min": 5.1,
+    "kb_max": 23.7,
+    "kb_mean": 11.8,
+    "kb_total": 542.2
+   }
+  },
+  "staff": {
+   "pages": [
+    "home"
+   ],
+   "n_images": 8,
+   "distinct_intrinsic_sizes": 7,
+   "most_common_size": "880x1200",
+   "most_common_share_pct": 25,
+   "width_min": 681,
+   "width_max": 1200,
+   "height_min": 675,
+   "height_max": 1200,
+   "ratio_min": 0.568,
+   "ratio_max": 1.778,
+   "portrait_pct": 75,
+   "square_pct": 0,
+   "landscape_pct": 25,
+   "long_side_1200_pct": 75,
+   "sizes_attr": [
+    "(max-width:899px) 46vw, 210px"
+   ],
+   "srcset_widths": [
+    [
+     384,
+     640,
+     750,
+     828,
+     1080,
+     1200,
+     1920
+    ]
+   ],
+   "quality": [
+    "72"
+   ],
+   "loading": {
+    "lazy": 8
+   },
+   "displayed": {
+    "css": ".uni width 58% max 230px (<900) / 210px (>=900); aspect-ratio 3/4; radius 14px; cover; object-position top",
+    "disp_ratio_m": 0.75,
+    "disp_ratio_d": 0.75,
+    "box_m": "203x271",
+    "box_d": "210x280"
+   },
+   "avg_area_cropped_pct_mobile": 17.6,
+   "avg_area_cropped_pct_desktop": 17.6,
+   "sample_files": {
+    "n_downloaded": 4,
+    "orig_kb_min": 62.9,
+    "orig_kb_max": 89.1,
+    "orig_kb_mean": 78.1,
+    "formats": {
+     "WEBP": 4
+    },
+    "luma_min": 104.8,
+    "luma_max": 164.8,
+    "r_over_b_min": 1.12,
+    "r_over_b_max": 1.36
+   }
+  },
+  "offerings": {
+   "pages": [
+    "home"
+   ],
+   "n_images": 13,
+   "distinct_intrinsic_sizes": 10,
+   "most_common_size": "900x1200",
+   "most_common_share_pct": 23,
+   "width_min": 478,
+   "width_max": 1080,
+   "height_min": 639,
+   "height_max": 1200,
+   "ratio_min": 0.43,
+   "ratio_max": 1.29,
+   "portrait_pct": 62,
+   "square_pct": 23,
+   "landscape_pct": 15,
+   "long_side_1200_pct": 46,
+   "sizes_attr": [
+    "(max-width:899px) 42vw, 200px"
+   ],
+   "srcset_widths": [
+    [
+     384,
+     640,
+     750,
+     828,
+     1080,
+     1200,
+     1920
+    ]
+   ],
+   "quality": [
+    "72"
+   ],
+   "loading": {
+    "lazy": 13
+   },
+   "displayed": {
+    "css": ".tile width 52% max 210px (<900) / 200px (>=900); aspect-ratio 1; radius 14px; cover",
+    "disp_ratio_m": 1,
+    "disp_ratio_d": 1,
+    "box_m": "182x182",
+    "box_d": "200x200"
+   },
+   "avg_area_cropped_pct_mobile": 25.4,
+   "avg_area_cropped_pct_desktop": 25.4,
+   "sample_files": {
+    "n_downloaded": 3,
+    "orig_kb_min": 47.2,
+    "orig_kb_max": 85.8,
+    "orig_kb_mean": 70.3,
+    "formats": {
+     "WEBP": 3
+    },
+    "luma_min": 96.4,
+    "luma_max": 107.6,
+    "r_over_b_min": 1.19,
+    "r_over_b_max": 1.95
+   }
+  },
+  "services": {
+   "pages": [
+    "home"
+   ],
+   "n_images": 12,
+   "distinct_intrinsic_sizes": 9,
+   "most_common_size": "1200x900",
+   "most_common_share_pct": 17,
+   "width_min": 571,
+   "width_max": 1200,
+   "height_min": 675,
+   "height_max": 1200,
+   "ratio_min": 0.562,
+   "ratio_max": 1.778,
+   "portrait_pct": 67,
+   "square_pct": 0,
+   "landscape_pct": 33,
+   "long_side_1200_pct": 75,
+   "sizes_attr": [
+    "(max-width:899px) 48vw, 370px"
+   ],
+   "srcset_widths": [
+    [
+     384,
+     640,
+     750,
+     828,
+     1080,
+     1200,
+     1920
+    ]
+   ],
+   "quality": [
+    "72"
+   ],
+   "loading": {
+    "lazy": 12
+   },
+   "displayed": {
+    "css": ".svcs 2 cols gap 10px (>=900: 3 cols gap 16px); .svc img aspect-ratio 16/10 cover; card radius 16px",
+    "disp_ratio_m": 1.6,
+    "disp_ratio_d": 1.6,
+    "box_m": "170x106",
+    "box_d": "356x222"
+   },
+   "avg_area_cropped_pct_mobile": 41.0,
+   "avg_area_cropped_pct_desktop": 41.0,
+   "sample_files": {
+    "n_downloaded": 4,
+    "orig_kb_min": 32.5,
+    "orig_kb_max": 171.1,
+    "orig_kb_mean": 115.4,
+    "formats": {
+     "WEBP": 4
+    },
+    "luma_min": 63.8,
+    "luma_max": 152.0,
+    "r_over_b_min": 0.98,
+    "r_over_b_max": 1.81
+   }
+  },
+  "roles": {
+   "pages": [
+    "home"
+   ],
+   "n_images": 3,
+   "distinct_intrinsic_sizes": 3,
+   "most_common_size": "681x1200",
+   "most_common_share_pct": 33,
+   "width_min": 681,
+   "width_max": 1200,
+   "height_min": 801,
+   "height_max": 1200,
+   "ratio_min": 0.568,
+   "ratio_max": 1.498,
+   "portrait_pct": 67,
+   "square_pct": 0,
+   "landscape_pct": 33,
+   "long_side_1200_pct": 100,
+   "sizes_attr": [
+    "(max-width:899px) 92vw, 560px"
+   ],
+   "srcset_widths": [
+    [
+     640,
+     750,
+     828,
+     1080,
+     1200,
+     1920
+    ]
+   ],
+   "quality": [
+    "72"
+   ],
+   "loading": {
+    "lazy": 3
+   },
+   "displayed": {
+    "css": ".split 1 col gap 16px (>=900: 2 cols gap 36px); figure aspect-ratio 16/10 (>=900: 4/3); radius 18px; cover",
+    "disp_ratio_m": 1.6,
+    "disp_ratio_d": 1.333,
+    "box_m": "350x219",
+    "box_d": "532x399"
+   },
+   "avg_area_cropped_pct_mobile": 41.7,
+   "avg_area_cropped_pct_desktop": 37.8
+  },
+  "svc-gal": {
+   "pages": [
+    "services"
+   ],
+   "n_images": 70,
+   "distinct_intrinsic_sizes": 29,
+   "most_common_size": "900x1200",
+   "most_common_share_pct": 24,
+   "width_min": 548,
+   "width_max": 1200,
+   "height_min": 509,
+   "height_max": 1200,
+   "ratio_min": 0.562,
+   "ratio_max": 2.358,
+   "portrait_pct": 70,
+   "square_pct": 1,
+   "landscape_pct": 29,
+   "long_side_1200_pct": 79,
+   "sizes_attr": [
+    "(max-width:899px) 25vw, 150px",
+    "(max-width:899px) 50vw, 300px"
+   ],
+   "srcset_widths": [
+    [
+     256,
+     384,
+     640,
+     750,
+     828,
+     1080,
+     1200,
+     1920
+    ],
+    [
+     384,
+     640,
+     750,
+     828,
+     1080,
+     1200,
+     1920
+    ]
+   ],
+   "quality": [
+    "72"
+   ],
+   "loading": {
+    "lazy": 70
+   },
+   "displayed": {
+    "css": ".gal 4 cols gap 6px; figure aspect-ratio 1 radius 12px cover; first child spans 2x2",
+    "disp_ratio_m": 1,
+    "disp_ratio_d": 1
+   },
+   "avg_area_cropped_pct_mobile": 30.7,
+   "avg_area_cropped_pct_desktop": 30.7
+  },
+  "svc-ogrid": {
+   "pages": [
+    "services"
+   ],
+   "n_images": 14,
+   "distinct_intrinsic_sizes": 13,
+   "most_common_size": "1200x900",
+   "most_common_share_pct": 14,
+   "width_min": 271,
+   "width_max": 1200,
+   "height_min": 300,
+   "height_max": 1200,
+   "ratio_min": 0.562,
+   "ratio_max": 1.778,
+   "portrait_pct": 57,
+   "square_pct": 7,
+   "landscape_pct": 36,
+   "long_side_1200_pct": 57,
+   "sizes_attr": [
+    "(max-width:899px) 30vw, 140px"
+   ],
+   "srcset_widths": [
+    [
+     256,
+     384,
+     640,
+     750,
+     828,
+     1080,
+     1200,
+     1920
+    ]
+   ],
+   "quality": [
+    "72"
+   ],
+   "loading": {
+    "lazy": 14
+   },
+   "displayed": {
+    "css": ".ogrid repeat(auto-fill,minmax(120px,1fr)) gap 8px; figure aspect-ratio 3/4 radius 12px cover top",
+    "disp_ratio_m": 0.75,
+    "disp_ratio_d": 0.75
+   },
+   "avg_area_cropped_pct_mobile": 22.4,
+   "avg_area_cropped_pct_desktop": 22.4
+  },
+  "gallery": {
+   "pages": [
+    "portfolio"
+   ],
+   "n_images": 125,
+   "distinct_intrinsic_sizes": 37,
+   "most_common_size": "900x1200",
+   "most_common_share_pct": 40,
+   "width_min": 280,
+   "width_max": 1200,
+   "height_min": 316,
+   "height_max": 1200,
+   "ratio_min": 0.43,
+   "ratio_max": 2.277,
+   "portrait_pct": 77,
+   "square_pct": 4,
+   "landscape_pct": 19,
+   "long_side_1200_pct": 80,
+   "sizes_attr": [
+    "(max-width:899px) 46vw, 300px"
+   ],
+   "srcset_widths": [
+    [
+     384,
+     640,
+     750,
+     828,
+     1080,
+     1200,
+     1920
+    ]
+   ],
+   "quality": [
+    "72"
+   ],
+   "loading": {
+    "lazy": 125
+   },
+   "displayed": {
+    "css": ".pgrid 2 cols gap 10px (>=900: 4 cols gap 16px); .shot aspect-ratio 3/4 radius 14px cover",
+    "disp_ratio_m": 0.75,
+    "disp_ratio_d": 0.75,
+    "box_m": "170x227",
+    "box_d": "263x351"
+   },
+   "avg_area_cropped_pct_mobile": 17.8,
+   "avg_area_cropped_pct_desktop": 17.8,
+   "sample_files": {
+    "n_downloaded": 4,
+    "orig_kb_min": 88.8,
+    "orig_kb_max": 204.9,
+    "orig_kb_mean": 122.1,
+    "formats": {
+     "WEBP": 4
+    },
+    "luma_min": 103.7,
+    "luma_max": 154.4,
+    "r_over_b_min": 1.08,
+    "r_over_b_max": 1.51
+   }
+  },
+  "menu": {
+   "pages": [
+    "offerings"
+   ],
+   "n_images": 107,
+   "distinct_intrinsic_sizes": 48,
+   "most_common_size": "900x1200",
+   "most_common_share_pct": 26,
+   "width_min": 280,
+   "width_max": 1200,
+   "height_min": 307,
+   "height_max": 1200,
+   "ratio_min": 0.43,
+   "ratio_max": 2.277,
+   "portrait_pct": 48,
+   "square_pct": 33,
+   "landscape_pct": 20,
+   "long_side_1200_pct": 50,
+   "sizes_attr": [
+    "(max-width:899px) 46vw, 300px"
+   ],
+   "srcset_widths": [
+    [
+     384,
+     640,
+     750,
+     828,
+     1080,
+     1200,
+     1920
+    ]
+   ],
+   "quality": [
+    "72"
+   ],
+   "loading": {
+    "lazy": 107
+   },
+   "displayed": {
+    "css": ".items 2 cols gap 10px (>=900: 4 cols gap 16px); .item img aspect-ratio 1 cover; radius 14px; #hot object-position 50% 78%",
+    "disp_ratio_m": 1,
+    "disp_ratio_d": 1,
+    "box_m": "170x170",
+    "box_d": "263x263"
+   },
+   "avg_area_cropped_pct_mobile": 19.2,
+   "avg_area_cropped_pct_desktop": 19.2,
+   "sample_files": {
+    "n_downloaded": 5,
+    "orig_kb_min": 64.7,
+    "orig_kb_max": 136.5,
+    "orig_kb_mean": 101.7,
+    "formats": {
+     "WEBP": 5
+    },
+    "luma_min": 80.8,
+    "luma_max": 178.9,
+    "r_over_b_min": 1.09,
+    "r_over_b_max": 1.89
+   }
+  },
+  "footer": {
+   "sample_files": {
+    "n_downloaded": 4,
+    "orig_kb_min": 7.8,
+    "orig_kb_max": 32.1,
+    "orig_kb_mean": 20.9,
+    "formats": {
+     "WEBP": 1,
+     "SVG": 3
+    },
+    "luma_min": 105.1,
+    "luma_max": 105.1,
+    "r_over_b_min": 1.35,
+    "r_over_b_max": 1.35
+   }
+  }
+ },
+ "samples": [
+  {
+   "page": "home",
+   "section": "section#.hero",
+   "orig": "/images/catalog/keif-aldiafa-qahwajiin-incense-welcome-luxury-hotel-lobby-chandelier.webp?v=7",
+   "attr_w": "675",
+   "attr_h": "1200",
+   "sizes": "100vw",
+   "srcset_w": [
+    640,
+    750,
+    828,
+    1080,
+    1200,
+    1920
+   ],
+   "q": [
+    "70"
+   ],
+   "loading": null,
+   "file": "00_home_keif-aldiafa-qahwajiin-incense-welcome-luxury-hotel-lobby-chandelier.webp",
+   "measured": {
+    "w": 675,
+    "h": 1200,
+    "format": "WEBP",
+    "mode": "RGB",
+    "has_alpha": false,
+    "ratio": 0.562,
+    "kb": 70.3,
+    "mean_luma": 133.8,
+    "r_over_b": 1.86,
+    "mean_sat": 121.3
+   }
+  },
+  {
+   "page": "services",
+   "section": "section#.phero",
+   "orig": "/images/catalog/keif-aldiafa-team-fourteen-qahwajiin-black-daglah-lineup-wedding-hall-jeddah-1.webp?v=7",
+   "attr_w": "1200",
+   "attr_h": "900",
+   "sizes": "100vw",
+   "srcset_w": [
+    640,
+    750,
+    828,
+    1080,
+    1200,
+    1920
+   ],
+   "q": [
+    "70"
+   ],
+   "loading": null,
+   "file": "01_services_keif-aldiafa-team-fourteen-qahwajiin-black-daglah-lineup-wedding-hall-jeddah-1.webp",
+   "measured": {
+    "w": 1200,
+    "h": 900,
+    "format": "WEBP",
+    "mode": "RGB",
+    "has_alpha": false,
+    "ratio": 1.333,
+    "kb": 141.3,
+    "mean_luma": 124.7,
+    "r_over_b": 1.28,
+    "mean_sat": 58.9
+   }
+  },
+  {
+   "page": "portfolio",
+   "section": "section#.phero",
+   "orig": "/images/catalog/keif-aldiafa-event-king-salman-chair-history-heritage-tent-four-qahwajiin.webp?v=7",
+   "attr_w": "1200",
+   "attr_h": "675",
+   "sizes": "100vw",
+   "srcset_w": [
+    640,
+    750,
+    828,
+    1080,
+    1200,
+    1920
+   ],
+   "q": [
+    "70"
+   ],
+   "loading": null,
+   "file": "02_portfolio_keif-aldiafa-event-king-salman-chair-history-heritage-tent-four-qahwajiin.webp",
+   "measured": {
+    "w": 1200,
+    "h": 675,
+    "format": "WEBP",
+    "mode": "RGB",
+    "has_alpha": false,
+    "ratio": 1.778,
+    "kb": 95.7,
+    "mean_luma": 109.1,
+    "r_over_b": 1.34,
+    "mean_sat": 71.9
+   }
+  },
+  {
+   "page": "about",
+   "section": "section#.phero",
+   "orig": "/images/catalog/keif-aldiafa-team-nine-qahwajiin-white-thobe-black-vest-luxury-hall.webp?v=7",
+   "attr_w": "1200",
+   "attr_h": "900",
+   "sizes": "100vw",
+   "srcset_w": [
+    640,
+    750,
+    828,
+    1080,
+    1200,
+    1920
+   ],
+   "q": [
+    "70"
+   ],
+   "loading": null,
+   "file": "03_about_keif-aldiafa-team-nine-qahwajiin-white-thobe-black-vest-luxury-hall.webp",
+   "measured": {
+    "w": 1200,
+    "h": 900,
+    "format": "WEBP",
+    "mode": "RGB",
+    "has_alpha": false,
+    "ratio": 1.333,
+    "kb": 140.9,
+    "mean_luma": 147.4,
+    "r_over_b": 1.2,
+    "mean_sat": 44.7
+   }
+  },
+  {
+   "page": "offerings",
+   "section": "section#.phero",
+   "orig": "/images/catalog/keif-aldiafa-offering-gold-tiered-stands-mini-pizzas-savory-bites-banquet.webp?v=7",
+   "attr_w": "900",
+   "attr_h": "1200",
+   "sizes": "100vw",
+   "srcset_w": [
+    640,
+    750,
+    828,
+    1080,
+    1200,
+    1920
+   ],
+   "q": [
+    "70"
+   ],
+   "loading": null,
+   "file": "04_offerings_keif-aldiafa-offering-gold-tiered-stands-mini-pizzas-savory-bites-banquet.webp",
+   "measured": {
+    "w": 900,
+    "h": 1200,
+    "format": "WEBP",
+    "mode": "RGB",
+    "has_alpha": false,
+    "ratio": 0.75,
+    "kb": 189.8,
+    "mean_luma": 121.9,
+    "r_over_b": 1.37,
+    "mean_sat": 73.5
+   }
+  },
+  {
+   "page": "home",
+   "section": "section#who.on-deep.glow",
+   "orig": "/images/catalog/keif-aldiafa-event-ministry-of-media-qahwaji-golden-dallah-booth.webp?v=7",
+   "attr_w": "900",
+   "attr_h": "1200",
+   "sizes": "(max-width:899px) 31vw, 380px",
+   "srcset_w": [
+    256,
+    384,
+    640,
+    750,
+    828,
+    1080,
+    1200,
+    1920
+   ],
+   "q": [
+    "72"
+   ],
+   "loading": "lazy",
+   "file": "05_home_keif-aldiafa-event-ministry-of-media-qahwaji-golden-dallah-booth.webp",
+   "measured": {
+    "w": 900,
+    "h": 1200,
+    "format": "WEBP",
+    "mode": "RGB",
+    "has_alpha": false,
+    "ratio": 0.75,
+    "kb": 61.5,
+    "mean_luma": 107.2,
+    "r_over_b": 0.93,
+    "mean_sat": 47.4
+   }
+  },
+  {
+   "page": "home",
+   "section": "section#who.on-deep.glow",
+   "orig": "/images/catalog/keif-aldiafa-event-flyadeal-airline-booth-qahwaji-arabic-coffee.webp?v=7",
+   "attr_w": "691",
+   "attr_h": "1200",
+   "sizes": "(max-width:899px) 31vw, 380px",
+   "srcset_w": [
+    256,
+    384,
+    640,
+    750,
+    828,
+    1080,
+    1200,
+    1920
+   ],
+   "q": [
+    "72"
+   ],
+   "loading": "lazy",
+   "file": "06_home_keif-aldiafa-event-flyadeal-airline-booth-qahwaji-arabic-coffee.webp",
+   "measured": {
+    "w": 691,
+    "h": 1200,
+    "format": "WEBP",
+    "mode": "RGB",
+    "has_alpha": false,
+    "ratio": 0.576,
+    "kb": 51.8,
+    "mean_luma": 141.3,
+    "r_over_b": 0.94,
+    "mean_sat": 63.0
+   }
+  },
+  {
+   "page": "home",
+   "section": "section#who.on-deep.glow",
+   "orig": "/images/catalog/keif-aldiafa-team-five-qahwajiin-black-daglah-golden-dallah-wedding-hall.webp?v=7",
+   "attr_w": "675",
+   "attr_h": "1200",
+   "sizes": "(max-width:899px) 31vw, 380px",
+   "srcset_w": [
+    256,
+    384,
+    640,
+    750,
+    828,
+    1080,
+    1200,
+    1920
+   ],
+   "q": [
+    "72"
+   ],
+   "loading": "lazy",
+   "file": "07_home_keif-aldiafa-team-five-qahwajiin-black-daglah-golden-dallah-wedding-hall.webp",
+   "measured": {
+    "w": 675,
+    "h": 1200,
+    "format": "WEBP",
+    "mode": "RGB",
+    "has_alpha": false,
+    "ratio": 0.562,
+    "kb": 150.6,
+    "mean_luma": 97.6,
+    "r_over_b": 1.75,
+    "mean_sat": 120.1
+   }
+  },
+  {
+   "page": "home",
+   "section": "section#works.on-black.grain",
+   "orig": "/images/catalog/keif-aldiafa-event-hajj-conference-exhibition-vision-2030-qahwaji-jeddah.webp?v=7",
+   "attr_w": "900",
+   "attr_h": "1200",
+   "sizes": "(max-width:899px) 72vw, 260px",
+   "srcset_w": [
+    640,
+    750,
+    828,
+    1080,
+    1200,
+    1920
+   ],
+   "q": [
+    "72"
+   ],
+   "loading": "lazy",
+   "file": "08_home_keif-aldiafa-event-hajj-conference-exhibition-vision-2030-qahwaji-jeddah.webp",
+   "measured": {
+    "w": 900,
+    "h": 1200,
+    "format": "WEBP",
+    "mode": "RGB",
+    "has_alpha": false,
+    "ratio": 0.75,
+    "kb": 118.4,
+    "mean_luma": 123.6,
+    "r_over_b": 0.79,
+    "mean_sat": 91.3
+   }
+  },
+  {
+   "page": "home",
+   "section": "section#works.on-black.grain",
+   "orig": "/images/catalog/keif-aldiafa-event-ministry-of-hajj-umrah-hafawah-qahwaji-coffee-dates.webp?v=7",
+   "attr_w": "900",
+   "attr_h": "1200",
+   "sizes": "(max-width:899px) 72vw, 260px",
+   "srcset_w": [
+    640,
+    750,
+    828,
+    1080,
+    1200,
+    1920
+   ],
+   "q": [
+    "72"
+   ],
+   "loading": "lazy",
+   "file": "09_home_keif-aldiafa-event-ministry-of-hajj-umrah-hafawah-qahwaji-coffee-dates.webp",
+   "measured": {
+    "w": 900,
+    "h": 1200,
+    "format": "WEBP",
+    "mode": "RGB",
+    "has_alpha": false,
+    "ratio": 0.75,
+    "kb": 70.0,
+    "mean_luma": 146.8,
+    "r_over_b": 1.03,
+    "mean_sat": 33.9
+   }
+  },
+  {
+   "page": "home",
+   "section": "section#works.on-black.grain",
+   "orig": "/images/catalog/keif-aldiafa-event-makkah-halal-forum-qahwaji-lounge-coffee-dates.webp?v=7",
+   "attr_w": "1200",
+   "attr_h": "900",
+   "sizes": "(max-width:899px) 72vw, 260px",
+   "srcset_w": [
+    640,
+    750,
+    828,
+    1080,
+    1200,
+    1920
+   ],
+   "q": [
+    "72"
+   ],
+   "loading": "lazy",
+   "file": "10_home_keif-aldiafa-event-makkah-halal-forum-qahwaji-lounge-coffee-dates.webp",
+   "measured": {
+    "w": 1200,
+    "h": 900,
+    "format": "WEBP",
+    "mode": "RGB",
+    "has_alpha": false,
+    "ratio": 1.333,
+    "kb": 85.3,
+    "mean_luma": 155.3,
+    "r_over_b": 1.11,
+    "mean_sat": 69.6
+   }
+  },
+  {
+   "page": "home",
+   "section": "section#works.on-black.grain",
+   "orig": "/images/catalog/keif-aldiafa-event-official-vip-reception-hall-saudi-emblem-qahwajiin-incense.webp?v=7",
+   "attr_w": "681",
+   "attr_h": "1200",
+   "sizes": "(max-width:899px) 72vw, 260px",
+   "srcset_w": [
+    640,
+    750,
+    828,
+    1080,
+    1200,
+    1920
+   ],
+   "q": [
+    "72"
+   ],
+   "loading": "lazy",
+   "file": "11_home_keif-aldiafa-event-official-vip-reception-hall-saudi-emblem-qahwajiin-incense.webp",
+   "measured": {
+    "w": 681,
+    "h": 1200,
+    "format": "WEBP",
+    "mode": "RGB",
+    "has_alpha": false,
+    "ratio": 0.568,
+    "kb": 122.9,
+    "mean_luma": 104.0,
+    "r_over_b": 1.52,
+    "mean_sat": 88.8
+   }
+  },
+  {
+   "page": "home",
+   "section": "section#works.on-black.grain",
+   "orig": "/images/catalog/keif-aldiafa-event-ibn-sina-national-college-medical-qahwaji-hostess-expo.webp?v=7",
+   "attr_w": "759",
+   "attr_h": "1200",
+   "sizes": "(max-width:899px) 72vw, 260px",
+   "srcset_w": [
+    640,
+    750,
+    828,
+    1080,
+    1200,
+    1920
+   ],
+   "q": [
+    "72"
+   ],
+   "loading": "lazy",
+   "file": "12_home_keif-aldiafa-event-ibn-sina-national-college-medical-qahwaji-hostess-expo.webp",
+   "measured": {
+    "w": 759,
+    "h": 1200,
+    "format": "WEBP",
+    "mode": "RGB",
+    "has_alpha": false,
+    "ratio": 0.632,
+    "kb": 54.2,
+    "mean_luma": 129.0,
+    "r_over_b": 1.06,
+    "mean_sat": 42.3
+   }
+  },
+  {
+   "page": "home",
+   "section": "section#partners.partners",
+   "orig": "/images/partners/partner-ksau-hs.webp",
+   "attr_w": "400",
+   "attr_h": "400",
+   "sizes": "(max-width:899px) 30vw, 180px",
+   "srcset_w": [
+    256,
+    384,
+    640,
+    750,
+    828,
+    1080,
+    1200,
+    1920
+   ],
+   "q": [
+    "80"
+   ],
+   "loading": "lazy",
+   "file": "13_home_partner-ksau-hs.webp",
+   "measured": {
+    "w": 400,
+    "h": 400,
+    "format": "WEBP",
+    "mode": "RGBA",
+    "has_alpha": true,
+    "ratio": 1.0,
+    "kb": 12.6,
+    "mean_luma": 81.9,
+    "r_over_b": 0.96,
+    "mean_sat": 21.5
+   }
+  },
+  {
+   "page": "home",
+   "section": "section#partners.partners",
+   "orig": "/images/partners/partner-ministry-of-commerce.webp",
+   "attr_w": "400",
+   "attr_h": "400",
+   "sizes": "(max-width:899px) 30vw, 180px",
+   "srcset_w": [
+    256,
+    384,
+    640,
+    750,
+    828,
+    1080,
+    1200,
+    1920
+   ],
+   "q": [
+    "80"
+   ],
+   "loading": "lazy",
+   "file": "14_home_partner-ministry-of-commerce.webp",
+   "measured": {
+    "w": 400,
+    "h": 400,
+    "format": "WEBP",
+    "mode": "RGBA",
+    "has_alpha": true,
+    "ratio": 1.0,
+    "kb": 7.2,
+    "mean_luma": 114.7,
+    "r_over_b": 0.98,
+    "mean_sat": 5.6
+   }
+  },
+  {
+   "page": "home",
+   "section": "section#partners.partners",
+   "orig": "/images/partners/partner-ministry-of-energy.webp",
+   "attr_w": "400",
+   "attr_h": "400",
+   "sizes": "(max-width:899px) 30vw, 180px",
+   "srcset_w": [
+    256,
+    384,
+    640,
+    750,
+    828,
+    1080,
+    1200,
+    1920
+   ],
+   "q": [
+    "80"
+   ],
+   "loading": "lazy",
+   "file": "15_home_partner-ministry-of-energy.webp",
+   "measured": {
+    "w": 400,
+    "h": 400,
+    "format": "WEBP",
+    "mode": "RGBA",
+    "has_alpha": true,
+    "ratio": 1.0,
+    "kb": 13.8,
+    "mean_luma": 16.8,
+    "r_over_b": 0.81,
+    "mean_sat": 33.2
+   }
+  },
+  {
+   "page": "home",
+   "section": "section#partners.partners",
+   "orig": "/images/partners/partner-al-ahli-fc.webp",
+   "attr_w": "400",
+   "attr_h": "400",
+   "sizes": "(max-width:899px) 30vw, 180px",
+   "srcset_w": [
+    256,
+    384,
+    640,
+    750,
+    828,
+    1080,
+    1200,
+    1920
+   ],
+   "q": [
+    "80"
+   ],
+   "loading": "lazy",
+   "file": "16_home_partner-al-ahli-fc.webp",
+   "measured": {
+    "w": 400,
+    "h": 400,
+    "format": "WEBP",
+    "mode": "RGBA",
+    "has_alpha": true,
+    "ratio": 1.0,
+    "kb": 21.8,
+    "mean_luma": 66.0,
+    "r_over_b": 0.71,
+    "mean_sat": 66.1
+   }
+  },
+  {
+   "page": "home",
+   "section": "section#staff.on-rich.glow",
+   "orig": "/images/catalog/keif-aldiafa-event-mavera-hall-jeddah-incense-mabkhara-server-1.webp?v=7",
+   "attr_w": "864",
+   "attr_h": "1184",
+   "sizes": "(max-width:899px) 46vw, 210px",
+   "srcset_w": [
+    384,
+    640,
+    750,
+    828,
+    1080,
+    1200,
+    1920
+   ],
+   "q": [
+    "72"
+   ],
+   "loading": "lazy",
+   "file": "17_home_keif-aldiafa-event-mavera-hall-jeddah-incense-mabkhara-server-1.webp",
+   "measured": {
+    "w": 864,
+    "h": 1184,
+    "format": "WEBP",
+    "mode": "RGB",
+    "has_alpha": false,
+    "ratio": 0.73,
+    "kb": 79.9,
+    "mean_luma": 153.5,
+    "r_over_b": 1.31,
+    "mean_sat": 61.4
+   }
+  },
+  {
+   "page": "home",
+   "section": "section#staff.on-rich.glow",
+   "orig": "/images/catalog/keif-aldiafa-team-man-pouring-coffee-from-dallah.webp?v=7",
+   "attr_w": "900",
+   "attr_h": "1200",
+   "sizes": "(max-width:899px) 46vw, 210px",
+   "srcset_w": [
+    384,
+    640,
+    750,
+    828,
+    1080,
+    1200,
+    1920
+   ],
+   "q": [
+    "72"
+   ],
+   "loading": "lazy",
+   "file": "18_home_keif-aldiafa-team-man-pouring-coffee-from-dallah.webp",
+   "measured": {
+    "w": 900,
+    "h": 1200,
+    "format": "WEBP",
+    "mode": "RGB",
+    "has_alpha": false,
+    "ratio": 0.75,
+    "kb": 80.4,
+    "mean_luma": 164.8,
+    "r_over_b": 1.12,
+    "mean_sat": 62.0
+   }
+  },
+  {
+   "page": "home",
+   "section": "section#staff.on-rich.glow",
+   "orig": "/images/catalog/keif-aldiafa-team-two-servers-holding-brass-pots-indoor.webp?v=7",
+   "attr_w": "1200",
+   "attr_h": "675",
+   "sizes": "(max-width:899px) 46vw, 210px",
+   "srcset_w": [
+    384,
+    640,
+    750,
+    828,
+    1080,
+    1200,
+    1920
+   ],
+   "q": [
+    "72"
+   ],
+   "loading": "lazy",
+   "file": "19_home_keif-aldiafa-team-two-servers-holding-brass-pots-indoor.webp",
+   "measured": {
+    "w": 1200,
+    "h": 675,
+    "format": "WEBP",
+    "mode": "RGB",
+    "has_alpha": false,
+    "ratio": 1.778,
+    "kb": 89.1,
+    "mean_luma": 160.0,
+    "r_over_b": 1.25,
+    "mean_sat": 66.9
+   }
+  },
+  {
+   "page": "home",
+   "section": "section#staff.on-rich.glow",
+   "orig": "/images/catalog/keif-aldiafa-team-two-staff-masked-lobby.webp?v=7",
+   "attr_w": "880",
+   "attr_h": "1200",
+   "sizes": "(max-width:899px) 46vw, 210px",
+   "srcset_w": [
+    384,
+    640,
+    750,
+    828,
+    1080,
+    1200,
+    1920
+   ],
+   "q": [
+    "72"
+   ],
+   "loading": "lazy",
+   "file": "20_home_keif-aldiafa-team-two-staff-masked-lobby.webp",
+   "measured": {
+    "w": 880,
+    "h": 1200,
+    "format": "WEBP",
+    "mode": "RGB",
+    "has_alpha": false,
+    "ratio": 0.733,
+    "kb": 62.9,
+    "mean_luma": 104.8,
+    "r_over_b": 1.36,
+    "mean_sat": 90.4
+   }
+  },
+  {
+   "page": "home",
+   "section": "section#offerings.on-deep",
+   "orig": "/images/catalog/keif-aldiafa-equipment-golden-dallah-coffee-pot-on-glass-table.webp?v=7",
+   "attr_w": "678",
+   "attr_h": "678",
+   "sizes": "(max-width:899px) 42vw, 200px",
+   "srcset_w": [
+    384,
+    640,
+    750,
+    828,
+    1080,
+    1200,
+    1920
+   ],
+   "q": [
+    "72"
+   ],
+   "loading": "lazy",
+   "file": "21_home_keif-aldiafa-equipment-golden-dallah-coffee-pot-on-glass-table.webp",
+   "measured": {
+    "w": 678,
+    "h": 678,
+    "format": "WEBP",
+    "mode": "RGB",
+    "has_alpha": false,
+    "ratio": 1.0,
+    "kb": 47.2,
+    "mean_luma": 98.7,
+    "r_over_b": 1.19,
+    "mean_sat": 123.7
+   }
+  },
+  {
+   "page": "home",
+   "section": "section#offerings.on-deep",
+   "orig": "/images/catalog/keif-aldiafa-team-golden-tray-karak-chai-tea.webp?v=7",
+   "attr_w": "807",
+   "attr_h": "639",
+   "sizes": "(max-width:899px) 42vw, 200px",
+   "srcset_w": [
+    384,
+    640,
+    750,
+    828,
+    1080,
+    1200,
+    1920
+   ],
+   "q": [
+    "72"
+   ],
+   "loading": "lazy",
+   "file": "22_home_keif-aldiafa-team-golden-tray-karak-chai-tea.webp",
+   "measured": {
+    "w": 807,
+    "h": 639,
+    "format": "WEBP",
+    "mode": "RGB",
+    "has_alpha": false,
+    "ratio": 1.263,
+    "kb": 78.0,
+    "mean_luma": 96.4,
+    "r_over_b": 1.91,
+    "mean_sat": 106.9
+   }
+  },
+  {
+   "page": "home",
+   "section": "section#offerings.on-deep",
+   "orig": "/images/catalog/keif-aldiafa-offering-glass-tea-on-decorative-tray.webp?v=7",
+   "attr_w": "1080",
+   "attr_h": "837",
+   "sizes": "(max-width:899px) 42vw, 200px",
+   "srcset_w": [
+    384,
+    640,
+    750,
+    828,
+    1080,
+    1200,
+    1920
+   ],
+   "q": [
+    "72"
+   ],
+   "loading": "lazy",
+   "file": "23_home_keif-aldiafa-offering-glass-tea-on-decorative-tray.webp",
+   "measured": {
+    "w": 1080,
+    "h": 837,
+    "format": "WEBP",
+    "mode": "RGB",
+    "has_alpha": false,
+    "ratio": 1.29,
+    "kb": 85.8,
+    "mean_luma": 107.6,
+    "r_over_b": 1.95,
+    "mean_sat": 130.3
+   }
+  },
+  {
+   "page": "home",
+   "section": "section#services.on-rich.glow",
+   "orig": "/images/catalog/keif-aldiafa-team-ten-qahwajiin-black-embroidered-daglah-banquet-hall.webp?v=7",
+   "attr_w": "1200",
+   "attr_h": "900",
+   "sizes": "(max-width:899px) 48vw, 370px",
+   "srcset_w": [
+    384,
+    640,
+    750,
+    828,
+    1080,
+    1200,
+    1920
+   ],
+   "q": [
+    "72"
+   ],
+   "loading": "lazy",
+   "file": "24_home_keif-aldiafa-team-ten-qahwajiin-black-embroidered-daglah-banquet-hall.webp",
+   "measured": {
+    "w": 1200,
+    "h": 900,
+    "format": "WEBP",
+    "mode": "RGB",
+    "has_alpha": false,
+    "ratio": 1.333,
+    "kb": 171.1,
+    "mean_luma": 126.0,
+    "r_over_b": 0.98,
+    "mean_sat": 39.0
+   }
+  },
+  {
+   "page": "home",
+   "section": "section#services.on-rich.glow",
+   "orig": "/images/catalog/keif-aldiafa-team-three-waitstaff-in-black-aprons.webp?v=7",
+   "attr_w": "571",
+   "attr_h": "800",
+   "sizes": "(max-width:899px) 48vw, 370px",
+   "srcset_w": [
+    384,
+    640,
+    750,
+    828,
+    1080,
+    1200,
+    1920
+   ],
+   "q": [
+    "72"
+   ],
+   "loading": "lazy",
+   "file": "25_home_keif-aldiafa-team-three-waitstaff-in-black-aprons.webp",
+   "measured": {
+    "w": 571,
+    "h": 800,
+    "format": "WEBP",
+    "mode": "RGB",
+    "has_alpha": false,
+    "ratio": 0.714,
+    "kb": 32.5,
+    "mean_luma": 152.0,
+    "r_over_b": 1.43,
+    "mean_sat": 83.9
+   }
+  },
+  {
+   "page": "home",
+   "section": "section#services.on-rich.glow",
+   "orig": "/images/catalog/keif-aldiafa-service-erksous-juice-carrier-pouring-cup-night-3.webp?v=7",
+   "attr_w": "800",
+   "attr_h": "1200",
+   "sizes": "(max-width:899px) 48vw, 370px",
+   "srcset_w": [
+    384,
+    640,
+    750,
+    828,
+    1080,
+    1200,
+    1920
+   ],
+   "q": [
+    "72"
+   ],
+   "loading": "lazy",
+   "file": "26_home_keif-aldiafa-service-erksous-juice-carrier-pouring-cup-night-3.webp",
+   "measured": {
+    "w": 800,
+    "h": 1200,
+    "format": "WEBP",
+    "mode": "RGB",
+    "has_alpha": false,
+    "ratio": 0.667,
+    "kb": 162.2,
+    "mean_luma": 63.8,
+    "r_over_b": 1.81,
+    "mean_sat": 124.9
+   }
+  },
+  {
+   "page": "home",
+   "section": "section#services.on-rich.glow",
+   "orig": "/images/catalog/keif-aldiafa-team-two-servers-serving-desserts-and-arabic-coffee.webp?v=7",
+   "attr_w": "880",
+   "attr_h": "1200",
+   "sizes": "(max-width:899px) 48vw, 370px",
+   "srcset_w": [
+    384,
+    640,
+    750,
+    828,
+    1080,
+    1200,
+    1920
+   ],
+   "q": [
+    "72"
+   ],
+   "loading": "lazy",
+   "file": "27_home_keif-aldiafa-team-two-servers-serving-desserts-and-arabic-coffee.webp",
+   "measured": {
+    "w": 880,
+    "h": 1200,
+    "format": "WEBP",
+    "mode": "RGB",
+    "has_alpha": false,
+    "ratio": 0.733,
+    "kb": 95.7,
+    "mean_luma": 142.9,
+    "r_over_b": 1.29,
+    "mean_sat": 73.0
+   }
+  },
+  {
+   "page": "offerings",
+   "section": "section#hot.cat.on-rich",
+   "orig": "/images/catalog/keif-aldiafa-offering-golden-dallah-dates-finjan-glass-table-bokeh.webp?v=7",
+   "attr_w": "1200",
+   "attr_h": "801",
+   "sizes": "(max-width:899px) 46vw, 300px",
+   "srcset_w": [
+    384,
+    640,
+    750,
+    828,
+    1080,
+    1200,
+    1920
+   ],
+   "q": [
+    "72"
+   ],
+   "loading": "lazy",
+   "file": "28_offerings_keif-aldiafa-offering-golden-dallah-dates-finjan-glass-table-bokeh.webp",
+   "measured": {
+    "w": 1200,
+    "h": 801,
+    "format": "WEBP",
+    "mode": "RGB",
+    "has_alpha": false,
+    "ratio": 1.498,
+    "kb": 64.7,
+    "mean_luma": 80.8,
+    "r_over_b": 1.89,
+    "mean_sat": 131.1
+   }
+  },
+  {
+   "page": "offerings",
+   "section": "section#hot.cat.on-rich",
+   "orig": "/images/catalog/keif-aldiafa-server-gold-tray-four-turkish-coffee-cups-qr-card-roses.webp?v=7",
+   "attr_w": "900",
+   "attr_h": "1200",
+   "sizes": "(max-width:899px) 46vw, 300px",
+   "srcset_w": [
+    384,
+    640,
+    750,
+    828,
+    1080,
+    1200,
+    1920
+   ],
+   "q": [
+    "72"
+   ],
+   "loading": "lazy",
+   "file": "29_offerings_keif-aldiafa-server-gold-tray-four-turkish-coffee-cups-qr-card-roses.webp",
+   "measured": {
+    "w": 900,
+    "h": 1200,
+    "format": "WEBP",
+    "mode": "RGB",
+    "has_alpha": false,
+    "ratio": 0.75,
+    "kb": 116.2,
+    "mean_luma": 106.9,
+    "r_over_b": 1.31,
+    "mean_sat": 52.0
+   }
+  },
+  {
+   "page": "offerings",
+   "section": "section#cold.cat.on-deep",
+   "orig": "/images/catalog/keif-aldiafa-server-white-jacket-gold-tray-pineapple-ginger-juice.webp?v=7",
+   "attr_w": "900",
+   "attr_h": "1200",
+   "sizes": "(max-width:899px) 46vw, 300px",
+   "srcset_w": [
+    384,
+    640,
+    750,
+    828,
+    1080,
+    1200,
+    1920
+   ],
+   "q": [
+    "72"
+   ],
+   "loading": "lazy",
+   "file": "30_offerings_keif-aldiafa-server-white-jacket-gold-tray-pineapple-ginger-juice.webp",
+   "measured": {
+    "w": 900,
+    "h": 1200,
+    "format": "WEBP",
+    "mode": "RGB",
+    "has_alpha": false,
+    "ratio": 0.75,
+    "kb": 117.8,
+    "mean_luma": 124.1,
+    "r_over_b": 1.6,
+    "mean_sat": 90.7
+   }
+  },
+  {
+   "page": "offerings",
+   "section": "section#cold.cat.on-deep",
+   "orig": "/images/catalog/keif-aldiafa-offering-three-glasses-dark-beverage.webp?v=7",
+   "attr_w": "900",
+   "attr_h": "1200",
+   "sizes": "(max-width:899px) 46vw, 300px",
+   "srcset_w": [
+    384,
+    640,
+    750,
+    828,
+    1080,
+    1200,
+    1920
+   ],
+   "q": [
+    "72"
+   ],
+   "loading": "lazy",
+   "file": "31_offerings_keif-aldiafa-offering-three-glasses-dark-beverage.webp",
+   "measured": {
+    "w": 900,
+    "h": 1200,
+    "format": "WEBP",
+    "mode": "RGB",
+    "has_alpha": false,
+    "ratio": 0.75,
+    "kb": 73.5,
+    "mean_luma": 178.9,
+    "r_over_b": 1.09,
+    "mean_sat": 38.0
+   }
+  },
+  {
+   "page": "offerings",
+   "section": "section#snacks.cat.on-deep",
+   "orig": "/images/catalog/keif-aldiafa-offering-dessert-appetizer-buffet-creme-caramel-petit-fours-fruit-skewers.webp?v=7",
+   "attr_w": "1200",
+   "attr_h": "675",
+   "sizes": "(max-width:899px) 46vw, 300px",
+   "srcset_w": [
+    384,
+    640,
+    750,
+    828,
+    1080,
+    1200,
+    1920
+   ],
+   "q": [
+    "72"
+   ],
+   "loading": "lazy",
+   "file": "32_offerings_keif-aldiafa-offering-dessert-appetizer-buffet-creme-caramel-petit-fours-fruit-skewers.webp",
+   "measured": {
+    "w": 1200,
+    "h": 675,
+    "format": "WEBP",
+    "mode": "RGB",
+    "has_alpha": false,
+    "ratio": 1.778,
+    "kb": 136.5,
+    "mean_luma": 118.2,
+    "r_over_b": 1.14,
+    "mean_sat": 49.6
+   }
+  },
+  {
+   "page": "portfolio",
+   "section": "section#gallery.on-rich",
+   "orig": "/images/catalog/keif-aldiafa-event-75-years-heritage-company-qahwaji-dates-palm-display-1.webp?v=7",
+   "attr_w": "675",
+   "attr_h": "1200",
+   "sizes": "(max-width:899px) 46vw, 300px",
+   "srcset_w": [
+    384,
+    640,
+    750,
+    828,
+    1080,
+    1200,
+    1920
+   ],
+   "q": [
+    "72"
+   ],
+   "loading": "lazy",
+   "file": "33_portfolio_keif-aldiafa-event-75-years-heritage-company-qahwaji-dates-palm-display-1.webp",
+   "measured": {
+    "w": 675,
+    "h": 1200,
+    "format": "WEBP",
+    "mode": "RGB",
+    "has_alpha": false,
+    "ratio": 0.562,
+    "kb": 204.9,
+    "mean_luma": 103.7,
+    "r_over_b": 1.51,
+    "mean_sat": 102.2
+   }
+  },
+  {
+   "page": "portfolio",
+   "section": "section#gallery.on-rich",
+   "orig": "/images/catalog/keif-aldiafa-equipment-gold-and-glass-multi-tier-stand.webp?v=7",
+   "attr_w": "900",
+   "attr_h": "1200",
+   "sizes": "(max-width:899px) 46vw, 300px",
+   "srcset_w": [
+    384,
+    640,
+    750,
+    828,
+    1080,
+    1200,
+    1920
+   ],
+   "q": [
+    "72"
+   ],
+   "loading": "lazy",
+   "file": "34_portfolio_keif-aldiafa-equipment-gold-and-glass-multi-tier-stand.webp",
+   "measured": {
+    "w": 900,
+    "h": 1200,
+    "format": "WEBP",
+    "mode": "RGB",
+    "has_alpha": false,
+    "ratio": 0.75,
+    "kb": 99.8,
+    "mean_luma": 133.3,
+    "r_over_b": 1.23,
+    "mean_sat": 55.8
+   }
+  },
+  {
+   "page": "portfolio",
+   "section": "section#gallery.on-rich",
+   "orig": "/images/catalog/keif-aldiafa-event-ajdal-jeddah-alinma-investment-qahwaji-exhibition.webp?v=7",
+   "attr_w": "900",
+   "attr_h": "1200",
+   "sizes": "(max-width:899px) 46vw, 300px",
+   "srcset_w": [
+    384,
+    640,
+    750,
+    828,
+    1080,
+    1200,
+    1920
+   ],
+   "q": [
+    "72"
+   ],
+   "loading": "lazy",
+   "file": "35_portfolio_keif-aldiafa-event-ajdal-jeddah-alinma-investment-qahwaji-exhibition.webp",
+   "measured": {
+    "w": 900,
+    "h": 1200,
+    "format": "WEBP",
+    "mode": "RGB",
+    "has_alpha": false,
+    "ratio": 0.75,
+    "kb": 94.9,
+    "mean_luma": 123.2,
+    "r_over_b": 1.08,
+    "mean_sat": 67.6
+   }
+  },
+  {
+   "page": "portfolio",
+   "section": "section#gallery.on-rich",
+   "orig": "/images/catalog/keif-aldiafa-event-mavera-hall-jeddah-incense-mabkhara-server-2.webp?v=7",
+   "attr_w": "900",
+   "attr_h": "1200",
+   "sizes": "(max-width:899px) 46vw, 300px",
+   "srcset_w": [
+    384,
+    640,
+    750,
+    828,
+    1080,
+    1200,
+    1920
+   ],
+   "q": [
+    "72"
+   ],
+   "loading": "lazy",
+   "file": "36_portfolio_keif-aldiafa-event-mavera-hall-jeddah-incense-mabkhara-server-2.webp",
+   "measured": {
+    "w": 900,
+    "h": 1200,
+    "format": "WEBP",
+    "mode": "RGB",
+    "has_alpha": false,
+    "ratio": 0.75,
+    "kb": 88.8,
+    "mean_luma": 154.4,
+    "r_over_b": 1.33,
+    "mean_sat": 64.7
+   }
+  },
+  {
+   "page": "home",
+   "section": "footer#.v7-footer",
+   "orig": "/images/brand/logo-emblem-120.webp",
+   "attr_w": "37",
+   "attr_h": "44",
+   "sizes": null,
+   "srcset_w": [
+    48,
+    96
+   ],
+   "q": [
+    "75"
+   ],
+   "loading": "lazy",
+   "file": "37_home_logo-emblem-120.webp",
+   "measured": {
+    "w": 120,
+    "h": 144,
+    "format": "WEBP",
+    "mode": "RGBA",
+    "has_alpha": true,
+    "ratio": 0.833,
+    "kb": 7.8,
+    "mean_luma": 105.1,
+    "r_over_b": 1.35,
+    "mean_sat": 79.7
+   }
+  },
+  {
+   "page": "home",
+   "section": "footer#.v7-footer",
+   "orig": "/images/badges/commerce-crop.svg",
+   "attr_w": "771",
+   "attr_h": "294",
+   "sizes": null,
+   "srcset_w": [],
+   "q": [],
+   "loading": "lazy",
+   "file": "38_home_commerce-crop.svg",
+   "measured": {
+    "format": "SVG",
+    "kb": 32.1,
+    "viewBox": "115.7 353.2 771.0 293.6",
+    "embedded_raster": false
+   }
+  },
+  {
+   "page": "home",
+   "section": "footer#.v7-footer",
+   "orig": "/images/badges/zatca-crop.svg",
+   "attr_w": "833",
+   "attr_h": "581",
+   "sizes": null,
+   "srcset_w": [],
+   "q": [],
+   "loading": "lazy",
+   "file": "39_home_zatca-crop.svg",
+   "measured": {
+    "format": "SVG",
+    "kb": 16.6,
+    "viewBox": "84.3 210.2 833.4 580.5",
+    "embedded_raster": false
+   }
+  },
+  {
+   "page": "home",
+   "section": "footer#.v7-footer",
+   "orig": "/images/badges/sbc-crop.svg",
+   "attr_w": "748",
+   "attr_h": "206",
+   "sizes": null,
+   "srcset_w": [],
+   "q": [],
+   "loading": "lazy",
+   "file": "40_home_sbc-crop.svg",
+   "measured": {
+    "format": "SVG",
+    "kb": 27.0,
+    "viewBox": "125.5 397.1 748.0 206.1",
+    "embedded_raster": false
+   }
+  }
+ ],
+ "delivered_variants": [
+  {
+   "w": 675,
+   "h": 1200,
+   "format": "AVIF",
+   "mode": "RGB",
+   "has_alpha": false,
+   "ratio": 0.562,
+   "kb": 30.3,
+   "mean_luma": 133.7,
+   "r_over_b": 1.86,
+   "mean_sat": 121.0,
+   "file": "samples/delivered/00_home_keif-aldiafa-qahwajiin-incense-welcome-luxury-hotel-lobby-chandelier__w1080q70"
+  },
+  {
+   "w": 675,
+   "h": 1200,
+   "format": "AVIF",
+   "mode": "RGB",
+   "has_alpha": false,
+   "ratio": 0.562,
+   "kb": 30.3,
+   "mean_luma": 133.7,
+   "r_over_b": 1.86,
+   "mean_sat": 121.0,
+   "file": "samples/delivered/00_home_keif-aldiafa-qahwajiin-incense-welcome-luxury-hotel-lobby-chandelier__w1920q70"
+  },
+  {
+   "w": 640,
+   "h": 1138,
+   "format": "AVIF",
+   "mode": "RGB",
+   "has_alpha": false,
+   "ratio": 0.562,
+   "kb": 24.5,
+   "mean_luma": 133.7,
+   "r_over_b": 1.86,
+   "mean_sat": 121.1,
+   "file": "samples/delivered/00_home_keif-aldiafa-qahwajiin-incense-welcome-luxury-hotel-lobby-chandelier__w640q70"
+  },
+  {
+   "w": 900,
+   "h": 1200,
+   "format": "AVIF",
+   "mode": "RGB",
+   "has_alpha": false,
+   "ratio": 0.75,
+   "kb": 27.5,
+   "mean_luma": 107.3,
+   "r_over_b": 0.93,
+   "mean_sat": 47.1,
+   "file": "samples/delivered/05_home_keif-aldiafa-event-ministry-of-media-qahwaji-golden-dallah-booth__w1080q72"
+  },
+  {
+   "w": 256,
+   "h": 341,
+   "format": "AVIF",
+   "mode": "RGB",
+   "has_alpha": false,
+   "ratio": 0.751,
+   "kb": 5.1,
+   "mean_luma": 107.4,
+   "r_over_b": 0.93,
+   "mean_sat": 46.9,
+   "file": "samples/delivered/05_home_keif-aldiafa-event-ministry-of-media-qahwaji-golden-dallah-booth__w256q72"
+  },
+  {
+   "w": 384,
+   "h": 512,
+   "format": "AVIF",
+   "mode": "RGB",
+   "has_alpha": false,
+   "ratio": 0.75,
+   "kb": 8.6,
+   "mean_luma": 107.3,
+   "r_over_b": 0.93,
+   "mean_sat": 47.1,
+   "file": "samples/delivered/05_home_keif-aldiafa-event-ministry-of-media-qahwaji-golden-dallah-booth__w384q72"
+  },
+  {
+   "w": 640,
+   "h": 853,
+   "format": "AVIF",
+   "mode": "RGB",
+   "has_alpha": false,
+   "ratio": 0.75,
+   "kb": 15.8,
+   "mean_luma": 107.3,
+   "r_over_b": 0.92,
+   "mean_sat": 47.1,
+   "file": "samples/delivered/05_home_keif-aldiafa-event-ministry-of-media-qahwaji-golden-dallah-booth__w640q72"
+  },
+  {
+   "w": 640,
+   "h": 853,
+   "format": "AVIF",
+   "mode": "RGB",
+   "has_alpha": false,
+   "ratio": 0.75,
+   "kb": 25.1,
+   "mean_luma": 123.6,
+   "r_over_b": 0.79,
+   "mean_sat": 91.2,
+   "file": "samples/delivered/08_home_keif-aldiafa-event-hajj-conference-exhibition-vision-2030-qahwaji-jeddah__w640q72"
+  },
+  {
+   "w": 256,
+   "h": 256,
+   "format": "AVIF",
+   "mode": "RGBA",
+   "has_alpha": true,
+   "ratio": 1.0,
+   "kb": 3.3,
+   "mean_luma": 82.0,
+   "r_over_b": 0.96,
+   "mean_sat": 24.3,
+   "file": "samples/delivered/13_home_partner-ksau-hs__w256q80"
+  },
+  {
+   "w": 384,
+   "h": 384,
+   "format": "AVIF",
+   "mode": "RGBA",
+   "has_alpha": true,
+   "ratio": 1.0,
+   "kb": 5.3,
+   "mean_luma": 81.9,
+   "r_over_b": 0.96,
+   "mean_sat": 21.5,
+   "file": "samples/delivered/13_home_partner-ksau-hs__w384q80"
+  },
+  {
+   "w": 400,
+   "h": 400,
+   "format": "AVIF",
+   "mode": "RGBA",
+   "has_alpha": true,
+   "ratio": 1.0,
+   "kb": 6.5,
+   "mean_luma": 81.9,
+   "r_over_b": 0.96,
+   "mean_sat": 21.4,
+   "file": "samples/delivered/13_home_partner-ksau-hs__w640q80"
+  },
+  {
+   "w": 384,
+   "h": 526,
+   "format": "AVIF",
+   "mode": "RGB",
+   "has_alpha": false,
+   "ratio": 0.73,
+   "kb": 12.0,
+   "mean_luma": 153.4,
+   "r_over_b": 1.31,
+   "mean_sat": 61.5,
+   "file": "samples/delivered/17_home_keif-aldiafa-event-mavera-hall-jeddah-incense-mabkhara-server-1__w384q72"
+  },
+  {
+   "w": 640,
+   "h": 877,
+   "format": "AVIF",
+   "mode": "RGB",
+   "has_alpha": false,
+   "ratio": 0.73,
+   "kb": 23.6,
+   "mean_luma": 153.5,
+   "r_over_b": 1.31,
+   "mean_sat": 61.2,
+   "file": "samples/delivered/17_home_keif-aldiafa-event-mavera-hall-jeddah-incense-mabkhara-server-1__w640q72"
+  },
+  {
+   "w": 384,
+   "h": 384,
+   "format": "AVIF",
+   "mode": "RGB",
+   "has_alpha": false,
+   "ratio": 1.0,
+   "kb": 9.1,
+   "mean_luma": 98.7,
+   "r_over_b": 1.18,
+   "mean_sat": 123.3,
+   "file": "samples/delivered/21_home_keif-aldiafa-equipment-golden-dallah-coffee-pot-on-glass-table__w384q72"
+  },
+  {
+   "w": 640,
+   "h": 640,
+   "format": "AVIF",
+   "mode": "RGB",
+   "has_alpha": false,
+   "ratio": 1.0,
+   "kb": 17.7,
+   "mean_luma": 98.7,
+   "r_over_b": 1.19,
+   "mean_sat": 123.6,
+   "file": "samples/delivered/21_home_keif-aldiafa-equipment-golden-dallah-coffee-pot-on-glass-table__w640q72"
+  },
+  {
+   "w": 1080,
+   "h": 810,
+   "format": "AVIF",
+   "mode": "RGB",
+   "has_alpha": false,
+   "ratio": 1.333,
+   "kb": 56.1,
+   "mean_luma": 126.0,
+   "r_over_b": 0.98,
+   "mean_sat": 38.8,
+   "file": "samples/delivered/24_home_keif-aldiafa-team-ten-qahwajiin-black-embroidered-daglah-banquet-hall__w1080q72"
+  },
+  {
+   "w": 384,
+   "h": 288,
+   "format": "AVIF",
+   "mode": "RGB",
+   "has_alpha": false,
+   "ratio": 1.333,
+   "kb": 10.0,
+   "mean_luma": 125.9,
+   "r_over_b": 0.98,
+   "mean_sat": 37.6,
+   "file": "samples/delivered/24_home_keif-aldiafa-team-ten-qahwajiin-black-embroidered-daglah-banquet-hall__w384q72"
+  },
+  {
+   "w": 640,
+   "h": 480,
+   "format": "AVIF",
+   "mode": "RGB",
+   "has_alpha": false,
+   "ratio": 1.333,
+   "kb": 24.8,
+   "mean_luma": 125.9,
+   "r_over_b": 0.98,
+   "mean_sat": 38.9,
+   "file": "samples/delivered/24_home_keif-aldiafa-team-ten-qahwajiin-black-embroidered-daglah-banquet-hall__w640q72"
+  },
+  {
+   "w": 384,
+   "h": 256,
+   "format": "AVIF",
+   "mode": "RGB",
+   "has_alpha": false,
+   "ratio": 1.5,
+   "kb": 6.3,
+   "mean_luma": 80.7,
+   "r_over_b": 1.89,
+   "mean_sat": 131.0,
+   "file": "samples/delivered/28_offerings_keif-aldiafa-offering-golden-dallah-dates-finjan-glass-table-bokeh__w384q72"
+  },
+  {
+   "w": 640,
+   "h": 427,
+   "format": "AVIF",
+   "mode": "RGB",
+   "has_alpha": false,
+   "ratio": 1.499,
+   "kb": 13.0,
+   "mean_luma": 80.7,
+   "r_over_b": 1.89,
+   "mean_sat": 131.0,
+   "file": "samples/delivered/28_offerings_keif-aldiafa-offering-golden-dallah-dates-finjan-glass-table-bokeh__w640q72"
+  },
+  {
+   "w": 384,
+   "h": 683,
+   "format": "AVIF",
+   "mode": "RGB",
+   "has_alpha": false,
+   "ratio": 0.562,
+   "kb": 26.6,
+   "mean_luma": 103.7,
+   "r_over_b": 1.51,
+   "mean_sat": 101.9,
+   "file": "samples/delivered/33_portfolio_keif-aldiafa-event-75-years-heritage-company-qahwaji-dates-palm-display-1__w384q72"
+  },
+  {
+   "w": 640,
+   "h": 1138,
+   "format": "AVIF",
+   "mode": "RGB",
+   "has_alpha": false,
+   "ratio": 0.562,
+   "kb": 60.9,
+   "mean_luma": 103.7,
+   "r_over_b": 1.51,
+   "mean_sat": 101.9,
+   "file": "samples/delivered/33_portfolio_keif-aldiafa-event-75-years-heritage-company-qahwaji-dates-palm-display-1__w640q72"
+  }
+ ]
+}

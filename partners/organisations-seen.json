@@ -1,0 +1,481 @@
+[
+ {
+  "slug": "foot-locker",
+  "name_en": "Foot Locker",
+  "name_ar": "فوت لوكر",
+  "evidence_photos": [
+   {
+    "new_name": "daqla-server-dates-thermos-foot-locker-store",
+    "original": "2026-11-22_000150_30765.jpg"
+   },
+   {
+    "new_name": "daqla-server-hospitality-kiosk-foot-locker",
+    "original": "2026-11-22_000150_30766.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح",
+  "government": false
+ },
+ {
+  "slug": "bci",
+  "name_en": "BCI - Basic Chemical Industries",
+  "name_ar": "الصناعات الكيميائية الأساسية",
+  "evidence_photos": [
+   {
+    "new_name": "daqla-server-dallah-dates-bci-exhibition-stand",
+    "original": "2026-11-22_001017_30791.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح",
+  "government": false
+ },
+ {
+  "slug": "al-qaryan-group",
+  "name_en": "Al Qaryan Group",
+  "name_ar": "مجموعة القريان",
+  "evidence_photos": [
+   {
+    "new_name": "daqla-server-sweets-al-qaryan-group-stand",
+    "original": "2026-11-22_001017_30794.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح",
+  "government": false
+ },
+ {
+  "slug": "roshn",
+  "name_en": "ROSHN",
+  "name_ar": "روشن",
+  "evidence_photos": [
+   {
+    "new_name": "daqla-server-dallah-dates-roshn-stand",
+    "original": "2026-11-22_001017_30807.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح",
+  "government": false
+ },
+ {
+  "slug": "pickup-burger",
+  "name_en": "Pickup Burger",
+  "name_ar": "بيك أب برجر",
+  "evidence_photos": [
+   {
+    "new_name": "daqla-server-thermos-pickup-burger",
+    "original": "2026-11-22_001017_30801.jpg"
+   },
+   {
+    "new_name": "server-pouring-thermos-pickup-burger-sign",
+    "original": "2026-11-22_001018_30810.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح",
+  "government": false
+ },
+ {
+  "slug": "penhaligons",
+  "name_en": "Penhaligon's",
+  "name_ar": "بنهاليغونز",
+  "evidence_photos": [
+   {
+    "new_name": "daqla-server-silver-dallah-mall-penhaligons",
+    "original": "2026-11-22_001017_30799.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح (واجهة متجر في الخلفية — المتجر مجاور، ليس مؤكداً أنه الجهة المخدومة)",
+  "government": false
+ },
+ {
+  "slug": "tom-ford",
+  "name_en": "Tom Ford (Tom Ford Beauty)",
+  "name_ar": "توم فورد",
+  "evidence_photos": [
+   {
+    "new_name": "daqla-server-thermos-tom-ford-store",
+    "original": "2026-11-22_001042_30823.jpg"
+   },
+   {
+    "new_name": "daqla-server-full-body-tom-ford-store",
+    "original": "2026-11-22_001103_30847.jpg"
+   },
+   {
+    "new_name": "server-pouring-black-thermos-luxury-counter",
+    "original": "2026-11-22_001103_30846.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح في 058 و076؛ 075 بقراءة الزميل",
+  "government": false
+ },
+ {
+  "slug": "alinma-bank",
+  "name_en": "Alinma Bank",
+  "name_ar": "مصرف الإنماء",
+  "evidence_photos": [
+   {
+    "new_name": "two-servers-mabkhara-eid-alinma-sign",
+    "original": "2026-11-22_001042_30831.jpg"
+   },
+   {
+    "new_name": "three-servers-daqla-eid-alinma-welcome-table",
+    "original": "2026-11-22_001042_30832.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح",
+  "government": false
+ },
+ {
+  "slug": "saudi-arabia-railways",
+  "name_en": "Saudi Arabia Railways (SAR)",
+  "name_ar": "الخطوط الحديدية السعودية",
+  "evidence_photos": [
+   {
+    "new_name": "two-servers-daqla-sar-railways-booth-entrance",
+    "original": "2026-11-22_001042_30835.jpg"
+   },
+   {
+    "new_name": "daqla-server-sar-railways-stand",
+    "original": "2026-11-22_001042_30836.jpg"
+   },
+   {
+    "new_name": "two-sideri-servers-sar-stand-dallah-dates",
+    "original": "2026-11-30_001719_31736.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح",
+  "government": false
+ },
+ {
+  "slug": "saudi-tadawul-group",
+  "name_en": "Saudi Tadawul Group",
+  "name_ar": "مجموعة تداول السعودية",
+  "evidence_photos": [
+   {
+    "new_name": "two-servers-saudi-tadawul-group-career-fair-stand",
+    "original": "2026-11-22_001042_30839.jpg"
+   },
+   {
+    "new_name": "green-sideri-servers-saudi-tadawul-group-stand",
+    "original": "2026-11-30_001719_31734.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح",
+  "government": false
+ },
+ {
+  "slug": "caribou-coffee",
+  "name_en": "Caribou Coffee",
+  "name_ar": "كاريبو كوفي",
+  "evidence_photos": [
+   {
+    "new_name": "golden-dallah-cups-chocolate-coffee-shop-counter",
+    "original": "2026-11-22_001042_30840.jpg"
+   }
+  ],
+  "confidence_in_photo": "جزئي — الاسم مقطوع عند حافة الصورة",
+  "government": false
+ },
+ {
+  "slug": "marafiq",
+  "name_en": "Marafiq",
+  "name_ar": "مرافق",
+  "evidence_photos": [
+   {
+    "new_name": "daqla-server-dallah-dates-marafiq-counter",
+    "original": "2026-11-30_001719_31727.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح",
+  "government": false
+ },
+ {
+  "slug": "ajdan",
+  "name_en": "Ajdan",
+  "name_ar": "أجدان",
+  "evidence_photos": [
+   {
+    "new_name": "daqla-server-dallah-ajdan-green-wall",
+    "original": "2026-11-30_001719_31728.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح",
+  "government": false
+ },
+ {
+  "slug": "sail",
+  "name_en": "SAIL - Marine Operations for Environmental Services",
+  "name_ar": "سيل",
+  "evidence_photos": [
+   {
+    "new_name": "sideri-server-dallah-sail-exhibition-stand",
+    "original": "2026-11-30_001719_31729.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح",
+  "government": false
+ },
+ {
+  "slug": "sami-advanced-electronics",
+  "name_en": "SAMI Advanced Electronics",
+  "name_ar": "السعودية للإلكترونيات المتقدمة",
+  "evidence_photos": [
+   {
+    "new_name": "server-dates-cups-sami-advanced-electronics-stand",
+    "original": "2026-11-30_001719_31730.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح",
+  "government": false
+ },
+ {
+  "slug": "gulf-makers",
+  "name_en": "Gulf Makers",
+  "name_ar": "صناع الخليج",
+  "evidence_photos": [
+   {
+    "new_name": "sideri-server-dallah-gulf-makers-stand",
+    "original": "2026-11-30_001719_31732.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح",
+  "government": false
+ },
+ {
+  "slug": "ades",
+  "name_en": "ADES Holding",
+  "name_ar": "أديس القابضة",
+  "evidence_photos": [
+   {
+    "new_name": "sideri-server-silver-dallah-ades-stand",
+    "original": "2026-11-30_001719_31733.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح",
+  "government": false
+ },
+ {
+  "slug": "ali-zaid-al-quraishi-brothers",
+  "name_en": "Ali Zaid Al Quraishi & Brothers (AZAQ)",
+  "name_ar": "علي زيد القريشي وإخوانه",
+  "evidence_photos": [
+   {
+    "new_name": "two-servers-national-day-stand-eastern-region",
+    "original": "2026-11-30_001719_31735.jpg"
+   }
+  ],
+  "confidence_in_photo": "جزئي — شعار صغير على لوحة جناح اليوم الوطني",
+  "government": false
+ },
+ {
+  "slug": "asry",
+  "name_en": "ASRY - Arab Shipbuilding and Repair Yard",
+  "name_ar": "أسري - الشركة العربية لبناء وإصلاح السفن",
+  "evidence_photos": [
+   {
+    "new_name": "sideri-server-pouring-asry-stand-guests",
+    "original": "2026-11-30_001727_31751.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح",
+  "government": false
+ },
+ {
+  "slug": "al-ojaimi-holding",
+  "name_en": "Al Ojaimi Holding",
+  "name_ar": "العجيمي القابضة",
+  "evidence_photos": [
+   {
+    "new_name": "two-servers-daqla-al-ojaimi-holding-counter",
+    "original": "2026-11-30_001727_31752.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح",
+  "government": false
+ },
+ {
+  "slug": "najiz",
+  "name_en": "Najiz (Ministry of Justice)",
+  "name_ar": "ناجز",
+  "evidence_photos": [
+   {
+    "new_name": "daqla-server-dallah-dates-najiz-services-center",
+    "original": "2026-11-30_001727_31755.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح",
+  "government": true
+ },
+ {
+  "slug": "al-ahsa-development-authority",
+  "name_en": "Al Ahsa Development Authority",
+  "name_ar": "هيئة تطوير الأحساء",
+  "evidence_photos": [
+   {
+    "new_name": "three-servers-daqla-al-ahsa-development-authority",
+    "original": "2026-11-30_064349_31802.jpg"
+   },
+   {
+    "new_name": "four-servers-daqla-al-ahsa-development-authority",
+    "original": "2026-11-30_065607_31806.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح",
+  "government": true
+ },
+ {
+  "slug": "wolffkran",
+  "name_en": "Wolffkran",
+  "name_ar": "ولف كران",
+  "evidence_photos": [
+   {
+    "new_name": "electric-dallah-dispenser-wolffkran-office",
+    "original": "2026-11-30_001727_31762.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح",
+  "government": false
+ },
+ {
+  "slug": "al-hajry-overseas",
+  "name_en": "Al Hajry Overseas",
+  "name_ar": "الهاجري لما وراء البحار",
+  "evidence_photos": [
+   {
+    "new_name": "black-gold-sideri-host-al-hajri-office-lobby",
+    "original": "2026-11-30_001719_31731.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح",
+  "government": false
+ },
+ {
+  "slug": "nahdi",
+  "name_en": "Nahdi",
+  "name_ar": "النهدي",
+  "evidence_photos": [
+   {
+    "new_name": "daqla-server-dallah-pharmacy-opening-flowers",
+    "original": "2026-12-02_233945_32159.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح",
+  "government": false
+ },
+ {
+  "slug": "kfupm",
+  "name_en": "KFUPM - King Fahd University of Petroleum & Minerals",
+  "name_ar": "جامعة الملك فهد للبترول والمعادن",
+  "evidence_photos": [
+   {
+    "new_name": "two-servers-saudi-tadawul-group-career-fair-stand",
+    "original": "2026-11-22_001042_30839.jpg"
+   }
+  ],
+  "confidence_in_photo": "جزئي — لافتة معرض التوظيف أعلى الصورة؛ الجهة المنظِّمة لا الجهة المخدومة",
+  "government": true
+ },
+ {
+  "slug": "bin-sultan-hospitality",
+  "name_en": "Bin Sultan Hospitality (Bin Sultan Halls)",
+  "name_ar": "بن سلطان للضيافة (قاعات بن سلطان)",
+  "evidence_photos": [
+   {
+    "new_name": "red-carpets-forecourt-bin-sultan-halls",
+    "original": "2026-12-01_220151_31947.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح (لافتة «قاعات بن سلطان»)",
+  "government": false
+ },
+ {
+  "slug": "darna",
+  "name_en": "Darna Sweet Bakery",
+  "name_ar": "مخبوزات وحلويات دارنا",
+  "evidence_photos": [
+   {
+    "new_name": "pistachio-sweets-tray-darna-box",
+    "original": "2026-11-22_001125_30882.jpg"
+   },
+   {
+    "new_name": "sweets-round-gold-tray-darna-boxes",
+    "original": "2026-11-22_001125_30883.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح",
+  "government": false,
+  "note": "مورّد حلا يظهر على العلب — ليس جهة مخدومة؛ لم يُجلب شعاره"
+ },
+ {
+  "slug": "deem",
+  "name_en": "deem (coffee dispenser brand)",
+  "name_ar": "ديم",
+  "evidence_photos": [
+   {
+    "new_name": "electric-dallah-dispenser-exhibition-counter",
+    "original": "2026-11-30_001727_31741.jpg"
+   },
+   {
+    "new_name": "three-electric-dallah-dispensers-najdi-panels",
+    "original": "2026-11-30_001727_31742.jpg"
+   },
+   {
+    "new_name": "exhibition-coffee-counter-dispensers-grinder",
+    "original": "2026-11-30_001727_31749.jpg"
+   },
+   {
+    "new_name": "electric-dallah-dispenser-wolffkran-office",
+    "original": "2026-11-30_001727_31762.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح",
+  "government": false,
+  "note": "علامة الجهاز نفسه — ليست جهة مخدومة؛ لم يُجلب شعارها"
+ },
+ {
+  "slug": "saudi-national-day",
+  "name_en": "Saudi National Day identity",
+  "name_ar": "هوية اليوم الوطني «عزنا بطبعنا»",
+  "evidence_photos": [
+   {
+    "new_name": "two-servers-national-day-green-scarves-dates",
+    "original": "2026-11-22_001042_30829.jpg"
+   },
+   {
+    "new_name": "two-servers-national-day-stand-eastern-region",
+    "original": "2026-11-30_001719_31735.jpg"
+   }
+  ],
+  "confidence_in_photo": "واضح",
+  "government": true,
+  "note": "هوية مناسبة وطنية — ليست شريكاً"
+ },
+ {
+  "slug": "unread-store-signs",
+  "name_en": "(store / product signs not confidently readable)",
+  "name_ar": "لافتات متاجر ومنتجات لم تُقرأ بثقة",
+  "evidence_photos": [
+   {
+    "new_name": "daqla-server-dallah-eid-signs-lobby",
+    "original": "2026-11-22_001017_30793.jpg"
+   },
+   {
+    "new_name": "hospitality-table-store-opening-guests",
+    "original": "2026-11-22_001017_30796.jpg"
+   },
+   {
+    "new_name": "server-pouring-coffee-perfume-boutique",
+    "original": "2026-11-22_001017_30797.jpg"
+   },
+   {
+    "new_name": "server-pouring-coffee-gloves-perfume-store",
+    "original": "2026-11-22_001017_30798.jpg"
+   },
+   {
+    "new_name": "daqla-server-hospitality-cart-sweets-shop",
+    "original": "2026-11-22_001017_30800.jpg"
+   }
+  ],
+  "confidence_in_photo": "تخمين — لم تُدرج كأسماء",
+  "government": false,
+  "note": "قراءات الزملاء: «نمق»، «ودي ستورز»، Kilian، «روز» — غير مؤكدة منّي فلم تدخل قائمة الشركاء"
+ }
+]
