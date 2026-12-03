@@ -5,13 +5,13 @@
 2) قص مسبق (precrop) بالكسور l,t,r,b لإخراج الوجوه/الشعارات/النصوص من الإطار.
 3) تحسين خفيف موحّد: توازن أبيض جزئي، مستويات، تباين بسيط، إزالة تشويش خفيفة، حدّة خفيفة، دفء ذهبي بسيط. بلا تغيير محتوى ولا تكبير.
 الاستخدام: python3 prepare.py plan.json --src RAW --ai AI_DIR --out prepared/
-plan.json: [{"id":"097","src":"file.jpg","ai":"e097.png"|null,"ai_boxes":[[l,t,r,b],...],"precrop":[l,t,r,b]|null,"enhance":"std"|"light"|"none"}]
+plan.json: [{"id":"097","src":"file.jpg","ai":"e097.png"|null,"ai_boxes":[[l,t,r,b],...],"keep_ellipses":[[cx,cy,rx,ry],...]|null,"feather":0.012,"inpaint_boxes":[[l,t,r,b],...]|null,"precrop":[l,t,r,b]|null,"enhance":"std"|"light"|"none"}]
 """
 import json, sys, argparse
 from pathlib import Path
 import numpy as np, cv2
 
-def composite_ai(orig, ai, boxes, feather=0.012):
+def composite_ai(orig, ai, boxes, feather=0.012, keep=None):
     h, w = orig.shape[:2]
     sift = cv2.SIFT_create(6000)
     g1 = cv2.cvtColor(ai, cv2.COLOR_BGR2GRAY); g2 = cv2.cvtColor(orig, cv2.COLOR_BGR2GRAY)
@@ -27,6 +27,8 @@ def composite_ai(orig, ai, boxes, feather=0.012):
     mask = np.zeros((h, w), np.float32)
     for l, t, r, b in boxes:
         mask[int(t*h):int(b*h), int(l*w):int(r*w)] = 1.0
+    for cx, cy, rx, ry in (keep or []):   # مناطق تُستثنى من اللصق (وجوه/رؤوس) — تبقى بكسلاتها الأصلية
+        cv2.ellipse(mask, (int(cx*w), int(cy*h)), (int(rx*w), int(ry*h)), 0, 0, 360, 0.0, -1)
     k = max(3, int(feather * max(w, h)) | 1)
     mask = cv2.GaussianBlur(mask, (k*2+1, k*2+1), 0)[..., None]
     # مطابقة لون/إضاءة المنطقة الملصوقة مع الأصل حول القناع (فرق متوسط منخفض التردد خارج الصندوق)
@@ -72,8 +74,13 @@ def main():
         note = ""
         if it.get("ai"):
             ai = cv2.imread(str(Path(a.ai) / it["ai"]))
-            img, inl, good = composite_ai(img, ai, it["ai_boxes"])
+            img, inl, good = composite_ai(img, ai, it["ai_boxes"], feather=it.get("feather", 0.012), keep=it.get("keep_ellipses"))
             note = f"ai-composite inliers={inl}/{good}"
+        for l, t, r, b in (it.get("inpaint_boxes") or []):
+            # ترميم كلاسيكي (بلا ذكاء اصطناعي) لبقايا صغيرة على سطح سادة — الصناديق بالكسور
+            h, w = img.shape[:2]; m = np.zeros((h, w), np.uint8)
+            m[int(t*h):int(b*h), int(l*w):int(r*w)] = 255
+            img = cv2.inpaint(img, m, 5, cv2.INPAINT_TELEA); note += " +inpaint"
         if it.get("precrop"):
             h, w = img.shape[:2]; l, t, r, b = it["precrop"]
             img = img[int(t*h):int(b*h), int(l*w):int(r*w)]

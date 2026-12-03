@@ -1,5 +1,6 @@
 {
  "generated": "2026-12-03",
+ "revision": "2 (استرجاع صور الشعارات + صور OG)",
  "photos": [
   {
    "original_name": "2026-11-21_155915_30734.jpg",
@@ -815,12 +816,105 @@
    "team_decision": "keep",
    "team_reviewer": "gemini",
    "team_exclude_reason": "",
-   "status": "مستبعد",
-   "exclude_reason": "شعار جهة أو علامة تجارية ظاهرة",
-   "exclude_codes": [
-    "L"
+   "status": "يحتاج إذن العميل/أصحاب الوجوه",
+   "exclude_reason": "",
+   "new_name": "daqla-server-dates-thermos-retail-stand",
+   "category": "staff-men",
+   "site_slot": "event-corporate (ضيافة متاجر)",
+   "slot_type": "card",
+   "title_ar": "صبّاب بالدقلة في ركن ضيافة بمتجر",
+   "alt_ar": "صبّاب بالدقلة السوداء وغترة بيضاء خلف طاولة بيضاء عليها طبق تمر وترمس فضي",
+   "alt_en": "Server in a black daqla robe and white ghutra behind a white stand with a date platter and a silver thermos",
+   "description_ar": "صبّاب بالدقلة السوداء المطرّزة وغترة بيضاء وكمامة سوداء يقف خلف ركن أبيض بمظلة مسنّنة داخل متجر، أمامه طبق تمر على قاعدة فضية وفناجيل وترمس فضي.",
+   "keywords": [
+    "ضيافة متاجر",
+    "صباب",
+    "الدقلة",
+    "تمر",
+    "ضيافة شركات"
    ],
-   "new_name": ""
+   "faces": "رجل (بكمامة)",
+   "logos": "شعار متجر على لوحة خلفية وشعار على قميص معروض — الأول قُصّ والثاني أزيل بالذكاء الاصطناعي",
+   "logo_handling": "معدّل بالذكاء الاصطناعي (المنطقة فقط)",
+   "precrop_fraction_ltrb": [
+    0,
+    0.1,
+    0.73,
+    0.95
+   ],
+   "slot_crop_px": "7,0,828,1088",
+   "slot_target": "1000x1325",
+   "master_file": "masters/staff-men/daqla-server-dates-thermos-retail-stand.jpg",
+   "master_width": 821,
+   "master_height": 1088,
+   "master_bytes": 214499,
+   "slot_coverage_note": "source too small for slot: master 821x1088 = 82% of 1000x1325 (no upscaling)",
+   "web_files": [
+    {
+     "file": "web/staff-men/daqla-server-dates-thermos-retail-stand-480.avif",
+     "width": 480,
+     "bytes": 28530,
+     "quality": "54",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/staff-men/daqla-server-dates-thermos-retail-stand-480.webp",
+     "width": 480,
+     "bytes": 29034,
+     "quality": "48",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/staff-men/daqla-server-dates-thermos-retail-stand-480.jpg",
+     "width": 480,
+     "bytes": 44936,
+     "quality": "62",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/staff-men/daqla-server-dates-thermos-retail-stand-768.avif",
+     "width": 768,
+     "bytes": 79553,
+     "quality": "72",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/staff-men/daqla-server-dates-thermos-retail-stand-768.webp",
+     "width": 768,
+     "bytes": 80596,
+     "quality": "83",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/staff-men/daqla-server-dates-thermos-retail-stand-768.jpg",
+     "width": 768,
+     "bytes": 132105,
+     "quality": "86",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/staff-men/daqla-server-dates-thermos-retail-stand-821.avif",
+     "width": 821,
+     "bytes": 78907,
+     "quality": "69",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/staff-men/daqla-server-dates-thermos-retail-stand-821.webp",
+     "width": 821,
+     "bytes": 78958,
+     "quality": "80",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/staff-men/daqla-server-dates-thermos-retail-stand-821.jpg",
+     "width": 821,
+     "bytes": 132416,
+     "quality": "83",
+     "within_budget": "yes"
+    }
+   ],
+   "also_as": []
   },
   {
    "original_name": "2026-11-22_000150_30766.jpg",
@@ -832,9 +926,11 @@
    "team_reviewer": "gemini",
    "team_exclude_reason": "شعار عميل بارز (Foot Locker) على واجهة وأعلى الكشك + أكواب ورقية",
    "status": "مستبعد",
-   "exclude_reason": "شعار جهة أو علامة تجارية ظاهرة",
+   "exclude_reason": "شعار جهة أو علامة تجارية ظاهرة؛ مكرر أو شبه مكرر (أُبقيت أفضل لقطة)؛ قيمة ضعيفة: فوضى أو جودة أو زاوية غير مناسبة",
    "exclude_codes": [
-    "L"
+    "L",
+    "D",
+    "V"
    ],
    "new_name": ""
   },
@@ -1712,12 +1808,105 @@
    "team_decision": "exclude",
    "team_reviewer": "gemini",
    "team_exclude_reason": "شعار شركة عميل بارز (BCI) + تاريخ مطبوع على الصورة + أكواب ورقية",
-   "status": "مستبعد",
-   "exclude_reason": "شعار جهة أو علامة تجارية ظاهرة",
-   "exclude_codes": [
-    "L"
+   "status": "يحتاج إذن العميل/أصحاب الوجوه",
+   "exclude_reason": "",
+   "new_name": "daqla-server-dallah-dates-exhibition-booth",
+   "category": "staff-men",
+   "site_slot": "event-corporate",
+   "slot_type": "card",
+   "title_ar": "صبّاب في جناح معرض",
+   "alt_ar": "صبّاب بالدقلة وغترة بيضاء خلف كاونتر أبيض مضيء عليه دلّة ذهبية وحامل تمر وصينية حلا",
+   "alt_en": "Server in a daqla robe and white ghutra behind a lit white counter with a golden dallah, a date stand and a sweets tray",
+   "description_ar": "صبّاب بالدقلة السوداء وغترة بيضاء وكمامة خلف كاونتر أبيض مائل مضيء من الأسفل في جناح معرض بخلفية خطوط ملوّنة، أمامه دلّة ذهبية وحامل تمر بطبقتين وصينية حلا مغلّف.",
+   "keywords": [
+    "ضيافة معارض",
+    "صباب",
+    "دلة ذهبية",
+    "تمر",
+    "ضيافة شركات"
    ],
-   "new_name": ""
+   "faces": "رجل (بكمامة)",
+   "logos": "شعار واسم شركة على الكاونتر والجدار وختم تاريخ — أزيلت بالذكاء الاصطناعي؛ أكواب ورقية صغيرة بطرف الكاونتر",
+   "logo_handling": "معدّل بالذكاء الاصطناعي (المنطقة فقط)",
+   "precrop_fraction_ltrb": [
+    0,
+    0,
+    0.93,
+    1
+   ],
+   "slot_crop_px": "0,49,892,1231",
+   "slot_target": "1000x1325",
+   "master_file": "masters/staff-men/daqla-server-dallah-dates-exhibition-booth.jpg",
+   "master_width": 892,
+   "master_height": 1182,
+   "master_bytes": 180246,
+   "slot_coverage_note": "source too small for slot: master 892x1182 = 89% of 1000x1325 (no upscaling)",
+   "web_files": [
+    {
+     "file": "web/staff-men/daqla-server-dallah-dates-exhibition-booth-480.avif",
+     "width": 480,
+     "bytes": 26718,
+     "quality": "72",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/staff-men/daqla-server-dallah-dates-exhibition-booth-480.webp",
+     "width": 480,
+     "bytes": 29330,
+     "quality": "84",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/staff-men/daqla-server-dallah-dates-exhibition-booth-480.jpg",
+     "width": 480,
+     "bytes": 45121,
+     "quality": "85",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/staff-men/daqla-server-dallah-dates-exhibition-booth-768.avif",
+     "width": 768,
+     "bytes": 50509,
+     "quality": "72",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/staff-men/daqla-server-dallah-dates-exhibition-booth-768.webp",
+     "width": 768,
+     "bytes": 65958,
+     "quality": "88",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/staff-men/daqla-server-dallah-dates-exhibition-booth-768.jpg",
+     "width": 768,
+     "bytes": 106687,
+     "quality": "90",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/staff-men/daqla-server-dallah-dates-exhibition-booth-892.avif",
+     "width": 892,
+     "bytes": 64182,
+     "quality": "72",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/staff-men/daqla-server-dallah-dates-exhibition-booth-892.webp",
+     "width": 892,
+     "bytes": 78658,
+     "quality": "87",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/staff-men/daqla-server-dallah-dates-exhibition-booth-892.jpg",
+     "width": 892,
+     "bytes": 125475,
+     "quality": "89",
+     "within_budget": "yes"
+    }
+   ],
+   "also_as": []
   },
   {
    "original_name": "2026-11-22_001017_30792.jpg",
@@ -1838,9 +2027,10 @@
    "team_reviewer": "gemini",
    "team_exclude_reason": "شعار ولافتات جهة عميل بارزة (نمق) + أكواب ورقية",
    "status": "مستبعد",
-   "exclude_reason": "شعار جهة أو علامة تجارية ظاهرة",
+   "exclude_reason": "شعار جهة أو علامة تجارية ظاهرة؛ قيمة ضعيفة: فوضى أو جودة أو زاوية غير مناسبة",
    "exclude_codes": [
-    "L"
+    "L",
+    "V"
    ],
    "new_name": ""
   },
@@ -1853,12 +2043,84 @@
    "team_decision": "exclude",
    "team_reviewer": "gemini",
    "team_exclude_reason": "شعار شركة عميل بارز (مجموعة القريان / Al Qaryan Group) + تاريخ مطبوع على الصورة",
-   "status": "مستبعد",
-   "exclude_reason": "شعار جهة أو علامة تجارية ظاهرة",
-   "exclude_codes": [
-    "L"
+   "status": "يحتاج إذن العميل/أصحاب الوجوه",
+   "exclude_reason": "",
+   "new_name": "daqla-server-sweets-platters-exhibition-counter",
+   "category": "staff-men",
+   "site_slot": "event-corporate",
+   "slot_type": "card",
+   "title_ar": "صبّاب خلف صواني الحلا في معرض",
+   "alt_ar": "صبّاب بالدقلة وغترة بيضاء خلف كاونتر أخضر عليه صينيتا حلا على قواعد فضية ودلّة",
+   "alt_en": "Server in a daqla robe and white ghutra behind a green counter with two sweets platters on silver stands and a dallah",
+   "description_ar": "صبّاب بالدقلة السوداء وغترة بيضاء وكمامة خلف كاونتر أخضر في جناح معرض، أمامه صينيتان مستديرتان من الحلا على قواعد فضية ودلّة صغيرة، وخلفه شاشة عرض.",
+   "keywords": [
+    "ضيافة معارض",
+    "حلا",
+    "صباب",
+    "الدقلة",
+    "ضيافة شركات"
    ],
-   "new_name": ""
+   "faces": "رجل (بكمامة)",
+   "logos": "شعار واسم مجموعة على الجدار والكاونتر — أزيل بالذكاء الاصطناعي ثم قُصّ الإطار؛ لوحات نصية صغيرة غير مقروءة على الجانبين",
+   "logo_handling": "معدّل بالذكاء الاصطناعي (المنطقة فقط)",
+   "precrop_fraction_ltrb": [
+    0,
+    0.08,
+    1,
+    0.78
+   ],
+   "slot_crop_px": "22,0,698,896",
+   "slot_target": "1000x1325",
+   "master_file": "masters/staff-men/daqla-server-sweets-platters-exhibition-counter.jpg",
+   "master_width": 676,
+   "master_height": 896,
+   "master_bytes": 182880,
+   "slot_coverage_note": "source too small for slot: master 676x896 = 68% of 1000x1325 (no upscaling)",
+   "web_files": [
+    {
+     "file": "web/staff-men/daqla-server-sweets-platters-exhibition-counter-480.avif",
+     "width": 480,
+     "bytes": 28615,
+     "quality": "54",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/staff-men/daqla-server-sweets-platters-exhibition-counter-480.webp",
+     "width": 480,
+     "bytes": 29066,
+     "quality": "48",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/staff-men/daqla-server-sweets-platters-exhibition-counter-480.jpg",
+     "width": 480,
+     "bytes": 45489,
+     "quality": "66",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/staff-men/daqla-server-sweets-platters-exhibition-counter-676.avif",
+     "width": 676,
+     "bytes": 78870,
+     "quality": "71",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/staff-men/daqla-server-sweets-platters-exhibition-counter-676.webp",
+     "width": 676,
+     "bytes": 78840,
+     "quality": "82",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/staff-men/daqla-server-sweets-platters-exhibition-counter-676.jpg",
+     "width": 676,
+     "bytes": 129210,
+     "quality": "88",
+     "within_budget": "yes"
+    }
+   ],
+   "also_as": []
   },
   {
    "original_name": "2026-11-22_001017_30795.jpg",
@@ -1937,9 +2199,10 @@
    "team_reviewer": "gemini",
    "team_exclude_reason": "شعارات متاجر بارزة في الخلفية (Penhaligon's / Cardial / حسين النمر) + أكواب ورقية",
    "status": "مستبعد",
-   "exclude_reason": "شعار جهة أو علامة تجارية ظاهرة",
+   "exclude_reason": "شعار جهة أو علامة تجارية ظاهرة؛ أكواب ورقية أو مخالفة آداب التقديم",
    "exclude_codes": [
-    "L"
+    "L",
+    "C"
    ],
    "new_name": ""
   },
@@ -2207,9 +2470,11 @@
    "team_reviewer": "gemini",
    "team_exclude_reason": "طمس الوجه بدائرة بيضاء + شعار مطعم بارز في الخلفية (Pickup Burger) + أكواب ورقية",
    "status": "مستبعد",
-   "exclude_reason": "شعار جهة أو علامة تجارية ظاهرة",
+   "exclude_reason": "شعار جهة أو علامة تجارية ظاهرة؛ وجوه واضحة أو مغطاة بدوائر/إيموجي؛ أكواب ورقية أو مخالفة آداب التقديم",
    "exclude_codes": [
-    "L"
+    "L",
+    "F",
+    "C"
    ],
    "new_name": ""
   },
@@ -2258,10 +2523,12 @@
    "team_reviewer": "gpt",
    "team_exclude_reason": "علما المملكة على جانبي الركن وصورة رسمية على الشاشة.",
    "status": "مستبعد",
-   "exclude_reason": "علم المملكة أو شعار الدولة أو صور قيادة؛ الاسم القديم أو الرقم القديم المحظور",
+   "exclude_reason": "علم المملكة أو شعار الدولة أو صور قيادة؛ الاسم القديم أو الرقم القديم المحظور؛ وجوه واضحة أو مغطاة بدوائر/إيموجي؛ مكرر أو شبه مكرر (أُبقيت أفضل لقطة)",
    "exclude_codes": [
     "G",
-    "O"
+    "O",
+    "F",
+    "D"
    ],
    "new_name": ""
   },
@@ -2480,9 +2747,10 @@
    "team_reviewer": "gpt",
    "team_exclude_reason": "شعار المتجر متكرر ويهيمن على خلفية صب المشروب في كوب ورقي.",
    "status": "مستبعد",
-   "exclude_reason": "شعار جهة أو علامة تجارية ظاهرة",
+   "exclude_reason": "شعار جهة أو علامة تجارية ظاهرة؛ أكواب ورقية أو مخالفة آداب التقديم",
    "exclude_codes": [
-    "L"
+    "L",
+    "C"
    ],
    "new_name": ""
   },
@@ -2635,12 +2903,100 @@
    "team_decision": "exclude",
    "team_reviewer": "gpt",
    "team_exclude_reason": "وجوه نساء وأسماء واضحة ضمن الصور المعلقة خلف الطاقم.",
-   "status": "مستبعد",
-   "exclude_reason": "علم المملكة أو شعار الدولة أو صور قيادة",
-   "exclude_codes": [
-    "G"
+   "status": "يحتاج إذن العميل/أصحاب الوجوه",
+   "exclude_reason": "",
+   "new_name": "two-servers-daqla-sweets-dates-buffet",
+   "category": "events",
+   "site_slot": "event-corporate",
+   "slot_type": "event",
+   "title_ar": "صبّابان خلف بوفيه الحلا والتمر",
+   "alt_ar": "صبّابان بالدقلة السوداء والشماغ يحملان الدلال خلف طاولة حلا وتمر يتوسطها مجسّم نخلة",
+   "alt_en": "Two servers in black daqla robes and shemaghs hold dallahs behind a table of sweets and dates centred with a palm stand",
+   "description_ar": "صبّابان بالدقلة السوداء المطرّزة والشماغ الأحمر وكمامتين، يحمل كل منهما دلّة، خلف طاولة طويلة بمفرش أبيض عليها صواني حلا على قواعد ذهبية وأطباق تمر ومبخرتان ومجسّم نخلة من التمر.",
+   "keywords": [
+    "ضيافة شركات",
+    "صبابين",
+    "حلا وتمر",
+    "بوفيه ضيافة",
+    "دلال"
    ],
-   "new_name": ""
+   "faces": "رجال (بكمامات)",
+   "logos": "جدار صور وأسماء موظفي جهة خلف الطاقم — أزيل بالذكاء الاصطناعي (الرؤوس بقيت من الأصل)",
+   "logo_handling": "معدّل بالذكاء الاصطناعي (المنطقة فقط)",
+   "precrop_fraction_ltrb": "",
+   "slot_crop_px": "100,0,1180,720",
+   "slot_target": "1800x1200",
+   "master_file": "masters/events/two-servers-daqla-sweets-dates-buffet.jpg",
+   "master_width": 1080,
+   "master_height": 720,
+   "master_bytes": 248649,
+   "slot_coverage_note": "source too small for slot: master 1080x720 = 60% of 1800x1200 (no upscaling)",
+   "web_files": [
+    {
+     "file": "web/events/two-servers-daqla-sweets-dates-buffet-480.avif",
+     "width": 480,
+     "bytes": 29507,
+     "quality": "71",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/events/two-servers-daqla-sweets-dates-buffet-480.webp",
+     "width": 480,
+     "bytes": 29038,
+     "quality": "80",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/events/two-servers-daqla-sweets-dates-buffet-480.jpg",
+     "width": 480,
+     "bytes": 44568,
+     "quality": "87",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/events/two-servers-daqla-sweets-dates-buffet-768.avif",
+     "width": 768,
+     "bytes": 63489,
+     "quality": "72",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/events/two-servers-daqla-sweets-dates-buffet-768.webp",
+     "width": 768,
+     "bytes": 77650,
+     "quality": "88",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/events/two-servers-daqla-sweets-dates-buffet-768.jpg",
+     "width": 768,
+     "bytes": 105684,
+     "quality": "90",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/events/two-servers-daqla-sweets-dates-buffet-1080.avif",
+     "width": 1080,
+     "bytes": 115784,
+     "quality": "72",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/events/two-servers-daqla-sweets-dates-buffet-1080.webp",
+     "width": 1080,
+     "bytes": 142012,
+     "quality": "88",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/events/two-servers-daqla-sweets-dates-buffet-1080.jpg",
+     "width": 1080,
+     "bytes": 193036,
+     "quality": "90",
+     "within_budget": "yes"
+    }
+   ],
+   "also_as": []
   },
   {
    "original_name": "2026-11-22_001042_30831.jpg",
@@ -2652,9 +3008,10 @@
    "team_reviewer": "gpt",
    "team_exclude_reason": "لوحتا الجهة هما محور التكوين ولا يوجد إذن بإظهار العلامة.",
    "status": "مستبعد",
-   "exclude_reason": "شعار جهة أو علامة تجارية ظاهرة",
+   "exclude_reason": "شعار جهة أو علامة تجارية ظاهرة؛ قيمة ضعيفة: فوضى أو جودة أو زاوية غير مناسبة",
    "exclude_codes": [
-    "L"
+    "L",
+    "V"
    ],
    "new_name": ""
   },
@@ -2667,12 +3024,84 @@
    "team_decision": "exclude",
    "team_reviewer": "gpt",
    "team_exclude_reason": "اسم الجهة وشعارها يملآن جانبي الطاقم.",
-   "status": "مستبعد",
-   "exclude_reason": "شعار جهة أو علامة تجارية ظاهرة",
-   "exclude_codes": [
-    "L"
+   "status": "يحتاج إذن العميل/أصحاب الوجوه",
+   "exclude_reason": "",
+   "new_name": "three-servers-daqla-dallah-welcome-table",
+   "category": "staff-men",
+   "site_slot": "event-corporate",
+   "slot_type": "menu",
+   "title_ar": "ثلاثة صبّابين خلف طاولة الترحيب",
+   "alt_ar": "ثلاثة صبّابين بالدقلة السوداء والشماغ خلف طاولة بمفرش أبيض عليها دلّتان ذهبيتان ومبخرتان",
+   "alt_en": "Three servers in black daqla robes and shemaghs behind a white-clothed table with two golden dallahs and two incense burners",
+   "description_ar": "ثلاثة صبّابين بالدقلة السوداء المطرّزة والشماغ الأحمر وكمامات يقفون خلف طاولة بمفرش أبيض منقوش، عليها دلّتان ذهبيتان ومبخرتان سوداوان وصندوق حلا مغلّف، أمام جدار زجاجي.",
+   "keywords": [
+    "صبابين",
+    "الدقلة",
+    "دلال",
+    "مبخرة",
+    "ضيافة شركات"
    ],
-   "new_name": ""
+   "faces": "رجال (بكمامات)",
+   "logos": "لوحتا مناسبة باسم جهة — أزيل نص الصغيرة بالذكاء الاصطناعي وقُصّت الكبيرة",
+   "logo_handling": "معدّل بالذكاء الاصطناعي (المنطقة فقط)",
+   "precrop_fraction_ltrb": [
+    0,
+    0,
+    0.7,
+    1
+   ],
+   "slot_crop_px": "0,6,651,657",
+   "slot_target": "1000x1000",
+   "master_file": "masters/staff-men/three-servers-daqla-dallah-welcome-table.jpg",
+   "master_width": 651,
+   "master_height": 651,
+   "master_bytes": 111261,
+   "slot_coverage_note": "source too small for slot: master 651x651 = 65% of 1000x1000 (no upscaling)",
+   "web_files": [
+    {
+     "file": "web/staff-men/three-servers-daqla-dallah-welcome-table-480.avif",
+     "width": 480,
+     "bytes": 28531,
+     "quality": "66",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/staff-men/three-servers-daqla-dallah-welcome-table-480.webp",
+     "width": 480,
+     "bytes": 29072,
+     "quality": "78",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/staff-men/three-servers-daqla-dallah-welcome-table-480.jpg",
+     "width": 480,
+     "bytes": 45371,
+     "quality": "83",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/staff-men/three-servers-daqla-dallah-welcome-table-651.avif",
+     "width": 651,
+     "bytes": 50872,
+     "quality": "72",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/staff-men/three-servers-daqla-dallah-welcome-table-651.webp",
+     "width": 651,
+     "bytes": 63178,
+     "quality": "88",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/staff-men/three-servers-daqla-dallah-welcome-table-651.jpg",
+     "width": 651,
+     "bytes": 87435,
+     "quality": "90",
+     "within_budget": "yes"
+    }
+   ],
+   "also_as": []
   },
   {
    "original_name": "2026-11-22_001042_30833.jpg",
@@ -2700,12 +3129,100 @@
    "team_decision": "keep",
    "team_reviewer": "gpt",
    "team_exclude_reason": "",
-   "status": "مستبعد",
-   "exclude_reason": "شعار جهة أو علامة تجارية ظاهرة",
-   "exclude_codes": [
-    "L"
+   "status": "يحتاج إذن العميل/أصحاب الوجوه",
+   "exclude_reason": "",
+   "new_name": "two-servers-daqla-exhibition-booth-entrance",
+   "category": "events",
+   "site_slot": "event-corporate",
+   "slot_type": "card",
+   "title_ar": "صبّابان عند مدخل جناح معرض",
+   "alt_ar": "صبّابان بالدقلة وغترة بيضاء يحملان الدلّة وحامل التمر عند مدخل جناح معرض مضيء",
+   "alt_en": "Two servers in daqla robes and white ghutras hold a dallah and a date stand at the entrance of a lit exhibition booth",
+   "description_ar": "صبّابان بالدقلة السوداء وغترة بيضاء وكمامتين يقفان عند مدخل جناح معرض بإطار فيروزي مضيء، أحدهما يحمل دلّة وفناجيل والآخر حامل تمر بطبقات.",
+   "keywords": [
+    "ضيافة معارض",
+    "صبابين",
+    "الدقلة",
+    "دلة",
+    "ضيافة مؤتمرات"
    ],
-   "new_name": ""
+   "faces": "رجال (بكمامات)",
+   "logos": "شعار جهة كبير أعلى الجناح ونصوص على الشاشة والخريطة — أزيلت بالذكاء الاصطناعي",
+   "logo_handling": "معدّل بالذكاء الاصطناعي (المنطقة فقط)",
+   "precrop_fraction_ltrb": "",
+   "slot_crop_px": "0,246,780,1280",
+   "slot_target": "1000x1325",
+   "master_file": "masters/events/two-servers-daqla-exhibition-booth-entrance.jpg",
+   "master_width": 780,
+   "master_height": 1034,
+   "master_bytes": 233022,
+   "slot_coverage_note": "source too small for slot: master 780x1034 = 78% of 1000x1325 (no upscaling)",
+   "web_files": [
+    {
+     "file": "web/events/two-servers-daqla-exhibition-booth-entrance-480.avif",
+     "width": 480,
+     "bytes": 28667,
+     "quality": "55",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/events/two-servers-daqla-exhibition-booth-entrance-480.webp",
+     "width": 480,
+     "bytes": 29416,
+     "quality": "52",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/events/two-servers-daqla-exhibition-booth-entrance-480.jpg",
+     "width": 480,
+     "bytes": 45491,
+     "quality": "60",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/events/two-servers-daqla-exhibition-booth-entrance-768.avif",
+     "width": 768,
+     "bytes": 80249,
+     "quality": "67",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/events/two-servers-daqla-exhibition-booth-entrance-768.webp",
+     "width": 768,
+     "bytes": 78630,
+     "quality": "80",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/events/two-servers-daqla-exhibition-booth-entrance-768.jpg",
+     "width": 768,
+     "bytes": 129852,
+     "quality": "82",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/events/two-servers-daqla-exhibition-booth-entrance-780.avif",
+     "width": 780,
+     "bytes": 78467,
+     "quality": "66",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/events/two-servers-daqla-exhibition-booth-entrance-780.webp",
+     "width": 780,
+     "bytes": 78058,
+     "quality": "78",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/events/two-servers-daqla-exhibition-booth-entrance-780.jpg",
+     "width": 780,
+     "bytes": 131036,
+     "quality": "81",
+     "within_budget": "yes"
+    }
+   ],
+   "also_as": []
   },
   {
    "original_name": "2026-11-22_001042_30836.jpg",
@@ -2717,9 +3234,10 @@
    "team_reviewer": "gpt",
    "team_exclude_reason": "اسم الجهة وشعارها ورمز الاستجابة جزء أساسي من واجهة المنصة.",
    "status": "مستبعد",
-   "exclude_reason": "شعار جهة أو علامة تجارية ظاهرة",
+   "exclude_reason": "شعار جهة أو علامة تجارية ظاهرة؛ قيمة ضعيفة: فوضى أو جودة أو زاوية غير مناسبة",
    "exclude_codes": [
-    "L"
+    "L",
+    "V"
    ],
    "new_name": ""
   },
@@ -2869,9 +3387,11 @@
    "team_reviewer": "gpt",
    "team_exclude_reason": "ملصقات رقمية كبيرة تغطي أجزاء من الطاولة؛ ليست لقطة نظيفة للنشر.",
    "status": "مستبعد",
-   "exclude_reason": "نص أو ملصقات مضافة فوق الصورة",
+   "exclude_reason": "نص أو ملصقات مضافة فوق الصورة؛ أكواب ورقية أو مخالفة آداب التقديم؛ قيمة ضعيفة: فوضى أو جودة أو زاوية غير مناسبة",
    "exclude_codes": [
-    "T"
+    "T",
+    "C",
+    "V"
    ],
    "new_name": ""
   },
@@ -4100,12 +4620,105 @@
    "team_decision": "exclude",
    "team_reviewer": "claude",
    "team_exclude_reason": "شعار جهة تجارية (دارنا للحلويات) ظاهر بوضوح، ولقطة ترويجية لمخبز آخر",
-   "status": "مستبعد",
-   "exclude_reason": "شعار جهة أو علامة تجارية ظاهرة",
-   "exclude_codes": [
-    "L"
+   "status": "جاهز",
+   "exclude_reason": "",
+   "new_name": "pistachio-sweets-tray-nuts-center",
+   "category": "sweets",
+   "site_slot": "حلا ومعجنات",
+   "slot_type": "card",
+   "title_ar": "صينية حلا بالفستق والمكسرات",
+   "alt_ar": "صينية حلا صغيرة بالفستق مرصوصة في صفوف يتوسطها كاجو ولوز في صينية وردية",
+   "alt_en": "Tray of small pistachio sweets in rows with cashews and almonds in the centre, set in a pink tray",
+   "description_ar": "صينية مستطيلة وردية بحافة ذهبية مرصوصة بقطع حلا صغيرة خضراء بالفستق وأخرى بيضاء مزيّنة بالمكسرات، وفي وسطها كاجو ولوز، أمام غطاء علبة أبيض.",
+   "keywords": [
+    "حلا",
+    "فستق",
+    "صينية حلا",
+    "مكسرات",
+    "ضيافة"
    ],
-   "new_name": ""
+   "faces": "لا",
+   "logos": "شعار محل حلويات على غطاء العلبة — أزيل بالذكاء الاصطناعي؛ نقش العلامة الجانبي قُصّ",
+   "logo_handling": "معدّل بالذكاء الاصطناعي (المنطقة فقط)",
+   "precrop_fraction_ltrb": [
+    0.035,
+    0,
+    0.935,
+    1
+   ],
+   "slot_crop_px": "0,44,860,1184",
+   "slot_target": "1000x1325",
+   "master_file": "masters/sweets/pistachio-sweets-tray-nuts-center.jpg",
+   "master_width": 860,
+   "master_height": 1140,
+   "master_bytes": 394109,
+   "slot_coverage_note": "source too small for slot: master 860x1140 = 86% of 1000x1325 (no upscaling)",
+   "web_files": [
+    {
+     "file": "web/sweets/pistachio-sweets-tray-nuts-center-480.avif",
+     "width": 480,
+     "bytes": 29348,
+     "quality": "43",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/sweets/pistachio-sweets-tray-nuts-center-480.webp",
+     "width": 480,
+     "bytes": 45044,
+     "quality": "45",
+     "within_budget": "NO"
+    },
+    {
+     "file": "web/sweets/pistachio-sweets-tray-nuts-center-480.jpg",
+     "width": 480,
+     "bytes": 52735,
+     "quality": "50",
+     "within_budget": "NO"
+    },
+    {
+     "file": "web/sweets/pistachio-sweets-tray-nuts-center-768.avif",
+     "width": 768,
+     "bytes": 77604,
+     "quality": "54",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/sweets/pistachio-sweets-tray-nuts-center-768.webp",
+     "width": 768,
+     "bytes": 82794,
+     "quality": "45",
+     "within_budget": "NO"
+    },
+    {
+     "file": "web/sweets/pistachio-sweets-tray-nuts-center-768.jpg",
+     "width": 768,
+     "bytes": 132295,
+     "quality": "68",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/sweets/pistachio-sweets-tray-nuts-center-860.avif",
+     "width": 860,
+     "bytes": 79440,
+     "quality": "49",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/sweets/pistachio-sweets-tray-nuts-center-860.webp",
+     "width": 860,
+     "bytes": 99198,
+     "quality": "45",
+     "within_budget": "NO"
+    },
+    {
+     "file": "web/sweets/pistachio-sweets-tray-nuts-center-860.jpg",
+     "width": 860,
+     "bytes": 131582,
+     "quality": "54",
+     "within_budget": "yes"
+    }
+   ],
+   "also_as": []
   },
   {
    "original_name": "2026-11-22_001125_30883.jpg",
@@ -4117,9 +4730,10 @@
    "team_reviewer": "claude",
    "team_exclude_reason": "شعار جهة تجارية (دارنا للحلويات) على الأكياس والعلب",
    "status": "مستبعد",
-   "exclude_reason": "شعار جهة أو علامة تجارية ظاهرة",
+   "exclude_reason": "شعار جهة أو علامة تجارية ظاهرة؛ قيمة ضعيفة: فوضى أو جودة أو زاوية غير مناسبة",
    "exclude_codes": [
-    "L"
+    "L",
+    "V"
    ],
    "new_name": ""
   },
@@ -4412,9 +5026,10 @@
    "team_reviewer": "claude",
    "team_exclude_reason": "كوب ورقي في يد ضيف (خطأ تقديم في لقطة فاخرة) وأيدٍ تمسك الأكواب",
    "status": "مستبعد",
-   "exclude_reason": "شعار جهة أو علامة تجارية ظاهرة",
+   "exclude_reason": "شعار جهة أو علامة تجارية ظاهرة؛ أكواب ورقية أو مخالفة آداب التقديم",
    "exclude_codes": [
-    "L"
+    "L",
+    "C"
    ],
    "new_name": ""
   },
@@ -6526,10 +7141,11 @@
    "team_reviewer": "claude",
    "team_exclude_reason": "علم المملكة وشعار جهة (أجدان)",
    "status": "مستبعد",
-   "exclude_reason": "شعار جهة أو علامة تجارية ظاهرة؛ علم المملكة أو شعار الدولة أو صور قيادة",
+   "exclude_reason": "شعار جهة أو علامة تجارية ظاهرة؛ علم المملكة أو شعار الدولة أو صور قيادة؛ أكواب ورقية أو مخالفة آداب التقديم",
    "exclude_codes": [
     "L",
-    "G"
+    "G",
+    "C"
    ],
    "new_name": ""
   },
@@ -6543,10 +7159,11 @@
    "team_reviewer": "claude",
    "team_exclude_reason": "شعار جهة (سيل SAIL)",
    "status": "مستبعد",
-   "exclude_reason": "شعار جهة أو علامة تجارية ظاهرة؛ نص أو ملصقات مضافة فوق الصورة",
+   "exclude_reason": "شعار جهة أو علامة تجارية ظاهرة؛ نص أو ملصقات مضافة فوق الصورة؛ وجوه واضحة أو مغطاة بدوائر/إيموجي",
    "exclude_codes": [
     "L",
-    "T"
+    "T",
+    "F"
    ],
    "new_name": ""
   },
@@ -6560,10 +7177,11 @@
    "team_reviewer": "claude",
    "team_exclude_reason": "علم المملكة وشعار جهة (سامي للإلكترونيات المتقدمة)",
    "status": "مستبعد",
-   "exclude_reason": "شعار جهة أو علامة تجارية ظاهرة؛ علم المملكة أو شعار الدولة أو صور قيادة",
+   "exclude_reason": "شعار جهة أو علامة تجارية ظاهرة؛ علم المملكة أو شعار الدولة أو صور قيادة؛ وجوه واضحة أو مغطاة بدوائر/إيموجي",
    "exclude_codes": [
     "L",
-    "G"
+    "G",
+    "F"
    ],
    "new_name": ""
   },
@@ -6644,10 +7262,11 @@
    "team_reviewer": "brand",
    "team_exclude_reason": "شعارات جهات متعددة على جدار الجناح؛ نساء في الخلفية",
    "status": "مستبعد",
-   "exclude_reason": "شعار جهة أو علامة تجارية ظاهرة؛ نص أو ملصقات مضافة فوق الصورة",
+   "exclude_reason": "شعار جهة أو علامة تجارية ظاهرة؛ نص أو ملصقات مضافة فوق الصورة؛ وجوه واضحة أو مغطاة بدوائر/إيموجي",
    "exclude_codes": [
     "L",
-    "T"
+    "T",
+    "F"
    ],
    "new_name": ""
   },
@@ -6785,10 +7404,11 @@
    "team_reviewer": "brand",
    "team_exclude_reason": "شعار جهة كبير على الطاولة",
    "status": "مستبعد",
-   "exclude_reason": "شعار جهة أو علامة تجارية ظاهرة؛ نص أو ملصقات مضافة فوق الصورة",
+   "exclude_reason": "شعار جهة أو علامة تجارية ظاهرة؛ نص أو ملصقات مضافة فوق الصورة؛ وجوه واضحة أو مغطاة بدوائر/إيموجي",
    "exclude_codes": [
     "L",
-    "T"
+    "T",
+    "F"
    ],
    "new_name": ""
   },
@@ -7087,9 +7707,11 @@
    "team_reviewer": "brand",
    "team_exclude_reason": "الرقم القديم وعبارة «أبو سعد للضيافة السعودية» مكتوبة على الصورة؛ شعار جهة",
    "status": "مستبعد",
-   "exclude_reason": "الاسم القديم أو الرقم القديم المحظور",
+   "exclude_reason": "الاسم القديم أو الرقم القديم المحظور؛ وجوه واضحة أو مغطاة بدوائر/إيموجي؛ شعار جهة أو علامة تجارية ظاهرة",
    "exclude_codes": [
-    "O"
+    "O",
+    "F",
+    "L"
    ],
    "new_name": ""
   },
@@ -7129,9 +7751,12 @@
    "team_reviewer": "brand",
    "team_exclude_reason": "الرقم القديم وعبارة «أبو سعد للضيافة»؛ شعار جهة حكومية",
    "status": "مستبعد",
-   "exclude_reason": "الاسم القديم أو الرقم القديم المحظور",
+   "exclude_reason": "الاسم القديم أو الرقم القديم المحظور؛ وجوه واضحة أو مغطاة بدوائر/إيموجي؛ شعار جهة أو علامة تجارية ظاهرة؛ أكواب ورقية أو مخالفة آداب التقديم",
    "exclude_codes": [
-    "O"
+    "O",
+    "F",
+    "L",
+    "C"
    ],
    "new_name": ""
   },
@@ -8098,10 +8723,11 @@
    "team_reviewer": "brand",
    "team_exclude_reason": "اسم قاعة ظاهر ولوحة فيها صور شخصيات عامة/مسؤولين",
    "status": "مستبعد",
-   "exclude_reason": "شعار جهة أو علامة تجارية ظاهرة؛ علم المملكة أو شعار الدولة أو صور قيادة",
+   "exclude_reason": "شعار جهة أو علامة تجارية ظاهرة؛ علم المملكة أو شعار الدولة أو صور قيادة؛ مكرر أو شبه مكرر (أُبقيت أفضل لقطة)",
    "exclude_codes": [
     "L",
-    "G"
+    "G",
+    "D"
    ],
    "new_name": ""
   },
@@ -8478,6 +9104,174 @@
     "D"
    ],
    "new_name": ""
+  },
+  {
+   "original_name": "2026-11-22_000142_30754.jpg",
+   "sha256": "306acfaa4580281f33dbcfd2f7d3c6a5850fe4603580e76411c3418c438dd846",
+   "src_width": 1280,
+   "src_height": 720,
+   "src_bytes": 199975,
+   "team_decision": "",
+   "team_reviewer": "",
+   "team_exclude_reason": "",
+   "derived_from": "hospitality-team-daqla-wedding-hall",
+   "status": "يحتاج إذن العميل/أصحاب الوجوه",
+   "exclude_reason": "",
+   "new_name": "og-home",
+   "category": "og",
+   "site_slot": "og.jpg (صورة المشاركة 1200×630)",
+   "slot_type": "og",
+   "title_ar": "طاقم الضيافة بالدقلة في قاعة مناسبات",
+   "alt_ar": "عشرة من طاقم الضيافة بالدقلة السوداء المطرّزة يحملون الدلال في قاعة مناسبات",
+   "alt_en": "Ten hospitality staff in embroidered black daqla robes hold dallahs in an event hall",
+   "description_ar": "لقطة واسعة لعشرة من الطاقم الرجالي بالدقلة الشعبية السوداء والشماغ والكمامات، يحمل كل منهم دلّة، أمام قوس مبطّن مضاء في قاعة مناسبات بكنب ذهبي وأزرق وطاولة ورد أبيض. — مقصوصة من صورة تحتاج إذن الطاقم للوجوه — لا تُنشر قبل الإذن.",
+   "keywords": [
+    "طاقم ضيافة",
+    "قهوجيين",
+    "الدقلة الشعبية",
+    "قاعة مناسبات",
+    "زواج"
+   ],
+   "faces": "رجال (بكمامات)",
+   "logos": "علم وشعار الدولة في الخلفية — أزيلا بالذكاء الاصطناعي",
+   "logo_handling": "معدّل بالذكاء الاصطناعي (المنطقة فقط)",
+   "precrop_fraction_ltrb": "",
+   "slot_crop_px": "0,24,1280,696",
+   "slot_target": "1200x630",
+   "master_file": "masters/og/og-home.jpg",
+   "master_width": 1200,
+   "master_height": 630,
+   "master_bytes": 282329,
+   "slot_coverage_note": "",
+   "web_files": [
+    {
+     "file": "web/og/og-home-1200.jpg",
+     "width": 1200,
+     "bytes": 198900,
+     "quality": "87",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/og/og-home-1200.webp",
+     "width": 1200,
+     "bytes": 165334,
+     "quality": "88",
+     "within_budget": "yes"
+    }
+   ],
+   "also_as": []
+  },
+  {
+   "original_name": "2026-11-22_001125_30874.jpg",
+   "sha256": "63c1685bd5a5465ba3229f7e9539325783ba5e01fff08586064700f45640f924",
+   "src_width": 1280,
+   "src_height": 756,
+   "src_bytes": 245737,
+   "team_decision": "",
+   "team_reviewer": "",
+   "team_exclude_reason": "",
+   "derived_from": "golden-hospitality-corner-front",
+   "status": "جاهز",
+   "exclude_reason": "",
+   "new_name": "og-hospitality-corner",
+   "category": "og",
+   "site_slot": "og.jpg (صورة المشاركة 1200×630)",
+   "slot_type": "og",
+   "title_ar": "ركن الضيافة الذهبي من الأمام",
+   "alt_ar": "ركن ضيافة ذهبي مضاء عليه دلال وأباريق شاي وأطباق تمر وحلا بين نخلتين من التمر",
+   "alt_en": "Illuminated golden hospitality corner with dallahs, teapots, dates and sweets between two date-palm stands",
+   "description_ar": "واجهة كاملة لركن ضيافة ذهبي بواجهة مخرّمة مضاءة: رفوف دلال ومباخر، وعلى السطح أباريق زجاجية ودلال وأطباق تمر وحلا، وعلى الجانبين مجسّما نخلة من التمر. — مقصوصة من صورة جاهزة.",
+   "keywords": [
+    "ركن ضيافة",
+    "ركن قهوة وشاي",
+    "دلال",
+    "تمر وحلا",
+    "ضيافة فاخرة"
+   ],
+   "faces": "لا",
+   "logos": "لوحة الاسم القديم وشعار الدولة — أزيلا بالذكاء الاصطناعي",
+   "logo_handling": "معدّل بالذكاء الاصطناعي (المنطقة فقط)",
+   "precrop_fraction_ltrb": "",
+   "slot_crop_px": "0,42,1280,714",
+   "slot_target": "1200x630",
+   "master_file": "masters/og/og-hospitality-corner.jpg",
+   "master_width": 1200,
+   "master_height": 630,
+   "master_bytes": 343149,
+   "slot_coverage_note": "",
+   "web_files": [
+    {
+     "file": "web/og/og-hospitality-corner-1200.jpg",
+     "width": 1200,
+     "bytes": 200782,
+     "quality": "80",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/og/og-hospitality-corner-1200.webp",
+     "width": 1200,
+     "bytes": 202636,
+     "quality": "86",
+     "within_budget": "yes"
+    }
+   ],
+   "also_as": []
+  },
+  {
+   "original_name": "2026-11-22_001017_30804.jpg",
+   "sha256": "94dc94940381af05dc24f3eb8d205ca2c296ffd3c63f7deb7eb733f0fce72751",
+   "src_width": 1280,
+   "src_height": 625,
+   "src_bytes": 124405,
+   "team_decision": "",
+   "team_reviewer": "",
+   "team_exclude_reason": "",
+   "derived_from": "six-teapots-tea-station-daqla-team",
+   "status": "جاهز",
+   "exclude_reason": "",
+   "new_name": "tea-station-six-teapots-og",
+   "category": "og",
+   "site_slot": "og.jpg (صورة المشاركة 1200×630)",
+   "slot_type": "og",
+   "title_ar": "محطة أباريق الشاي والأعشاب",
+   "alt_ar": "ستة أباريق زجاجية بمشروبات ساخنة متنوعة على قواعد بيضاء مخطوطة أمام طاقم بالدقلة",
+   "alt_en": "Six glass teapots of assorted hot drinks on calligraphy stands in front of staff in daqla robes",
+   "description_ar": "طاولة بمفرش أبيض عليها ستة أباريق زجاجية (شاي حليب، أعشاب، نعناع، كركديه أحمر، شاي) على قواعد بيضاء مكتوب عليها عبارات ترحيب بالخط العربي، وخلفها ثلاثة من الطاقم بالدقلة والشماغ بلا وجوه. — مقصوصة من صورة جاهزة.",
+   "keywords": [
+    "أباريق شاي",
+    "مشروبات ساخنة",
+    "كركديه",
+    "شاي أعشاب",
+    "ركن ضيافة"
+   ],
+   "faces": "لا",
+   "logos": "لا (أكواب ورقية صغيرة في الخلفية)",
+   "logo_handling": "لا شيء",
+   "precrop_fraction_ltrb": "",
+   "slot_crop_px": "45,0,1235,625",
+   "slot_target": "1200x630",
+   "master_file": "masters/og/tea-station-six-teapots-og.jpg",
+   "master_width": 1190,
+   "master_height": 625,
+   "master_bytes": 217104,
+   "slot_coverage_note": "source too small for slot: master 1190x625 = 99% of 1200x630 (no upscaling)",
+   "web_files": [
+    {
+     "file": "web/og/tea-station-six-teapots-og-1190.jpg",
+     "width": 1190,
+     "bytes": 168408,
+     "quality": "90",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/og/tea-station-six-teapots-og-1190.webp",
+     "width": 1190,
+     "bytes": 120984,
+     "quality": "88",
+     "within_budget": "yes"
+    }
+   ],
+   "also_as": []
   }
  ],
  "videos": [
