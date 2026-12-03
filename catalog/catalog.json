@@ -3136,7 +3136,7 @@
    "section_ar": "المشروبات",
    "group_id": "drinks-P",
    "group_shape": "طولي 3:4",
-   "group_common_width": 600,
+   "group_common_width": 660,
    "title_ar": "أباريق المشروبات على قواعد مخطوطة",
    "alt_ar": "ستة أباريق زجاجية بمشروبات ساخنة على قواعد بيضاء مخطوطة وخلفها صبّاب بالدقلة",
    "alt_en": "Six glass teapots of hot drinks on white calligraphy stands with a server in a daqla robe behind",
@@ -3153,55 +3153,76 @@
    "ai_enhanced": "لا",
    "overlay_removed": "لا",
    "crop_fraction_ltrb": "rotated",
-   "tilt_corrected_deg": 13.0,
+   "tilt_corrected_deg": 5.0,
    "enhance_strength": 1.0,
    "src_width": 779,
    "src_height": 1280,
    "src_bytes": 153957,
    "master_file": "masters/drinks/six-teapots-calligraphy-stands-server.jpg",
-   "master_width": 600,
-   "master_height": 800,
-   "master_bytes": 153488,
+   "master_width": 690,
+   "master_height": 920,
+   "master_bytes": 201107,
    "web_files": [
     {
      "file": "web/drinks/six-teapots-calligraphy-stands-server-480.avif",
      "width": 480,
-     "bytes": 29014,
-     "quality": "53",
+     "bytes": 28476,
+     "quality": "51",
      "within_budget": "yes"
     },
     {
      "file": "web/drinks/six-teapots-calligraphy-stands-server-480.webp",
      "width": 480,
-     "bytes": 30308,
+     "bytes": 30790,
      "quality": "45",
-     "within_budget": "yes"
+     "within_budget": "NO"
     },
     {
      "file": "web/drinks/six-teapots-calligraphy-stands-server-480.jpg",
      "width": 480,
-     "bytes": 45510,
-     "quality": "62",
+     "bytes": 45254,
+     "quality": "59",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/six-teapots-calligraphy-stands-server-600.avif",
-     "width": 600,
-     "bytes": 73402,
+     "file": "web/drinks/six-teapots-calligraphy-stands-server-660.avif",
+     "width": 660,
+     "bytes": 82918,
      "quality": "72",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/six-teapots-calligraphy-stands-server-600.webp",
-     "width": 600,
-     "bytes": 89930,
+     "file": "web/drinks/six-teapots-calligraphy-stands-server-660.webp",
+     "width": 660,
+     "bytes": 103176,
      "quality": "88",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/six-teapots-calligraphy-stands-server-600.jpg",
-     "width": 600,
-     "bytes": 121920,
+     "file": "web/drinks/six-teapots-calligraphy-stands-server-660.jpg",
+     "width": 660,
+     "bytes": 143820,
+     "quality": "90",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/drinks/six-teapots-calligraphy-stands-server-690.avif",
+     "width": 690,
+     "bytes": 91014,
+     "quality": "72",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/drinks/six-teapots-calligraphy-stands-server-690.webp",
+     "width": 690,
+     "bytes": 113682,
+     "quality": "88",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/drinks/six-teapots-calligraphy-stands-server-690.jpg",
+     "width": 690,
+     "bytes": 157271,
      "quality": "90",
      "within_budget": "yes"
     }
@@ -4366,76 +4387,97 @@
    "ai_enhanced": "لا",
    "overlay_removed": "لا",
    "crop_fraction_ltrb": "rotated",
-   "tilt_corrected_deg": 10.0,
+   "tilt_corrected_deg": 6.0,
    "enhance_strength": 0.25,
    "src_width": 902,
    "src_height": 1280,
    "src_bytes": 165914,
    "master_file": "masters/staff-men/daqla-server-pouring-tea-glass-teapot-steam.jpg",
-   "master_width": 732,
-   "master_height": 976,
-   "master_bytes": 195243,
+   "master_width": 786,
+   "master_height": 1048,
+   "master_bytes": 217368,
    "web_files": [
     {
      "file": "web/staff-men/daqla-server-pouring-tea-glass-teapot-steam-480.avif",
      "width": 480,
-     "bytes": 29029,
+     "bytes": 28835,
      "quality": "54",
      "within_budget": "yes"
     },
     {
      "file": "web/staff-men/daqla-server-pouring-tea-glass-teapot-steam-480.webp",
      "width": 480,
-     "bytes": 29088,
-     "quality": "47",
+     "bytes": 29210,
+     "quality": "48",
      "within_budget": "yes"
     },
     {
      "file": "web/staff-men/daqla-server-pouring-tea-glass-teapot-steam-480.jpg",
      "width": 480,
-     "bytes": 45516,
+     "bytes": 45191,
      "quality": "66",
      "within_budget": "yes"
     },
     {
      "file": "web/staff-men/daqla-server-pouring-tea-glass-teapot-steam-672.avif",
      "width": 672,
-     "bytes": 76031,
+     "bytes": 74902,
      "quality": "72",
      "within_budget": "yes"
     },
     {
      "file": "web/staff-men/daqla-server-pouring-tea-glass-teapot-steam-672.webp",
      "width": 672,
-     "bytes": 94582,
+     "bytes": 94390,
      "quality": "88",
      "within_budget": "yes"
     },
     {
      "file": "web/staff-men/daqla-server-pouring-tea-glass-teapot-steam-672.jpg",
      "width": 672,
-     "bytes": 131426,
+     "bytes": 131412,
      "quality": "90",
      "within_budget": "yes"
     },
     {
-     "file": "web/staff-men/daqla-server-pouring-tea-glass-teapot-steam-732.avif",
-     "width": 732,
-     "bytes": 87047,
+     "file": "web/staff-men/daqla-server-pouring-tea-glass-teapot-steam-768.avif",
+     "width": 768,
+     "bytes": 89966,
      "quality": "72",
      "within_budget": "yes"
     },
     {
-     "file": "web/staff-men/daqla-server-pouring-tea-glass-teapot-steam-732.webp",
-     "width": 732,
-     "bytes": 109268,
+     "file": "web/staff-men/daqla-server-pouring-tea-glass-teapot-steam-768.webp",
+     "width": 768,
+     "bytes": 114418,
      "quality": "88",
      "within_budget": "yes"
     },
     {
-     "file": "web/staff-men/daqla-server-pouring-tea-glass-teapot-steam-732.jpg",
-     "width": 732,
-     "bytes": 151506,
+     "file": "web/staff-men/daqla-server-pouring-tea-glass-teapot-steam-768.jpg",
+     "width": 768,
+     "bytes": 159959,
+     "quality": "90",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/staff-men/daqla-server-pouring-tea-glass-teapot-steam-786.avif",
+     "width": 786,
+     "bytes": 96009,
+     "quality": "72",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/staff-men/daqla-server-pouring-tea-glass-teapot-steam-786.webp",
+     "width": 786,
+     "bytes": 120958,
+     "quality": "88",
+     "within_budget": "yes"
+    },
+    {
+     "file": "web/staff-men/daqla-server-pouring-tea-glass-teapot-steam-786.jpg",
+     "width": 786,
+     "bytes": 168497,
      "quality": "90",
      "within_budget": "yes"
     }
@@ -6784,7 +6826,7 @@
    "section_ar": "المشروبات",
    "group_id": "drinks-P",
    "group_shape": "طولي 3:4",
-   "group_common_width": 600,
+   "group_common_width": 660,
    "title_ar": "صف الأباريق الملوّنة",
    "alt_ar": "أباريق زجاجية بمشروبات متعددة الألوان مصطفة على قواعد سوداء فوق طاولة بيضاء",
    "alt_en": "Glass teapots with multicoloured drinks lined up on black stands on a white table",
@@ -6838,23 +6880,23 @@
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/colored-teapots-row-black-stands-server-600.avif",
-     "width": 600,
-     "bytes": 59477,
+     "file": "web/drinks/colored-teapots-row-black-stands-server-660.avif",
+     "width": 660,
+     "bytes": 68464,
      "quality": "72",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/colored-teapots-row-black-stands-server-600.webp",
-     "width": 600,
-     "bytes": 74042,
+     "file": "web/drinks/colored-teapots-row-black-stands-server-660.webp",
+     "width": 660,
+     "bytes": 85184,
      "quality": "88",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/colored-teapots-row-black-stands-server-600.jpg",
-     "width": 600,
-     "bytes": 109101,
+     "file": "web/drinks/colored-teapots-row-black-stands-server-660.jpg",
+     "width": 660,
+     "bytes": 125628,
      "quality": "90",
      "within_budget": "yes"
     },
@@ -10388,7 +10430,7 @@
    "section_ar": "المشروبات",
    "group_id": "drinks-P",
    "group_shape": "طولي 3:4",
-   "group_common_width": 600,
+   "group_common_width": 660,
    "title_ar": "ركن الأباريق الذهبي",
    "alt_ar": "يد تمسك كوباً بجانب أباريق زجاجية بمشروبات ملوّنة على قواعد ذهبية مخرّمة",
    "alt_en": "A hand holds a cup beside glass teapots of colourful drinks on gold lattice stands",
@@ -10418,68 +10460,47 @@
    "master_file": "masters/drinks/glass-teapots-gold-stands-hand-holding-cup.jpg",
    "master_width": 660,
    "master_height": 880,
-   "master_bytes": 271346,
+   "master_bytes": 270869,
    "web_files": [
     {
      "file": "web/drinks/glass-teapots-gold-stands-hand-holding-cup-480.avif",
      "width": 480,
-     "bytes": 28451,
+     "bytes": 28522,
      "quality": "39",
      "within_budget": "yes"
     },
     {
      "file": "web/drinks/glass-teapots-gold-stands-hand-holding-cup-480.webp",
      "width": 480,
-     "bytes": 51718,
+     "bytes": 52000,
      "quality": "45",
      "within_budget": "NO"
     },
     {
      "file": "web/drinks/glass-teapots-gold-stands-hand-holding-cup-480.jpg",
      "width": 480,
-     "bytes": 59435,
+     "bytes": 59610,
      "quality": "50",
      "within_budget": "NO"
     },
     {
-     "file": "web/drinks/glass-teapots-gold-stands-hand-holding-cup-600.avif",
-     "width": 600,
-     "bytes": 109277,
-     "quality": "72",
-     "within_budget": "yes"
-    },
-    {
-     "file": "web/drinks/glass-teapots-gold-stands-hand-holding-cup-600.webp",
-     "width": 600,
-     "bytes": 147978,
-     "quality": "88",
-     "within_budget": "yes"
-    },
-    {
-     "file": "web/drinks/glass-teapots-gold-stands-hand-holding-cup-600.jpg",
-     "width": 600,
-     "bytes": 175897,
-     "quality": "90",
-     "within_budget": "yes"
-    },
-    {
      "file": "web/drinks/glass-teapots-gold-stands-hand-holding-cup-660.avif",
      "width": 660,
-     "bytes": 128108,
+     "bytes": 128693,
      "quality": "72",
      "within_budget": "yes"
     },
     {
      "file": "web/drinks/glass-teapots-gold-stands-hand-holding-cup-660.webp",
      "width": 660,
-     "bytes": 175026,
+     "bytes": 175644,
      "quality": "88",
      "within_budget": "yes"
     },
     {
      "file": "web/drinks/glass-teapots-gold-stands-hand-holding-cup-660.jpg",
      "width": 660,
-     "bytes": 196049,
+     "bytes": 196752,
      "quality": "89",
      "within_budget": "yes"
     }
@@ -10503,7 +10524,7 @@
    "section_ar": "المشروبات",
    "group_id": "drinks-P",
    "group_shape": "طولي 3:4",
-   "group_common_width": 600,
+   "group_common_width": 660,
    "title_ar": "أباريق ملوّنة على قواعد ذهبية",
    "alt_ar": "صف أباريق زجاجية بمشروبات ملوّنة على قواعد ذهبية مخرّمة فوق مفرش مطرّز",
    "alt_en": "A row of glass teapots with colourful drinks on gold lattice stands over an embroidered runner",
@@ -10532,90 +10553,90 @@
    "master_file": "masters/drinks/colored-teapots-gold-stands-row.jpg",
    "master_width": 960,
    "master_height": 1280,
-   "master_bytes": 494315,
+   "master_bytes": 497418,
    "web_files": [
     {
      "file": "web/drinks/colored-teapots-gold-stands-row-480.avif",
      "width": 480,
-     "bytes": 28205,
+     "bytes": 28197,
      "quality": "38",
      "within_budget": "yes"
     },
     {
      "file": "web/drinks/colored-teapots-gold-stands-row-480.webp",
      "width": 480,
-     "bytes": 51638,
+     "bytes": 52000,
      "quality": "45",
      "within_budget": "NO"
     },
     {
      "file": "web/drinks/colored-teapots-gold-stands-row-480.jpg",
      "width": 480,
-     "bytes": 58575,
+     "bytes": 58921,
      "quality": "50",
      "within_budget": "NO"
     },
     {
-     "file": "web/drinks/colored-teapots-gold-stands-row-600.avif",
-     "width": 600,
-     "bytes": 114509,
+     "file": "web/drinks/colored-teapots-gold-stands-row-660.avif",
+     "width": 660,
+     "bytes": 132958,
      "quality": "72",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/colored-teapots-gold-stands-row-600.webp",
-     "width": 600,
-     "bytes": 145210,
+     "file": "web/drinks/colored-teapots-gold-stands-row-660.webp",
+     "width": 660,
+     "bytes": 169854,
      "quality": "88",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/colored-teapots-gold-stands-row-600.jpg",
-     "width": 600,
-     "bytes": 181156,
-     "quality": "90",
+     "file": "web/drinks/colored-teapots-gold-stands-row-660.jpg",
+     "width": 660,
+     "bytes": 203245,
+     "quality": "89",
      "within_budget": "yes"
     },
     {
      "file": "web/drinks/colored-teapots-gold-stands-row-768.avif",
      "width": 768,
-     "bytes": 164702,
+     "bytes": 165676,
      "quality": "72",
      "within_budget": "yes"
     },
     {
      "file": "web/drinks/colored-teapots-gold-stands-row-768.webp",
      "width": 768,
-     "bytes": 198198,
+     "bytes": 199514,
      "quality": "86",
      "within_budget": "yes"
     },
     {
      "file": "web/drinks/colored-teapots-gold-stands-row-768.jpg",
      "width": 768,
-     "bytes": 202268,
+     "bytes": 203272,
      "quality": "81",
      "within_budget": "yes"
     },
     {
      "file": "web/drinks/colored-teapots-gold-stands-row-960.avif",
      "width": 960,
-     "bytes": 188583,
+     "bytes": 190129,
      "quality": "66",
      "within_budget": "yes"
     },
     {
      "file": "web/drinks/colored-teapots-gold-stands-row-960.webp",
      "width": 960,
-     "bytes": 199006,
+     "bytes": 200628,
      "quality": "76",
      "within_budget": "yes"
     },
     {
      "file": "web/drinks/colored-teapots-gold-stands-row-960.jpg",
      "width": 960,
-     "bytes": 203763,
-     "quality": "61",
+     "bytes": 201731,
+     "quality": "60",
      "within_budget": "yes"
     }
    ],
@@ -10638,7 +10659,7 @@
    "section_ar": "المشروبات",
    "group_id": "drinks-P",
    "group_shape": "طولي 3:4",
-   "group_common_width": 600,
+   "group_common_width": 660,
    "title_ar": "أباريق المشروبات الساخنة",
    "alt_ar": "صف أباريق زجاجية بمقابض وقواعد ذهبية فيها شاي حليب ومشروبات صفراء وداكنة على سطح أبيض",
    "alt_en": "A row of glass teapots with gold handles and stands holding milk tea and yellow and dark drinks on a white counter",
@@ -10656,118 +10677,118 @@
    "overlay_removed": "لا",
    "crop_fraction_ltrb": "rotated",
    "tilt_corrected_deg": -4.0,
-   "enhance_strength": 1.0,
+   "enhance_strength": 0.75,
    "src_width": 1033,
    "src_height": 1280,
    "src_bytes": 163867,
    "master_file": "masters/drinks/milk-tea-glass-teapots-gold-stands-white-counter.jpg",
    "master_width": 1536,
    "master_height": 2048,
-   "master_bytes": 644763,
+   "master_bytes": 625565,
    "web_files": [
     {
      "file": "web/drinks/milk-tea-glass-teapots-gold-stands-white-counter-480.avif",
      "width": 480,
-     "bytes": 28800,
+     "bytes": 28627,
      "quality": "49",
      "within_budget": "yes"
     },
     {
      "file": "web/drinks/milk-tea-glass-teapots-gold-stands-white-counter-480.webp",
      "width": 480,
-     "bytes": 32852,
+     "bytes": 32622,
      "quality": "45",
      "within_budget": "NO"
     },
     {
      "file": "web/drinks/milk-tea-glass-teapots-gold-stands-white-counter-480.jpg",
      "width": 480,
-     "bytes": 45128,
-     "quality": "55",
+     "bytes": 45422,
+     "quality": "56",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/milk-tea-glass-teapots-gold-stands-white-counter-600.avif",
-     "width": 600,
-     "bytes": 67784,
+     "file": "web/drinks/milk-tea-glass-teapots-gold-stands-white-counter-660.avif",
+     "width": 660,
+     "bytes": 75656,
      "quality": "72",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/milk-tea-glass-teapots-gold-stands-white-counter-600.webp",
-     "width": 600,
-     "bytes": 88038,
+     "file": "web/drinks/milk-tea-glass-teapots-gold-stands-white-counter-660.webp",
+     "width": 660,
+     "bytes": 97648,
      "quality": "88",
      "within_budget": "yes"
     },
     {
-     "file": "web/drinks/milk-tea-glass-teapots-gold-stands-white-counter-600.jpg",
-     "width": 600,
-     "bytes": 121112,
+     "file": "web/drinks/milk-tea-glass-teapots-gold-stands-white-counter-660.jpg",
+     "width": 660,
+     "bytes": 137978,
      "quality": "90",
      "within_budget": "yes"
     },
     {
      "file": "web/drinks/milk-tea-glass-teapots-gold-stands-white-counter-768.avif",
      "width": 768,
-     "bytes": 90673,
+     "bytes": 89667,
      "quality": "72",
      "within_budget": "yes"
     },
     {
      "file": "web/drinks/milk-tea-glass-teapots-gold-stands-white-counter-768.webp",
      "width": 768,
-     "bytes": 119230,
+     "bytes": 117524,
      "quality": "88",
      "within_budget": "yes"
     },
     {
      "file": "web/drinks/milk-tea-glass-teapots-gold-stands-white-counter-768.jpg",
      "width": 768,
-     "bytes": 171425,
+     "bytes": 169688,
      "quality": "90",
      "within_budget": "yes"
     },
     {
      "file": "web/drinks/milk-tea-glass-teapots-gold-stands-white-counter-1080.avif",
      "width": 1080,
-     "bytes": 132820,
+     "bytes": 131173,
      "quality": "72",
      "within_budget": "yes"
     },
     {
      "file": "web/drinks/milk-tea-glass-teapots-gold-stands-white-counter-1080.webp",
      "width": 1080,
-     "bytes": 174928,
+     "bytes": 171814,
      "quality": "88",
      "within_budget": "yes"
     },
     {
      "file": "web/drinks/milk-tea-glass-teapots-gold-stands-white-counter-1080.jpg",
      "width": 1080,
-     "bytes": 203630,
+     "bytes": 201332,
      "quality": "81",
      "within_budget": "yes"
     },
     {
      "file": "web/drinks/milk-tea-glass-teapots-gold-stands-white-counter-1280.avif",
      "width": 1280,
-     "bytes": 160767,
+     "bytes": 158251,
      "quality": "72",
      "within_budget": "yes"
     },
     {
      "file": "web/drinks/milk-tea-glass-teapots-gold-stands-white-counter-1280.webp",
      "width": 1280,
-     "bytes": 199506,
+     "bytes": 195790,
      "quality": "87",
      "within_budget": "yes"
     },
     {
      "file": "web/drinks/milk-tea-glass-teapots-gold-stands-white-counter-1280.jpg",
      "width": 1280,
-     "bytes": 200878,
-     "quality": "69",
+     "bytes": 202107,
+     "quality": "70",
      "within_budget": "yes"
     }
    ],

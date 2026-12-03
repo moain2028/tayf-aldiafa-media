@@ -16,20 +16,21 @@
 | كتابة مضافة فوق الصورة أزيلت | 6 صور (التفصيل والإفصاح في `REMAINING.md` §2-د) |
 | محسّنة الدقة بالذكاء الاصطناعي | 29 صورة، كلها بلا أي شخص |
 | مقاطع فيديو مختارة | 17 من 36 |
-| ملفات ويب | 1620 (AVIF + WebP + JPEG) |
+| ملفات ويب | 1623 (AVIF + WebP + JPEG) |
 | شعارات شركاء رسمية | 24 موحّدة من 27 جهة (`partners/`) |
 | مراجعات الفريق للبطاقات | 151 تعديلاً: 117 طُبّق · 24 طُبّق معدّلاً · 10 رُفض (`docs/team-card-reviews/applied.csv`) |
 
 ## الهيكل
 ```
 README.md
-catalog/   catalog.json · catalog.csv · catalog.md (عربي) · report.csv (كل ملف ناتج بحجمه وجودته) · ai-edits/ (نواتج الذكاء الاصطناعي الخام للمراجعة)
+catalog/   catalog.json · catalog.csv · catalog.md (عربي) · report.csv (كل ملف ناتج بحجمه وجودته) · overlay-edits/ (نواتج إزالة الكتابة المضافة الخام)
+partners/  شعارات شركاء النجاح الرسمية ومصادرها
 originals/ photos/ + video/ كما وصلت من تيليجرام بأسمائها الأصلية + SHA256SUMS   ← لا تُعدَّل أبداً
 masters/<الفئة>/<الاسم>.jpg      ماستر JPEG جودة 92 بنسبة الخانة، بلا ختم ← هذا الذي يدخل site/src/assets/photos
-web/<الفئة>/<الاسم>-<العرض>.{avif,webp,jpg}   نسخ جاهزة بعروض 480/768/1080/1280 (بلا تكبير)، بلا ختم
+web/<الفئة>/<الاسم>-<العرض>.{avif,webp,jpg}   نسخ جاهزة بعروض 480/768/1080/1280 + العرض المشترك لمجموعة العرض (بلا تكبير)، بلا ختم
 video/web/*.mp4 + *.webm   مقاطع 4–7 ثوانٍ بلا صوت · video/posters/*.jpg
-docs/      plan-v3 · guidelines (الأصول السعودية) · decisions (سجل القرارات) · methodology (كيف تعيد العمل) · research/ · team-cards/ · team-triage-differences
-tools/     tayf_images.py · prepare.py · build_catalog.py · inputs/ (كل مدخلات هذا التشغيل)
+docs/      previews/ (معاينة كل قسم) · team-card-reviews/ · plan-v3 · guidelines (الأصول السعودية) · decisions (سجل القرارات) · methodology (كيف تعيد العمل) · research/ · team-cards/ · team-triage-differences
+tools/     tayf_images.py · build_v4.py · rot.py · classic_overlay.py · apply_reviews.py · build_catalog_v4.py · v4/ (قرارات كل صورة) · prepare.py · build_catalog.py · inputs/ (كل مدخلات هذا التشغيل)
 ```
 
 ## قواعد التسمية

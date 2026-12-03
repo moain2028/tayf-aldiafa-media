@@ -78,6 +78,15 @@ python3 tools/tayf_images.py video <ملف> --name <اسم> --category web --out
 - [ ] المستودع خاص.
 
 ## ما لم يُنفَّذ / حدود هذا التشغيل
-- لم تُعدَّل الميلان (straighten) آلياً؛ اللقطات المائلة بوضوح استُبعدت بدل تدويرها.
+- الميل (المراجعة 5): يُصحَّح بعمود `rot` في `tools/v4/boxes.txt` (درجات) عبر `tools/rot.py`؛ الزاوية تُحدَّد بالعين على شبكة، والتدوير يُلغى إذا قطع رأساً أو شعاراً.
 - لم تُختبر الصور داخل الموقع نفسه (لم توضع في `site/src/assets`).
 - AVIF لا يحمل IPTC؛ يحمل XMP فقط (تحقق منه بـ exiftool).
+
+## مسار المراجعة 5 (الحالي) — إعادة التشغيل من الصفر
+```
+python3 tools/apply_reviews.py <run> docs/team-card-reviews docs/team-card-reviews   # بطاقات الفريق → tools/v4/cards.json
+python3 tools/build_v4.py <run> originals/photos prepared_v5                          # كتابات مضافة + ميل + قص + تحسين + توحيد المجموعات
+python3 tools/tayf_images.py process tools/v4/manifest.csv --src originals/photos --prepared prepared_v5 --out . --config tools/inputs/owner.json --no-originals
+python3 tools/build_catalog_v4.py <run> . docs/team-cards
+```
+`<run>` مجلد فيه `v4/` (محتوى `tools/v4/`) و`uniq.json` و`scan.json` و`enh/` (نواتج تحسين الدقة) و`ai/` (نواتج إزالة الكتابة: `catalog/overlay-edits/`). كل قرار لكل صورة في `tools/v4/boxes.txt` (الشكل، صندوق الإبقاء، زاوية الميل) و`tools/v4/layout.py` (قائمة تحسين الدقة والكتابات المضافة).
