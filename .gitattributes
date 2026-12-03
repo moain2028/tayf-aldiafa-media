@@ -1,0 +1,3 @@
+originals/video/*.mp4 filter=lfs diff=lfs merge=lfs -text
+video/**/*.mp4 filter=lfs diff=lfs merge=lfs -text
+video/**/*.webm filter=lfs diff=lfs merge=lfs -text
