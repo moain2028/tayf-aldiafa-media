@@ -11,6 +11,7 @@ import numpy as np, cv2
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from prepare import composite_ai
 import classic_overlay as CO
+from rot import rot_crop
 
 SHAPES = {"P": (3, 4), "P45": (4, 5), "P23": (2, 3), "T": (9, 16), "S": (1, 1), "L": (4, 3), "L32": (3, 2), "W": (16, 9), "W2": (2, 1)}
 MAXLONG = 2048
@@ -59,6 +60,19 @@ def finish(img, ai_src):
         blur = cv2.GaussianBlur(img, (0, 0), 1.0); img = cv2.addWeighted(img, 1.35, blur, -0.35, 0)
     return img
 
+def _look(img):
+    hsv = cv2.cvtColor(img, cv2.COLOR_BGR2HSV).astype(np.float32); lab = cv2.cvtColor(img, cv2.COLOR_BGR2LAB).astype(np.float32)
+    return float(hsv[..., 1].mean()) + 1e-3, float(lab[..., 0].std()) + 1e-3, float(lab[..., 0].mean())
+
+def keep_natural(raw, enh):
+    """حارس الواقعية: إن غيّر التحسين تشبّع الصورة أكثر من 10% أو رفع تباينها أكثر من 12% أو حرّك سطوعها أكثر من 12 درجة، يُخفَّف نحو الأصل حتى يدخل الحدود."""
+    s0, c0, l0 = _look(raw)
+    for a in (1.0, 0.75, 0.5, 0.25, 0.0):
+        out = enh if a == 1.0 else cv2.addWeighted(enh, a, raw, 1 - a, 0)
+        s, c, l = _look(out)
+        if abs(s / s0 - 1) <= 0.10 and c / c0 <= 1.12 and abs(l - l0) <= 12: break
+    return out, a
+
 def stats(img):
     lab = cv2.cvtColor(img, cv2.COLOR_BGR2LAB).astype(np.float32)
     return float(np.median(lab[..., 0])), float(lab[..., 2].mean() - 128)   # سطوع وسيط، ميل أصفر/أزرق
@@ -79,10 +93,10 @@ def main(run, src_dir, out_dir):
     boxes = {}
     for line in open(run + "/v4/boxes.txt"):
         if line.startswith("#") or not line.strip(): continue
-        p = line.split(); boxes[p[0]] = (p[1], [float(x) for x in p[2:6]])
+        p = line.split(); boxes[p[0]] = (p[1], [float(x) for x in p[2:6]], float(p[6]) if len(p) > 6 else 0.0)
     groups = json.load(open(run + "/v4/groups.json"))     # id -> group id
     items = {}
-    for key, (shape, box) in sorted(boxes.items()):
+    for key, (shape, box, rot) in sorted(boxes.items()):
         i = int(key); fn = u[i]["file"].split("/")[-1]
         orig = cv2.imread(os.path.join(src_dir, fn)); oh, ow = orig.shape[:2]
         ai_src = i in LY.AI_ENH and os.path.exists(f"{run}/enh/h{key}.png")
@@ -107,14 +121,19 @@ def main(run, src_dir, out_dir):
                 ai_src = False
             else:
                 img = hi
-        h, w = img.shape[:2]
-        x0, y0, cw, ch = crop_window(w, h, shape, box)
-        img = img[y0:y0+ch, x0:x0+cw]
+        h, w = img.shape[:2]; rw, rh = SHAPES[shape]
+        if rot:
+            img, fits = rot_crop(img, rot, rw / rh, box); cw, ch = img.shape[1], img.shape[0]; x0 = y0 = -1
+        else:
+            x0, y0, cw, ch = crop_window(w, h, shape, box); img = img[y0:y0+ch, x0:x0+cw]
+        n = min(cw // rw, ch // rh); nw, nh = n * rw, n * rh      # نسبة مضبوطة بالبكسل: كل صور الشكل الواحد تتطابق مقاساتها عند أي عرض مشترك
+        ox, oy = (img.shape[1] - nw) // 2, (img.shape[0] - nh) // 2; img = img[oy:oy+nh, ox:ox+nw]; cw, ch = nw, nh
         if max(cw, ch) > MAXLONG:
-            s = MAXLONG / max(cw, ch); img = cv2.resize(img, (round(cw*s), round(ch*s)), interpolation=cv2.INTER_AREA)
+            n = MAXLONG // max(rw, rh); img = cv2.resize(img, (n * rw, n * rh), interpolation=cv2.INTER_AREA)
+        raw = img.copy()
         img = enhance_classic(img)
-        items[key] = dict(img=img, ai_src=ai_src, shape=shape, src=fn, src_w=ow, src_h=oh, ov=ov_note,
-                          crop_frac=[round(x0/w, 4), round(y0/h, 4), round((x0+cw)/w, 4), round((y0+ch)/h, 4)])
+        items[key] = dict(img=img, raw=raw, rot=rot, ai_src=ai_src, shape=shape, src=fn, src_w=ow, src_h=oh, ov=ov_note,
+                          crop_frac=[round(x0/w, 4), round(y0/h, 4), round((x0+cw)/w, 4), round((y0+ch)/h, 4)] if not rot else "rotated")
     # توحيد المجموعات
     by = {}
     for k in items: by.setdefault(groups[k], []).append(k)
@@ -124,11 +143,12 @@ def main(run, src_dir, out_dir):
         tL = float(np.median([s[0] for s in st.values()])); tB = float(np.median([s[1] for s in st.values()]))
         for k in ks:
             it = items[k]; img, dL, dB = harmonise(it["img"], st[k][0], st[k][1], tL, tB)
+            img, nat = keep_natural(it["raw"], img)
             img = finish(img, it["ai_src"])
             cv2.imwrite(f"{out_dir}/{k}.png", img)
             L2, B2 = stats(img)
             out[k] = dict(src=it["src"], src_w=it["src_w"], src_h=it["src_h"], shape=it["shape"], crop_frac=it["crop_frac"], ai_enhanced=bool(it["ai_src"]),
-                          overlay=it["ov"], group=g, out_w=img.shape[1], out_h=img.shape[0], L_before=round(st[k][0], 1), L_after=round(L2, 1),
+                          overlay=it["ov"], rotation_deg=it["rot"], enhance_strength=nat, group=g, out_w=img.shape[1], out_h=img.shape[0], L_before=round(st[k][0], 1), L_after=round(L2, 1),
                           group_L_target=round(tL, 1), warm_after=round(B2, 1))
     json.dump(out, open(run + "/v4/layout.json", "w"), indent=1, ensure_ascii=False)
     print(len(out), "prepared;", sum(1 for v in out.values() if v["ai_enhanced"]), "AI-sharpened sources")

@@ -14,7 +14,7 @@ team = {}
 for f in sorted(glob.glob(f"{TEAM}/*.csv")):
     for r in csv.DictReader(open(f, encoding="utf-8-sig")): team[r["original_name"].strip()] = (r["decision"].strip().lower(), os.path.basename(f).split("-")[1])
 FLAG = {"W": "وجوه نساء ظاهرة", "ON": "الاسم القديم «الضيافة السعودية» ظاهر في المشهد الحقيقي", "FC": "وجه مغطى بملصق/دائرة من المصدر (لم يُخترع وجه تحته)",
-        "DN": "اسم المشروب يحتاج تأكيد العميل", "PN": "اسم المنتج (عود) يحتاج تأكيد العميل", "SRC": "مصدر الصورة يحتاج تأكيد العميل (تبدو تصويراً احترافياً منسقاً)", "CH": "أطفال ظاهرون", "GOV": "جهة حكومية — يؤكدها المالك مع العميل قبل عرضها كشريك"}
+        "DN": "اسم المشروب يحتاج تأكيد العميل", "PN": "اسم المنتج (عود) يحتاج تأكيد العميل", "NF": "علم المملكة/شعار الدولة/صور مسؤولين ظاهرة — يقرر المالك", "SRC": "مصدر الصورة يحتاج تأكيد العميل (تبدو تصويراً احترافياً منسقاً)", "CH": "أطفال ظاهرون", "GOV": "جهة حكومية — يؤكدها المالك مع العميل قبل عرضها كشريك"}
 SHAPE_AR = {"P": "طولي 3:4", "P45": "طولي 4:5", "P23": "طولي 2:3", "T": "طولي 9:16", "S": "مربع 1:1", "L": "عرضي 4:3", "L32": "عرضي 3:2", "W": "عرضي 16:9", "W2": "عرضي 2:1"}
 SECTION_AR = {"works-corporate": "أعمالنا — شركات ومعارض ومتاجر", "works-events": "أعمالنا — مناسبات وفعاليات", "staff-men": "الطاقم الرجالي", "staff-women": "الطاقم النسائي", "uniforms": "أزياء الطاقم",
               "coffee-corner": "ركن الضيافة", "drinks": "المشروبات", "sweets": "الحلا والمعجنات", "oud-incense": "الطيب والعود", "rentals": "التجهيزات والتأجير", "og": "صور المشاركة"}
@@ -28,11 +28,11 @@ def entry(key, name, cat, derived=None):
             "category": cat, "section_ar": SECTION_AR[cat], "group_id": g if not derived else "og", "group_shape": SHAPE_AR[l["shape"]] if not derived else "1200×630", "group_common_width": GW[g] if not derived else 1200,
             "title_ar": c["title"], "alt_ar": c["alt"], "alt_en": c["alt_en"], "description_ar": c["desc"], "keywords": c["kw"].split("|"),
             "logos_visible": c["logos"], "faces_visible": c["faces"], "ai_enhanced": "نعم" if l["ai_enhanced"] else "لا", "overlay_removed": ("نعم — " + ov_desc(int(key))) if ov else "لا",
-            "crop_fraction_ltrb": l["crop_frac"], "src_width": l["src_w"], "src_height": l["src_h"], "src_bytes": s["bytes"],
+            "crop_fraction_ltrb": l["crop_frac"], "tilt_corrected_deg": l.get("rotation_deg", 0), "enhance_strength": l.get("enhance_strength", 1), "src_width": l["src_w"], "src_height": l["src_h"], "src_bytes": s["bytes"],
             "master_file": master["file"], "master_width": int(master["width"]), "master_height": int(master["height"]), "master_bytes": int(master["bytes"]),
             "web_files": [dict(file=r["file"], width=int(r["width"]), bytes=int(r["bytes"]), quality=r["quality"], within_budget=r["within_budget"]) for r in web],
             "derived_from": derived or "", "team_decision_round1": t[0], "team_reviewer_round1": t[1]}
-OVD = {23: "تعليق نصي مكتوب فوق الصورة", 31: "ختم تاريخ", 34: "ختم تاريخ", 169: "ختم تاريخ", 170: "رقم الهاتف القديم واسم «ابو سعد للضيافة السعودية» المكتوبان فوق الصورة", 171: "اسم «ابو سعد للضيافة السعودية» ورقم الهاتف القديم المكتوبان فوق الصورة + ختم تاريخ"}
+OVD = {23: "تعليق نصي مكتوب فوق الصورة", 31: "ختم تاريخ", 34: "ختم تاريخ", 169: "ختم تاريخ", 170: "رقم الهاتف القديم واسم «ابو سعد للضيافة السعودية» المكتوبان فوق الصورة (بالذكاء الاصطناعي تحت الحروف فقط — وافق عليه المالك 2026-12-03)", 171: "اسم «ابو سعد للضيافة السعودية» ورقم الهاتف القديم المكتوبان فوق الصورة (بالذكاء الاصطناعي تحت الحروف فقط — وافق عليه المالك 2026-12-03) + ختم تاريخ (كلاسيكي)"}
 def ov_desc(i): return OVD[i]
 photos = [entry(k, C[k]["name"], C[k]["cat"]) for k in sorted(C)]
 for k, name in (("008", "og-home"), ("097", "og-hospitality-corner"), ("043", "og-tea-station-six-teapots")): photos.append(entry(k, name, "og", derived=C[k]["name"]))
@@ -59,7 +59,7 @@ for f in sorted(glob.glob(f"{REPO}/originals/video/*.mp4")):
 json.dump(dict(generated="2026-12-03", revision="4 — تصحيح المالك: الشعارات والوجوه والناس تبقى؛ يُزال فقط ما كُتب فوق الصورة", photos=photos, excluded=excluded, videos=vids),
           open(f"{REPO}/catalog/catalog.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 cols = ["new_name", "original_name", "sha256", "status", "review_reasons", "exclude_reason", "category", "section_ar", "group_id", "group_shape", "group_common_width", "title_ar", "alt_ar", "alt_en", "description_ar", "keywords",
-        "logos_visible", "faces_visible", "ai_enhanced", "overlay_removed", "crop_fraction_ltrb", "src_width", "src_height", "src_bytes", "master_file", "master_width", "master_height", "master_bytes",
+        "logos_visible", "faces_visible", "ai_enhanced", "overlay_removed", "crop_fraction_ltrb", "tilt_corrected_deg", "enhance_strength", "src_width", "src_height", "src_bytes", "master_file", "master_width", "master_height", "master_bytes",
         "web_largest_avif", "web_largest_avif_bytes", "web_files_count", "derived_from", "team_decision_round1"]
 with open(f"{REPO}/catalog/catalog.csv", "w", newline="", encoding="utf-8-sig") as fh:
     w = csv.DictWriter(fh, fieldnames=cols, extrasaction="ignore"); w.writeheader()
