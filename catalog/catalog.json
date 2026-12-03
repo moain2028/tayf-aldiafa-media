@@ -299,7 +299,7 @@
     "زواج"
    ],
    "faces": "رجال (بكمامات)",
-   "logos": "علم وشعار الدولة في الخلفية — أزيلا بالذكاء الاصطناعي",
+   "logos": "علم وشعار الدولة في الخلفية — أزيلا بالذكاء الاصطناعي، وبقاياهما بين الرؤوس أزيلت في المراجعة 3 (فُحصت مكبّرة 400%)",
    "logo_handling": "معدّل بالذكاء الاصطناعي (المنطقة فقط)",
    "precrop_fraction_ltrb": "",
    "slot_crop_px": "100,0,1180,720",
@@ -307,70 +307,70 @@
    "master_file": "masters/events/hospitality-team-daqla-wedding-hall.jpg",
    "master_width": 1080,
    "master_height": 720,
-   "master_bytes": 306478,
+   "master_bytes": 304686,
    "slot_coverage_note": "source too small for slot: master 1080x720 = 60% of 1800x1200 (no upscaling)",
    "web_files": [
     {
      "file": "web/events/hospitality-team-daqla-wedding-hall-480.avif",
      "width": 480,
-     "bytes": 29353,
+     "bytes": 29288,
      "quality": "63",
      "within_budget": "yes"
     },
     {
      "file": "web/events/hospitality-team-daqla-wedding-hall-480.webp",
      "width": 480,
-     "bytes": 29208,
+     "bytes": 29144,
      "quality": "72",
      "within_budget": "yes"
     },
     {
      "file": "web/events/hospitality-team-daqla-wedding-hall-480.jpg",
      "width": 480,
-     "bytes": 45381,
+     "bytes": 45295,
      "quality": "81",
      "within_budget": "yes"
     },
     {
      "file": "web/events/hospitality-team-daqla-wedding-hall-768.avif",
      "width": 768,
-     "bytes": 80305,
+     "bytes": 79769,
      "quality": "72",
      "within_budget": "yes"
     },
     {
      "file": "web/events/hospitality-team-daqla-wedding-hall-768.webp",
      "width": 768,
-     "bytes": 100920,
+     "bytes": 100314,
      "quality": "88",
      "within_budget": "yes"
     },
     {
      "file": "web/events/hospitality-team-daqla-wedding-hall-768.jpg",
      "width": 768,
-     "bytes": 133443,
+     "bytes": 133076,
      "quality": "90",
      "within_budget": "yes"
     },
     {
      "file": "web/events/hospitality-team-daqla-wedding-hall-1080.avif",
      "width": 1080,
-     "bytes": 148133,
+     "bytes": 146375,
      "quality": "72",
      "within_budget": "yes"
     },
     {
      "file": "web/events/hospitality-team-daqla-wedding-hall-1080.webp",
      "width": 1080,
-     "bytes": 182512,
+     "bytes": 181316,
      "quality": "88",
      "within_budget": "yes"
     },
     {
      "file": "web/events/hospitality-team-daqla-wedding-hall-1080.jpg",
      "width": 1080,
-     "bytes": 200344,
-     "quality": "84",
+     "bytes": 204180,
+     "quality": "85",
      "within_budget": "yes"
     }
    ],
@@ -816,105 +816,14 @@
    "team_decision": "keep",
    "team_reviewer": "gemini",
    "team_exclude_reason": "",
-   "status": "يحتاج إذن العميل/أصحاب الوجوه",
-   "exclude_reason": "",
-   "new_name": "daqla-server-dates-thermos-retail-stand",
-   "category": "staff-men",
-   "site_slot": "event-corporate (ضيافة متاجر)",
-   "slot_type": "card",
-   "title_ar": "صبّاب بالدقلة في ركن ضيافة بمتجر",
-   "alt_ar": "صبّاب بالدقلة السوداء وغترة بيضاء خلف طاولة بيضاء عليها طبق تمر وترمس فضي",
-   "alt_en": "Server in a black daqla robe and white ghutra behind a white stand with a date platter and a silver thermos",
-   "description_ar": "صبّاب بالدقلة السوداء المطرّزة وغترة بيضاء وكمامة سوداء يقف خلف ركن أبيض بمظلة مسنّنة داخل متجر، أمامه طبق تمر على قاعدة فضية وفناجيل وترمس فضي.",
-   "keywords": [
-    "ضيافة متاجر",
-    "صباب",
-    "الدقلة",
-    "تمر",
-    "ضيافة شركات"
+   "status": "مستبعد",
+   "exclude_reason": "شعار جهة أو علامة تجارية ظاهرة؛ قيمة ضعيفة: فوضى أو جودة أو زاوية غير مناسبة؛ مكرر أو شبه مكرر (أُبقيت أفضل لقطة)",
+   "exclude_codes": [
+    "L",
+    "V",
+    "D"
    ],
-   "faces": "رجل (بكمامة)",
-   "logos": "شعار متجر على لوحة خلفية وشعار على قميص معروض — الأول قُصّ والثاني أزيل بالذكاء الاصطناعي",
-   "logo_handling": "معدّل بالذكاء الاصطناعي (المنطقة فقط)",
-   "precrop_fraction_ltrb": [
-    0,
-    0.1,
-    0.73,
-    0.95
-   ],
-   "slot_crop_px": "7,0,828,1088",
-   "slot_target": "1000x1325",
-   "master_file": "masters/staff-men/daqla-server-dates-thermos-retail-stand.jpg",
-   "master_width": 821,
-   "master_height": 1088,
-   "master_bytes": 214499,
-   "slot_coverage_note": "source too small for slot: master 821x1088 = 82% of 1000x1325 (no upscaling)",
-   "web_files": [
-    {
-     "file": "web/staff-men/daqla-server-dates-thermos-retail-stand-480.avif",
-     "width": 480,
-     "bytes": 28530,
-     "quality": "54",
-     "within_budget": "yes"
-    },
-    {
-     "file": "web/staff-men/daqla-server-dates-thermos-retail-stand-480.webp",
-     "width": 480,
-     "bytes": 29034,
-     "quality": "48",
-     "within_budget": "yes"
-    },
-    {
-     "file": "web/staff-men/daqla-server-dates-thermos-retail-stand-480.jpg",
-     "width": 480,
-     "bytes": 44936,
-     "quality": "62",
-     "within_budget": "yes"
-    },
-    {
-     "file": "web/staff-men/daqla-server-dates-thermos-retail-stand-768.avif",
-     "width": 768,
-     "bytes": 79553,
-     "quality": "72",
-     "within_budget": "yes"
-    },
-    {
-     "file": "web/staff-men/daqla-server-dates-thermos-retail-stand-768.webp",
-     "width": 768,
-     "bytes": 80596,
-     "quality": "83",
-     "within_budget": "yes"
-    },
-    {
-     "file": "web/staff-men/daqla-server-dates-thermos-retail-stand-768.jpg",
-     "width": 768,
-     "bytes": 132105,
-     "quality": "86",
-     "within_budget": "yes"
-    },
-    {
-     "file": "web/staff-men/daqla-server-dates-thermos-retail-stand-821.avif",
-     "width": 821,
-     "bytes": 78907,
-     "quality": "69",
-     "within_budget": "yes"
-    },
-    {
-     "file": "web/staff-men/daqla-server-dates-thermos-retail-stand-821.webp",
-     "width": 821,
-     "bytes": 78958,
-     "quality": "80",
-     "within_budget": "yes"
-    },
-    {
-     "file": "web/staff-men/daqla-server-dates-thermos-retail-stand-821.jpg",
-     "width": 821,
-     "bytes": 132416,
-     "quality": "83",
-     "within_budget": "yes"
-    }
-   ],
-   "also_as": []
+   "new_name": ""
   },
   {
    "original_name": "2026-11-22_000150_30766.jpg",
@@ -1639,7 +1548,7 @@
     "ضيافة فاخرة"
    ],
    "faces": "لا",
-   "logos": "لوحة الاسم القديم وشعار الدولة والعلم — أزيلت بالذكاء الاصطناعي",
+   "logos": "لوحة الاسم القديم وشعار الدولة والعلم — أزيلت بالذكاء الاصطناعي؛ نقش الشعار الصغير على مبخرتي الرف أزيل في المراجعة 3 (الأيمن بقي لطخة غير مقروءة عند 600%)",
    "logo_handling": "معدّل بالذكاء الاصطناعي (المنطقة فقط)",
    "precrop_fraction_ltrb": "",
    "slot_crop_px": "10,0,1027,1280",
@@ -1647,69 +1556,69 @@
    "master_file": "masters/coffee-corner/golden-hospitality-corner-angle.jpg",
    "master_width": 1017,
    "master_height": 1280,
-   "master_bytes": 349695,
+   "master_bytes": 349607,
    "slot_coverage_note": "source too small for slot: master 1017x1280 = 75% of 1360x1712 (no upscaling)",
    "web_files": [
     {
      "file": "web/coffee-corner/golden-hospitality-corner-angle-480.avif",
      "width": 480,
-     "bytes": 29041,
+     "bytes": 29083,
      "quality": "48",
      "within_budget": "yes"
     },
     {
      "file": "web/coffee-corner/golden-hospitality-corner-angle-480.webp",
      "width": 480,
-     "bytes": 37694,
+     "bytes": 37768,
      "quality": "45",
      "within_budget": "NO"
     },
     {
      "file": "web/coffee-corner/golden-hospitality-corner-angle-480.jpg",
      "width": 480,
-     "bytes": 46152,
+     "bytes": 46126,
      "quality": "50",
      "within_budget": "NO"
     },
     {
      "file": "web/coffee-corner/golden-hospitality-corner-angle-768.avif",
      "width": 768,
-     "bytes": 97290,
+     "bytes": 97339,
      "quality": "72",
      "within_budget": "yes"
     },
     {
      "file": "web/coffee-corner/golden-hospitality-corner-angle-768.webp",
      "width": 768,
-     "bytes": 133020,
+     "bytes": 132898,
      "quality": "88",
      "within_budget": "yes"
     },
     {
      "file": "web/coffee-corner/golden-hospitality-corner-angle-768.jpg",
      "width": 768,
-     "bytes": 182645,
+     "bytes": 182529,
      "quality": "90",
      "within_budget": "yes"
     },
     {
      "file": "web/coffee-corner/golden-hospitality-corner-angle-1017.avif",
      "width": 1017,
-     "bytes": 135512,
+     "bytes": 135375,
      "quality": "72",
      "within_budget": "yes"
     },
     {
      "file": "web/coffee-corner/golden-hospitality-corner-angle-1017.webp",
      "width": 1017,
-     "bytes": 183400,
+     "bytes": 183492,
      "quality": "88",
      "within_budget": "yes"
     },
     {
      "file": "web/coffee-corner/golden-hospitality-corner-angle-1017.jpg",
      "width": 1017,
-     "bytes": 200584,
+     "bytes": 200473,
      "quality": "81",
      "within_budget": "yes"
     }
@@ -1743,7 +1652,7 @@
     "ضيافة"
    ],
    "faces": "لا",
-   "logos": "لوحة الاسم القديم وشعار الدولة — أزيلا بالذكاء الاصطناعي؛ أكواب ورقية صغيرة بطرف اللقطة",
+   "logos": "لوحة الاسم القديم وشعار الدولة — أزيلا بالذكاء الاصطناعي؛ نقش الشعار على مبخرتي الرف أزيل في المراجعة 3؛ رصّة أكواب ورقية منقوشة (بلا شعار) بجانب الدلّة",
    "logo_handling": "معدّل بالذكاء الاصطناعي (المنطقة فقط)",
    "precrop_fraction_ltrb": "",
    "slot_crop_px": "0,317,720,1271",
@@ -1751,48 +1660,48 @@
    "master_file": "masters/coffee-corner/golden-hospitality-corner-dallah-closeup.jpg",
    "master_width": 720,
    "master_height": 954,
-   "master_bytes": 256848,
+   "master_bytes": 256686,
    "slot_coverage_note": "source too small for slot: master 720x954 = 72% of 1000x1325 (no upscaling)",
    "web_files": [
     {
      "file": "web/coffee-corner/golden-hospitality-corner-dallah-closeup-480.avif",
      "width": 480,
-     "bytes": 29183,
+     "bytes": 29138,
      "quality": "46",
      "within_budget": "yes"
     },
     {
      "file": "web/coffee-corner/golden-hospitality-corner-dallah-closeup-480.webp",
      "width": 480,
-     "bytes": 37638,
+     "bytes": 37596,
      "quality": "45",
      "within_budget": "NO"
     },
     {
      "file": "web/coffee-corner/golden-hospitality-corner-dallah-closeup-480.jpg",
      "width": 480,
-     "bytes": 47012,
+     "bytes": 46971,
      "quality": "50",
      "within_budget": "NO"
     },
     {
      "file": "web/coffee-corner/golden-hospitality-corner-dallah-closeup-720.avif",
      "width": 720,
-     "bytes": 78964,
+     "bytes": 79051,
      "quality": "58",
      "within_budget": "yes"
     },
     {
      "file": "web/coffee-corner/golden-hospitality-corner-dallah-closeup-720.webp",
      "width": 720,
-     "bytes": 80490,
+     "bytes": 80508,
      "quality": "55",
      "within_budget": "yes"
     },
     {
      "file": "web/coffee-corner/golden-hospitality-corner-dallah-closeup-720.jpg",
      "width": 720,
-     "bytes": 130579,
+     "bytes": 130480,
      "quality": "75",
      "within_budget": "yes"
     }
@@ -1808,105 +1717,13 @@
    "team_decision": "exclude",
    "team_reviewer": "gemini",
    "team_exclude_reason": "شعار شركة عميل بارز (BCI) + تاريخ مطبوع على الصورة + أكواب ورقية",
-   "status": "يحتاج إذن العميل/أصحاب الوجوه",
-   "exclude_reason": "",
-   "new_name": "daqla-server-dallah-dates-exhibition-booth",
-   "category": "staff-men",
-   "site_slot": "event-corporate",
-   "slot_type": "card",
-   "title_ar": "صبّاب في جناح معرض",
-   "alt_ar": "صبّاب بالدقلة وغترة بيضاء خلف كاونتر أبيض مضيء عليه دلّة ذهبية وحامل تمر وصينية حلا",
-   "alt_en": "Server in a daqla robe and white ghutra behind a lit white counter with a golden dallah, a date stand and a sweets tray",
-   "description_ar": "صبّاب بالدقلة السوداء وغترة بيضاء وكمامة خلف كاونتر أبيض مائل مضيء من الأسفل في جناح معرض بخلفية خطوط ملوّنة، أمامه دلّة ذهبية وحامل تمر بطبقتين وصينية حلا مغلّف.",
-   "keywords": [
-    "ضيافة معارض",
-    "صباب",
-    "دلة ذهبية",
-    "تمر",
-    "ضيافة شركات"
+   "status": "مستبعد",
+   "exclude_reason": "شعار جهة أو علامة تجارية ظاهرة؛ أكواب ورقية أو مخالفة آداب التقديم",
+   "exclude_codes": [
+    "L",
+    "C"
    ],
-   "faces": "رجل (بكمامة)",
-   "logos": "شعار واسم شركة على الكاونتر والجدار وختم تاريخ — أزيلت بالذكاء الاصطناعي؛ أكواب ورقية صغيرة بطرف الكاونتر",
-   "logo_handling": "معدّل بالذكاء الاصطناعي (المنطقة فقط)",
-   "precrop_fraction_ltrb": [
-    0,
-    0,
-    0.93,
-    1
-   ],
-   "slot_crop_px": "0,49,892,1231",
-   "slot_target": "1000x1325",
-   "master_file": "masters/staff-men/daqla-server-dallah-dates-exhibition-booth.jpg",
-   "master_width": 892,
-   "master_height": 1182,
-   "master_bytes": 180246,
-   "slot_coverage_note": "source too small for slot: master 892x1182 = 89% of 1000x1325 (no upscaling)",
-   "web_files": [
-    {
-     "file": "web/staff-men/daqla-server-dallah-dates-exhibition-booth-480.avif",
-     "width": 480,
-     "bytes": 26718,
-     "quality": "72",
-     "within_budget": "yes"
-    },
-    {
-     "file": "web/staff-men/daqla-server-dallah-dates-exhibition-booth-480.webp",
-     "width": 480,
-     "bytes": 29330,
-     "quality": "84",
-     "within_budget": "yes"
-    },
-    {
-     "file": "web/staff-men/daqla-server-dallah-dates-exhibition-booth-480.jpg",
-     "width": 480,
-     "bytes": 45121,
-     "quality": "85",
-     "within_budget": "yes"
-    },
-    {
-     "file": "web/staff-men/daqla-server-dallah-dates-exhibition-booth-768.avif",
-     "width": 768,
-     "bytes": 50509,
-     "quality": "72",
-     "within_budget": "yes"
-    },
-    {
-     "file": "web/staff-men/daqla-server-dallah-dates-exhibition-booth-768.webp",
-     "width": 768,
-     "bytes": 65958,
-     "quality": "88",
-     "within_budget": "yes"
-    },
-    {
-     "file": "web/staff-men/daqla-server-dallah-dates-exhibition-booth-768.jpg",
-     "width": 768,
-     "bytes": 106687,
-     "quality": "90",
-     "within_budget": "yes"
-    },
-    {
-     "file": "web/staff-men/daqla-server-dallah-dates-exhibition-booth-892.avif",
-     "width": 892,
-     "bytes": 64182,
-     "quality": "72",
-     "within_budget": "yes"
-    },
-    {
-     "file": "web/staff-men/daqla-server-dallah-dates-exhibition-booth-892.webp",
-     "width": 892,
-     "bytes": 78658,
-     "quality": "87",
-     "within_budget": "yes"
-    },
-    {
-     "file": "web/staff-men/daqla-server-dallah-dates-exhibition-booth-892.jpg",
-     "width": 892,
-     "bytes": 125475,
-     "quality": "89",
-     "within_budget": "yes"
-    }
-   ],
-   "also_as": []
+   "new_name": ""
   },
   {
    "original_name": "2026-11-22_001017_30792.jpg",
@@ -2043,84 +1860,13 @@
    "team_decision": "exclude",
    "team_reviewer": "gemini",
    "team_exclude_reason": "شعار شركة عميل بارز (مجموعة القريان / Al Qaryan Group) + تاريخ مطبوع على الصورة",
-   "status": "يحتاج إذن العميل/أصحاب الوجوه",
-   "exclude_reason": "",
-   "new_name": "daqla-server-sweets-platters-exhibition-counter",
-   "category": "staff-men",
-   "site_slot": "event-corporate",
-   "slot_type": "card",
-   "title_ar": "صبّاب خلف صواني الحلا في معرض",
-   "alt_ar": "صبّاب بالدقلة وغترة بيضاء خلف كاونتر أخضر عليه صينيتا حلا على قواعد فضية ودلّة",
-   "alt_en": "Server in a daqla robe and white ghutra behind a green counter with two sweets platters on silver stands and a dallah",
-   "description_ar": "صبّاب بالدقلة السوداء وغترة بيضاء وكمامة خلف كاونتر أخضر في جناح معرض، أمامه صينيتان مستديرتان من الحلا على قواعد فضية ودلّة صغيرة، وخلفه شاشة عرض.",
-   "keywords": [
-    "ضيافة معارض",
-    "حلا",
-    "صباب",
-    "الدقلة",
-    "ضيافة شركات"
+   "status": "مستبعد",
+   "exclude_reason": "شعار جهة أو علامة تجارية ظاهرة؛ قيمة ضعيفة: فوضى أو جودة أو زاوية غير مناسبة",
+   "exclude_codes": [
+    "L",
+    "V"
    ],
-   "faces": "رجل (بكمامة)",
-   "logos": "شعار واسم مجموعة على الجدار والكاونتر — أزيل بالذكاء الاصطناعي ثم قُصّ الإطار؛ لوحات نصية صغيرة غير مقروءة على الجانبين",
-   "logo_handling": "معدّل بالذكاء الاصطناعي (المنطقة فقط)",
-   "precrop_fraction_ltrb": [
-    0,
-    0.08,
-    1,
-    0.78
-   ],
-   "slot_crop_px": "22,0,698,896",
-   "slot_target": "1000x1325",
-   "master_file": "masters/staff-men/daqla-server-sweets-platters-exhibition-counter.jpg",
-   "master_width": 676,
-   "master_height": 896,
-   "master_bytes": 182880,
-   "slot_coverage_note": "source too small for slot: master 676x896 = 68% of 1000x1325 (no upscaling)",
-   "web_files": [
-    {
-     "file": "web/staff-men/daqla-server-sweets-platters-exhibition-counter-480.avif",
-     "width": 480,
-     "bytes": 28615,
-     "quality": "54",
-     "within_budget": "yes"
-    },
-    {
-     "file": "web/staff-men/daqla-server-sweets-platters-exhibition-counter-480.webp",
-     "width": 480,
-     "bytes": 29066,
-     "quality": "48",
-     "within_budget": "yes"
-    },
-    {
-     "file": "web/staff-men/daqla-server-sweets-platters-exhibition-counter-480.jpg",
-     "width": 480,
-     "bytes": 45489,
-     "quality": "66",
-     "within_budget": "yes"
-    },
-    {
-     "file": "web/staff-men/daqla-server-sweets-platters-exhibition-counter-676.avif",
-     "width": 676,
-     "bytes": 78870,
-     "quality": "71",
-     "within_budget": "yes"
-    },
-    {
-     "file": "web/staff-men/daqla-server-sweets-platters-exhibition-counter-676.webp",
-     "width": 676,
-     "bytes": 78840,
-     "quality": "82",
-     "within_budget": "yes"
-    },
-    {
-     "file": "web/staff-men/daqla-server-sweets-platters-exhibition-counter-676.jpg",
-     "width": 676,
-     "bytes": 129210,
-     "quality": "88",
-     "within_budget": "yes"
-    }
-   ],
-   "also_as": []
+   "new_name": ""
   },
   {
    "original_name": "2026-11-22_001017_30795.jpg",
@@ -2921,7 +2667,7 @@
     "دلال"
    ],
    "faces": "رجال (بكمامات)",
-   "logos": "جدار صور وأسماء موظفي جهة خلف الطاقم — أزيل بالذكاء الاصطناعي (الرؤوس بقيت من الأصل)",
+   "logos": "جدار صور وأسماء موظفي جهة خلف الطاقم — أزيل بالذكاء الاصطناعي (الرؤوس بقيت من الأصل)؛ رصّات أكواب ورقية منقوشة بلا شعار على الطاولة",
    "logo_handling": "معدّل بالذكاء الاصطناعي (المنطقة فقط)",
    "precrop_fraction_ltrb": "",
    "slot_crop_px": "100,0,1180,720",
@@ -3042,61 +2788,61 @@
     "ضيافة شركات"
    ],
    "faces": "رجال (بكمامات)",
-   "logos": "لوحتا مناسبة باسم جهة — أزيل نص الصغيرة بالذكاء الاصطناعي وقُصّت الكبيرة",
+   "logos": "لوحتا مناسبة باسم جهة — أزيل نص الصغيرة بالذكاء الاصطناعي وقُصّت الكبيرة كاملة؛ أغلفة الحلا غير مقروءة",
    "logo_handling": "معدّل بالذكاء الاصطناعي (المنطقة فقط)",
    "precrop_fraction_ltrb": [
     0,
     0,
-    0.7,
+    0.672,
     1
    ],
-   "slot_crop_px": "0,6,651,657",
+   "slot_crop_px": "0,19,624,643",
    "slot_target": "1000x1000",
    "master_file": "masters/staff-men/three-servers-daqla-dallah-welcome-table.jpg",
-   "master_width": 651,
-   "master_height": 651,
-   "master_bytes": 111261,
-   "slot_coverage_note": "source too small for slot: master 651x651 = 65% of 1000x1000 (no upscaling)",
+   "master_width": 624,
+   "master_height": 624,
+   "master_bytes": 105075,
+   "slot_coverage_note": "source too small for slot: master 624x624 = 62% of 1000x1000 (no upscaling)",
    "web_files": [
     {
      "file": "web/staff-men/three-servers-daqla-dallah-welcome-table-480.avif",
      "width": 480,
-     "bytes": 28531,
+     "bytes": 28943,
      "quality": "66",
      "within_budget": "yes"
     },
     {
      "file": "web/staff-men/three-servers-daqla-dallah-welcome-table-480.webp",
      "width": 480,
-     "bytes": 29072,
-     "quality": "78",
+     "bytes": 28938,
+     "quality": "77",
      "within_budget": "yes"
     },
     {
      "file": "web/staff-men/three-servers-daqla-dallah-welcome-table-480.jpg",
      "width": 480,
-     "bytes": 45371,
+     "bytes": 45329,
      "quality": "83",
      "within_budget": "yes"
     },
     {
-     "file": "web/staff-men/three-servers-daqla-dallah-welcome-table-651.avif",
-     "width": 651,
-     "bytes": 50872,
+     "file": "web/staff-men/three-servers-daqla-dallah-welcome-table-624.avif",
+     "width": 624,
+     "bytes": 48720,
      "quality": "72",
      "within_budget": "yes"
     },
     {
-     "file": "web/staff-men/three-servers-daqla-dallah-welcome-table-651.webp",
-     "width": 651,
-     "bytes": 63178,
+     "file": "web/staff-men/three-servers-daqla-dallah-welcome-table-624.webp",
+     "width": 624,
+     "bytes": 60372,
      "quality": "88",
      "within_budget": "yes"
     },
     {
-     "file": "web/staff-men/three-servers-daqla-dallah-welcome-table-651.jpg",
-     "width": 651,
-     "bytes": 87435,
+     "file": "web/staff-men/three-servers-daqla-dallah-welcome-table-624.jpg",
+     "width": 624,
+     "bytes": 82839,
      "quality": "90",
      "within_budget": "yes"
     }
@@ -3147,78 +2893,62 @@
     "ضيافة مؤتمرات"
    ],
    "faces": "رجال (بكمامات)",
-   "logos": "شعار جهة كبير أعلى الجناح ونصوص على الشاشة والخريطة — أزيلت بالذكاء الاصطناعي",
+   "logos": "شعار جهة كبير أعلى الجناح وأسماء المدن والمشاريع على خريطة الجدار ونص الشاشة — أزيلت بالذكاء الاصطناعي (فُحصت مكبّرة)؛ بقي شكل الخريطة المضيء بلا كتابة وشرائط بطاقات الطاقم غير مقروءة؛ قُصّ الجانب الأيسر (مارّة)",
    "logo_handling": "معدّل بالذكاء الاصطناعي (المنطقة فقط)",
-   "precrop_fraction_ltrb": "",
-   "slot_crop_px": "0,246,780,1280",
+   "precrop_fraction_ltrb": [
+    0.26,
+    0,
+    1,
+    1
+   ],
+   "slot_crop_px": "0,411,578,1177",
    "slot_target": "1000x1325",
    "master_file": "masters/events/two-servers-daqla-exhibition-booth-entrance.jpg",
-   "master_width": 780,
-   "master_height": 1034,
-   "master_bytes": 233022,
-   "slot_coverage_note": "source too small for slot: master 780x1034 = 78% of 1000x1325 (no upscaling)",
+   "master_width": 578,
+   "master_height": 766,
+   "master_bytes": 155172,
+   "slot_coverage_note": "source too small for slot: master 578x766 = 58% of 1000x1325 (no upscaling)",
    "web_files": [
     {
      "file": "web/events/two-servers-daqla-exhibition-booth-entrance-480.avif",
      "width": 480,
-     "bytes": 28667,
-     "quality": "55",
+     "bytes": 29035,
+     "quality": "53",
      "within_budget": "yes"
     },
     {
      "file": "web/events/two-servers-daqla-exhibition-booth-entrance-480.webp",
      "width": 480,
-     "bytes": 29416,
-     "quality": "52",
+     "bytes": 29840,
+     "quality": "45",
      "within_budget": "yes"
     },
     {
      "file": "web/events/two-servers-daqla-exhibition-booth-entrance-480.jpg",
      "width": 480,
-     "bytes": 45491,
-     "quality": "60",
+     "bytes": 45227,
+     "quality": "57",
      "within_budget": "yes"
     },
     {
-     "file": "web/events/two-servers-daqla-exhibition-booth-entrance-768.avif",
-     "width": 768,
-     "bytes": 80249,
-     "quality": "67",
+     "file": "web/events/two-servers-daqla-exhibition-booth-entrance-578.avif",
+     "width": 578,
+     "bytes": 66362,
+     "quality": "72",
      "within_budget": "yes"
     },
     {
-     "file": "web/events/two-servers-daqla-exhibition-booth-entrance-768.webp",
-     "width": 768,
-     "bytes": 78630,
-     "quality": "80",
+     "file": "web/events/two-servers-daqla-exhibition-booth-entrance-578.webp",
+     "width": 578,
+     "bytes": 78228,
+     "quality": "87",
      "within_budget": "yes"
     },
     {
-     "file": "web/events/two-servers-daqla-exhibition-booth-entrance-768.jpg",
-     "width": 768,
-     "bytes": 129852,
-     "quality": "82",
-     "within_budget": "yes"
-    },
-    {
-     "file": "web/events/two-servers-daqla-exhibition-booth-entrance-780.avif",
-     "width": 780,
-     "bytes": 78467,
-     "quality": "66",
-     "within_budget": "yes"
-    },
-    {
-     "file": "web/events/two-servers-daqla-exhibition-booth-entrance-780.webp",
-     "width": 780,
-     "bytes": 78058,
-     "quality": "78",
-     "within_budget": "yes"
-    },
-    {
-     "file": "web/events/two-servers-daqla-exhibition-booth-entrance-780.jpg",
-     "width": 780,
-     "bytes": 131036,
-     "quality": "81",
+     "file": "web/events/two-servers-daqla-exhibition-booth-entrance-578.jpg",
+     "width": 578,
+     "bytes": 117481,
+     "quality": "90",
      "within_budget": "yes"
     }
    ],
@@ -4215,7 +3945,7 @@
     "ضيافة فاخرة"
    ],
    "faces": "لا",
-   "logos": "لوحة الاسم القديم وشعار الدولة — أزيلا بالذكاء الاصطناعي",
+   "logos": "لوحة الاسم القديم وشعار الدولة — أزيلا بالذكاء الاصطناعي؛ نقش الشعار الصغير على مبخرتي الرف العلوي أزيل في المراجعة 3",
    "logo_handling": "معدّل بالذكاء الاصطناعي (المنطقة فقط)",
    "precrop_fraction_ltrb": "",
    "slot_crop_px": "73,0,1207,756",
@@ -4223,90 +3953,90 @@
    "master_file": "masters/coffee-corner/golden-hospitality-corner-front.jpg",
    "master_width": 1134,
    "master_height": 756,
-   "master_bytes": 383542,
+   "master_bytes": 383379,
    "slot_coverage_note": "source too small for slot: master 1134x756 = 63% of 1800x1200 (no upscaling)",
    "web_files": [
     {
      "file": "web/coffee-corner/golden-hospitality-corner-front-480.avif",
      "width": 480,
-     "bytes": 28943,
+     "bytes": 28947,
      "quality": "57",
      "within_budget": "yes"
     },
     {
      "file": "web/coffee-corner/golden-hospitality-corner-front-480.webp",
      "width": 480,
-     "bytes": 31258,
+     "bytes": 31194,
      "quality": "45",
      "within_budget": "NO"
     },
     {
      "file": "web/coffee-corner/golden-hospitality-corner-front-480.jpg",
      "width": 480,
-     "bytes": 45436,
+     "bytes": 45412,
      "quality": "73",
      "within_budget": "yes"
     },
     {
      "file": "web/coffee-corner/golden-hospitality-corner-front-768.avif",
      "width": 768,
-     "bytes": 99574,
+     "bytes": 99517,
      "quality": "72",
      "within_budget": "yes"
     },
     {
      "file": "web/coffee-corner/golden-hospitality-corner-front-768.webp",
      "width": 768,
-     "bytes": 127166,
+     "bytes": 127080,
      "quality": "88",
      "within_budget": "yes"
     },
     {
      "file": "web/coffee-corner/golden-hospitality-corner-front-768.jpg",
      "width": 768,
-     "bytes": 155965,
+     "bytes": 155875,
      "quality": "90",
      "within_budget": "yes"
     },
     {
      "file": "web/coffee-corner/golden-hospitality-corner-front-1080.avif",
      "width": 1080,
-     "bytes": 175816,
+     "bytes": 175799,
      "quality": "72",
      "within_budget": "yes"
     },
     {
      "file": "web/coffee-corner/golden-hospitality-corner-front-1080.webp",
      "width": 1080,
-     "bytes": 200914,
+     "bytes": 200860,
      "quality": "85",
      "within_budget": "yes"
     },
     {
      "file": "web/coffee-corner/golden-hospitality-corner-front-1080.jpg",
      "width": 1080,
-     "bytes": 203969,
+     "bytes": 203854,
      "quality": "79",
      "within_budget": "yes"
     },
     {
      "file": "web/coffee-corner/golden-hospitality-corner-front-1134.avif",
      "width": 1134,
-     "bytes": 191102,
+     "bytes": 190943,
      "quality": "72",
      "within_budget": "yes"
     },
     {
      "file": "web/coffee-corner/golden-hospitality-corner-front-1134.webp",
      "width": 1134,
-     "bytes": 197404,
+     "bytes": 196426,
      "quality": "81",
      "within_budget": "yes"
     },
     {
      "file": "web/coffee-corner/golden-hospitality-corner-front-1134.jpg",
      "width": 1134,
-     "bytes": 201124,
+     "bytes": 201013,
      "quality": "73",
      "within_budget": "yes"
     }
@@ -4638,83 +4368,83 @@
     "ضيافة"
    ],
    "faces": "لا",
-   "logos": "شعار محل حلويات على غطاء العلبة — أزيل بالذكاء الاصطناعي؛ نقش العلامة الجانبي قُصّ",
+   "logos": "شعار محل حلويات على غطاء العلبة — أزيل بالذكاء الاصطناعي؛ جانبا العلبة المنقوشان بالعلامة قُصّا كاملين",
    "logo_handling": "معدّل بالذكاء الاصطناعي (المنطقة فقط)",
    "precrop_fraction_ltrb": [
-    0.035,
+    0.07,
     0,
-    0.935,
+    0.89,
     1
    ],
-   "slot_crop_px": "0,44,860,1184",
+   "slot_crop_px": "0,94,784,1133",
    "slot_target": "1000x1325",
    "master_file": "masters/sweets/pistachio-sweets-tray-nuts-center.jpg",
-   "master_width": 860,
-   "master_height": 1140,
-   "master_bytes": 394109,
-   "slot_coverage_note": "source too small for slot: master 860x1140 = 86% of 1000x1325 (no upscaling)",
+   "master_width": 784,
+   "master_height": 1039,
+   "master_bytes": 342642,
+   "slot_coverage_note": "source too small for slot: master 784x1039 = 78% of 1000x1325 (no upscaling)",
    "web_files": [
     {
      "file": "web/sweets/pistachio-sweets-tray-nuts-center-480.avif",
      "width": 480,
-     "bytes": 29348,
-     "quality": "43",
+     "bytes": 28332,
+     "quality": "41",
      "within_budget": "yes"
     },
     {
      "file": "web/sweets/pistachio-sweets-tray-nuts-center-480.webp",
      "width": 480,
-     "bytes": 45044,
+     "bytes": 45756,
      "quality": "45",
      "within_budget": "NO"
     },
     {
      "file": "web/sweets/pistachio-sweets-tray-nuts-center-480.jpg",
      "width": 480,
-     "bytes": 52735,
+     "bytes": 53227,
      "quality": "50",
      "within_budget": "NO"
     },
     {
      "file": "web/sweets/pistachio-sweets-tray-nuts-center-768.avif",
      "width": 768,
-     "bytes": 77604,
+     "bytes": 77950,
      "quality": "54",
      "within_budget": "yes"
     },
     {
      "file": "web/sweets/pistachio-sweets-tray-nuts-center-768.webp",
      "width": 768,
-     "bytes": 82794,
+     "bytes": 83806,
      "quality": "45",
      "within_budget": "NO"
     },
     {
      "file": "web/sweets/pistachio-sweets-tray-nuts-center-768.jpg",
      "width": 768,
-     "bytes": 132295,
-     "quality": "68",
+     "bytes": 131371,
+     "quality": "67",
      "within_budget": "yes"
     },
     {
-     "file": "web/sweets/pistachio-sweets-tray-nuts-center-860.avif",
-     "width": 860,
-     "bytes": 79440,
-     "quality": "49",
+     "file": "web/sweets/pistachio-sweets-tray-nuts-center-784.avif",
+     "width": 784,
+     "bytes": 77406,
+     "quality": "53",
      "within_budget": "yes"
     },
     {
-     "file": "web/sweets/pistachio-sweets-tray-nuts-center-860.webp",
-     "width": 860,
-     "bytes": 99198,
+     "file": "web/sweets/pistachio-sweets-tray-nuts-center-784.webp",
+     "width": 784,
+     "bytes": 86758,
      "quality": "45",
      "within_budget": "NO"
     },
     {
-     "file": "web/sweets/pistachio-sweets-tray-nuts-center-860.jpg",
-     "width": 860,
-     "bytes": 131582,
-     "quality": "54",
+     "file": "web/sweets/pistachio-sweets-tray-nuts-center-784.jpg",
+     "width": 784,
+     "bytes": 132372,
+     "quality": "65",
      "within_budget": "yes"
     }
    ],
@@ -7306,7 +7036,7 @@
    "title_ar": "صبّابان بالسديري الأخضر",
    "alt_ar": "صبّابان بسديري أخضر وأسود وشماغ خلف كاونتر عليه دلّتان وتمر وشوكولاتة",
    "alt_en": "Two servers in green-and-black sideri vests behind a counter with two dallahs, dates and chocolates",
-   "description_ar": "صبّابان بثوب أبيض وسديري أخضر مع أسود وشماغ أحمر وكمامتين سوداوين خلف كاونتر أزرق مضيء، أمامهما دلّتان فضيتان وطبق تمر وصينية شوكولاتة وطبق حلا.",
+   "description_ar": "صبّابان بثوب أبيض وسديري أخضر مع أسود وشماغ أحمر وكمامتين سوداوين خلف كاونتر أزرق مضيء أمام جدار كحلي، أمامهما دلّتان فضيتان وطبق تمر وصينية شوكولاتة وطبق حلا.",
    "keywords": [
     "سديري أخضر",
     "صبابين",
@@ -7315,7 +7045,7 @@
     "زي الطاقم"
    ],
    "faces": "رجال (بكمامات)",
-   "logos": "شعار جهة على الكاونتر — أزيل بالذكاء الاصطناعي؛ خلفية الجناح بنقش الجهة",
+   "logos": "شعار جهة على الكاونتر ونقش الجهة على جدار الخلفية — أزيلا بالذكاء الاصطناعي (الرأسان من الأصل)؛ أغلفة الشوكولاتة بنقش ذهبي غير مقروء؛ رصّة أكواب ورقية صغيرة خلف الصينية",
    "logo_handling": "معدّل بالذكاء الاصطناعي (المنطقة فقط)",
    "precrop_fraction_ltrb": [
     0,
@@ -7328,48 +7058,48 @@
    "master_file": "masters/uniforms/green-sideri-servers-dallah-chocolate.jpg",
    "master_width": 742,
    "master_height": 742,
-   "master_bytes": 153023,
+   "master_bytes": 147896,
    "slot_coverage_note": "source too small for slot: master 742x742 = 74% of 1000x1000 (no upscaling)",
    "web_files": [
     {
      "file": "web/uniforms/green-sideri-servers-dallah-chocolate-480.avif",
      "width": 480,
-     "bytes": 29228,
-     "quality": "62",
+     "bytes": 28795,
+     "quality": "66",
      "within_budget": "yes"
     },
     {
      "file": "web/uniforms/green-sideri-servers-dallah-chocolate-480.webp",
      "width": 480,
-     "bytes": 29300,
-     "quality": "67",
+     "bytes": 28944,
+     "quality": "76",
      "within_budget": "yes"
     },
     {
      "file": "web/uniforms/green-sideri-servers-dallah-chocolate-480.jpg",
      "width": 480,
-     "bytes": 45419,
-     "quality": "77",
+     "bytes": 44684,
+     "quality": "82",
      "within_budget": "yes"
     },
     {
      "file": "web/uniforms/green-sideri-servers-dallah-chocolate-742.avif",
      "width": 742,
-     "bytes": 63644,
+     "bytes": 58134,
      "quality": "72",
      "within_budget": "yes"
     },
     {
      "file": "web/uniforms/green-sideri-servers-dallah-chocolate-742.webp",
      "width": 742,
-     "bytes": 80010,
-     "quality": "86",
+     "bytes": 78274,
+     "quality": "88",
      "within_budget": "yes"
     },
     {
      "file": "web/uniforms/green-sideri-servers-dallah-chocolate-742.jpg",
      "width": 742,
-     "bytes": 108976,
+     "bytes": 104702,
      "quality": "90",
      "within_budget": "yes"
     }
@@ -9133,7 +8863,7 @@
     "زواج"
    ],
    "faces": "رجال (بكمامات)",
-   "logos": "علم وشعار الدولة في الخلفية — أزيلا بالذكاء الاصطناعي",
+   "logos": "علم وشعار الدولة في الخلفية — أزيلا بالذكاء الاصطناعي، وبقاياهما بين الرؤوس أزيلت في المراجعة 3 (فُحصت مكبّرة 400%)",
    "logo_handling": "معدّل بالذكاء الاصطناعي (المنطقة فقط)",
    "precrop_fraction_ltrb": "",
    "slot_crop_px": "0,24,1280,696",
@@ -9141,20 +8871,20 @@
    "master_file": "masters/og/og-home.jpg",
    "master_width": 1200,
    "master_height": 630,
-   "master_bytes": 282329,
+   "master_bytes": 281152,
    "slot_coverage_note": "",
    "web_files": [
     {
      "file": "web/og/og-home-1200.jpg",
      "width": 1200,
-     "bytes": 198900,
+     "bytes": 197957,
      "quality": "87",
      "within_budget": "yes"
     },
     {
      "file": "web/og/og-home-1200.webp",
      "width": 1200,
-     "bytes": 165334,
+     "bytes": 163908,
      "quality": "88",
      "within_budget": "yes"
     }
@@ -9189,7 +8919,7 @@
     "ضيافة فاخرة"
    ],
    "faces": "لا",
-   "logos": "لوحة الاسم القديم وشعار الدولة — أزيلا بالذكاء الاصطناعي",
+   "logos": "لوحة الاسم القديم وشعار الدولة — أزيلا بالذكاء الاصطناعي؛ نقش الشعار الصغير على مبخرتي الرف العلوي أزيل في المراجعة 3",
    "logo_handling": "معدّل بالذكاء الاصطناعي (المنطقة فقط)",
    "precrop_fraction_ltrb": "",
    "slot_crop_px": "0,42,1280,714",
@@ -9197,20 +8927,20 @@
    "master_file": "masters/og/og-hospitality-corner.jpg",
    "master_width": 1200,
    "master_height": 630,
-   "master_bytes": 343149,
+   "master_bytes": 342899,
    "slot_coverage_note": "",
    "web_files": [
     {
      "file": "web/og/og-hospitality-corner-1200.jpg",
      "width": 1200,
-     "bytes": 200782,
+     "bytes": 200691,
      "quality": "80",
      "within_budget": "yes"
     },
     {
      "file": "web/og/og-hospitality-corner-1200.webp",
      "width": 1200,
-     "bytes": 202636,
+     "bytes": 202588,
      "quality": "86",
      "within_budget": "yes"
     }
